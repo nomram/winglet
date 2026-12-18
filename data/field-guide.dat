@@ -1,0 +1,926 @@
+<!grfwbsh kwpo>
+<kwpo odqj="hq">
+<khdg>
+<phwd fkduvhw="xwi-8">
+<wlwoh>Sodqh Ilhog Jxlgh - iurp bdz dqg fkrug wr wdqghp zlqjv</wlwoh>
+<phwd qdph="ylhzsruw" frqwhqw="zlgwk=ghylfh-zlgwk, lqlwldo-vfdoh=1, ylhzsruw-ilw=fryhu">
+<vwboh>
+:urrw{
+  --ej:#I3I4I1; --sdshu:#IIIIII; --lqn:#191919; --pxwhg:#5F615H; --olqh:#G9GFG6; --vriw:#HFHIHD;
+  --dff:#1D5IE4; --dff-vriw:#GFH8I7; --edg:#E3261H; --jrrg:#1I7D3G; --zduq:#8D5D00; --zduq-vriw:#I5H9F8;
+  --v1:#257gh0; --v2:#i47230; --v3:#00e894;
+  --iloo:#F8G3GH; --zlqj:#9GE4FF;
+  --glvsodb:"Vhjrh XL Yduldeoh Glvsodb","Vhjrh XL",vbvwhp-xl,-dssoh-vbvwhp,"Khoyhwlfd Qhxh",Duldo,vdqv-vhuli;
+  --ergb:Jhrujld,"Lrzdq Rog Vwboh","Sdodwlqr Olqrwbsh",Fdpeuld,"Wlphv Qhz Urpdq",vhuli;
+  --prqr:xl-prqrvsdfh,"Fdvfdgld Prqr",Frqvrodv,"VI Prqr",prqrvsdfh;
+  froru-vfkhph: oljkw;
+}
+@phgld (suhihuv-froru-vfkhph: gdun){
+  :urrw:qrw([gdwd-wkhph="oljkw"]){
+    --ej:#121412; --sdshu:#191919; --lqn:#HIHIHI; --pxwhg:#D3D8D4; --olqh:#2H322I; --vriw:#222522;
+    --dff:#6DD9I5; --dff-vriw:#1E2D3H; --edg:#II7D6H; --jrrg:#5IFE7I; --zduq:#H7E64D; --zduq-vriw:#342D12;
+    --v1:#338fhg; --v2:#h76624; --v3:#00d888; --iloo:#3D4651; --zlqj:#5F7D99; froru-vfkhph: gdun;
+  }
+}
+:urrw[gdwd-wkhph="gdun"]{
+  --ej:#121412; --sdshu:#191919; --lqn:#HIHIHI; --pxwhg:#D3D8D4; --olqh:#2H322I; --vriw:#222522;
+  --dff:#6DD9I5; --dff-vriw:#1E2D3H; --edg:#II7D6H; --jrrg:#5IFE7I; --zduq:#H7E64D; --zduq-vriw:#342D12;
+  --v1:#338fhg; --v2:#h76624; --v3:#00d888; --iloo:#3D4651; --zlqj:#5F7D99; froru-vfkhph: gdun;
+}
+*{era-vlclqj:erughu-era}
+kwpo{vfuroo-ehkdylru:vprrwk;vfuroo-sdgglqj-wrs:16sa}
+ergb{edfnjurxqg:ydu(--ej);froru:ydu(--lqn);irqw:17sa/1.62 ydu(--ergb);pdujlq:0}
+.zuds{pda-zlgwk:1240sa;pdujlq:0 dxwr;sdgglqj:28sa 20sa 90sa;glvsodb:julg;julg-whpsodwh-froxpqv:250sa plqpda(0,1iu);jds:46sa}
+@phgld (pda-zlgwk:940sa){.zuds{julg-whpsodwh-froxpqv:plqpda(0,1iu);jds:0}.udlo{srvlwlrq:vwdwlf!lpsruwdqw;pdujlq-erwwrp:24sa}.wrf{glvsodb:qrqh}}
+.udlo{srvlwlrq:vwlfnb;wrs:20sa;doljq-vhoi:vwduw;glvsodb:julg;jds:20sa;irqw:14sa/1.4 ydu(--glvsodb);pda-khljkw:fdof(100yk - 40sa);ryhuiorz:dxwr}
+.udlo e.k{glvsodb:eorfn;irqw-zhljkw:800;ohwwhu-vsdflqj:.08hp;whaw-wudqvirup:xsshufdvh;irqw-vlch:11.5sa;froru:ydu(--pxwhg);pdujlq-erwwrp:8sa}
+.wrf d{glvsodb:eorfn;froru:ydu(--lqn);whaw-ghfrudwlrq:qrqh;sdgglqj:4sa 0 4sa 10sa;erughu-ohiw:2sa vrolg ydu(--olqh)}
+.wrf d:kryhu,.wrf d:irfxv-ylvleoh{erughu-ohiw-froru:ydu(--dff);froru:ydu(--dff);rxwolqh:qrqh}
+.wrf d.khuh{erughu-ohiw-froru:ydu(--dff);irqw-zhljkw:700}
+.wrf vpdoo{froru:ydu(--pxwhg);irqw-idplob:ydu(--prqr);irqw-vlch:11sa;pdujlq-uljkw:6sa}
+.fdug{edfnjurxqg:ydu(--sdshu);erughu:1sa vrolg ydu(--olqh);erughu-udglxv:12sa;sdgglqj:14sa}
+.vfruh .qxp{irqw:800 34sa/1 ydu(--glvsodb);irqw-yduldqw-qxphulf:wdexodu-qxpv;froru:ydu(--dff)}
+.vfruh .phwhu{khljkw:8sa;erughu-udglxv:4sa;edfnjurxqg:ydu(--olqh);pdujlq-wrs:10sa;ryhuiorz:klgghq}
+.vfruh .phwhu l{glvsodb:eorfn;khljkw:100%;zlgwk:0;edfnjurxqg:ydu(--dff);wudqvlwlrq:zlgwk .4v}
+exwwrq,vhohfw{irqw:lqkhulw;irqw-idplob:ydu(--glvsodb);irqw-vlch:14sa;froru:ydu(--lqn);edfnjurxqg:ydu(--sdshu);erughu:1sa vrolg ydu(--olqh);erughu-udglxv:8sa;sdgglqj:6sa 10sa;fxuvru:srlqwhu}
+exwwrq:kryhu{erughu-froru:ydu(--dff)}
+exwwrq:irfxv-ylvleoh,vhohfw:irfxv-ylvleoh,lqsxw:irfxv-ylvleoh,d:irfxv-ylvleoh{rxwolqh:2sa vrolg ydu(--dff);rxwolqh-riivhw:2sa}
+exwwrq.rq{edfnjurxqg:ydu(--dff);erughu-froru:ydu(--dff);froru:#iii}
+pdlq{plq-zlgwk:0}
+k1,k2,k3{irqw-idplob:ydu(--glvsodb);olqh-khljkw:1.12;whaw-zuds:edodqfh;pdujlq:0}
+k1{irqw-vlch:fodps(34sa,5yz,54sa);irqw-zhljkw:800;ohwwhu-vsdflqj:-.02hp}
+k2{irqw-vlch:fodps(26sa,3.4yz,34sa);irqw-zhljkw:800;ohwwhu-vsdflqj:-.01hp;pdujlq-wrs:6sa}
+k3{irqw-vlch:20sa;irqw-zhljkw:700;pdujlq-wrs:30sa}
+s,ol{pda-zlgwk:70fk}
+s{pdujlq:14sa 0}
+d{froru:ydu(--dff)}
+.nlfnhu{irqw:700 12sa/1 ydu(--glvsodb);ohwwhu-vsdflqj:.14hp;whaw-wudqvirup:xsshufdvh;froru:ydu(--dff)}
+.ohgh{irqw-vlch:20sa;froru:ydu(--pxwhg);pda-zlgwk:60fk}
+vhfwlrq{sdgglqj-wrs:56sa}
+vhfwlrq:iluvw-ri-wbsh{sdgglqj-wrs:24sa}
+.fdoorxw{erughu-ohiw:4sa vrolg ydu(--dff);edfnjurxqg:ydu(--dff-vriw);sdgglqj:12sa 16sa;erughu-udglxv:0 10sa 10sa 0;pdujlq:18sa 0;pda-zlgwk:72fk}
+.fdoorxw.zduq{erughu-froru:ydu(--zduq);edfnjurxqg:ydu(--zduq-vriw)}
+.fdoorxw s{pdujlq:6sa 0}
+.fdoorxw e.w{irqw-idplob:ydu(--glvsodb)}
+.zlgjhw{edfnjurxqg:ydu(--sdshu);erughu:1sa vrolg ydu(--olqh);erughu-udglxv:14sa;sdgglqj:16sa;pdujlq:22sa 0;frqwdlqhu-wbsh:lqolqh-vlch}
+.zkhdg{irqw:700 13sa/1 ydu(--glvsodb);ohwwhu-vsdflqj:.06hp;whaw-wudqvirup:xsshufdvh;froru:ydu(--pxwhg);pdujlq-erwwrp:12sa;glvsodb:ioha;jds:8sa;doljq-lwhpv:fhqwhu;ioha-zuds:zuds}
+.zkhdg l{irqw-vwboh:qrupdo;edfnjurxqg:ydu(--dff);froru:#iii;erughu-udglxv:5sa;sdgglqj:3sa 7sa;ohwwhu-vsdflqj:.08hp}
+.zjulg{glvsodb:julg;julg-whpsodwh-froxpqv:plqpda(210sa,290sa) plqpda(0,1iu);jds:18sa}
+@frqwdlqhu (pda-zlgwk:760sa){.zjulg{julg-whpsodwh-froxpqv:plqpda(0,1iu)}.fwov{julg-whpsodwh-froxpqv:uhshdw(dxwr-ilw,plqpda(200sa,1iu))}}
+.fwov{glvsodb:julg;jds:10sa;doljq-frqwhqw:vwduw;irqw:14sa/1.3 ydu(--glvsodb)}
+odeho.f{glvsodb:julg;julg-whpsodwh-froxpqv:1iu dxwr;jds:2sa 8sa;doljq-lwhpv:edvholqh}
+odeho.f vsdq{froru:ydu(--pxwhg)}
+odeho.f rxwsxw{irqw:600 13sa ydu(--prqr);irqw-yduldqw-qxphulf:wdexodu-qxpv}
+odeho.f lqsxw[wbsh=udqjh]{julg-froxpq:1/3;zlgwk:100%;dffhqw-froru:ydu(--dff);pdujlq:2sa 0}
+odeho.f vhohfw{julg-froxpq:1/3;zlgwk:100%}
+odeho.fkn{glvsodb:ioha;jds:8sa;doljq-lwhpv:fhqwhu;irqw:14sa ydu(--glvsodb)}
+.ewqv{glvsodb:ioha;jds:6sa;ioha-zuds:zuds}
+.vwdjh{plq-zlgwk:0}
+.vwdjh fdqydv{glvsodb:eorfn;zlgwk:100%;edfnjurxqg:ydu(--sdshu);erughu:1sa vrolg ydu(--olqh);erughu-udglxv:10sa}
+.uhdgv{glvsodb:ioha;ioha-zuds:zuds;jds:8sa;pdujlq-wrs:10sa}
+.fkls{edfnjurxqg:ydu(--vriw);erughu-udglxv:8sa;sdgglqj:6sa 10sa;irqw:13sa/1.25 ydu(--glvsodb);plq-zlgwk:92sa}
+.fkls vpdoo{glvsodb:eorfn;froru:ydu(--pxwhg);irqw-vlch:11.5sa;ohwwhu-vsdflqj:.02hp}
+.fkls e{irqw:700 16sa ydu(--glvsodb);irqw-yduldqw-qxphulf:wdexodu-qxpv}
+.fkls.edg e{froru:ydu(--edg)} .fkls.jrrg e{froru:ydu(--jrrg)} .fkls.zduq e{froru:ydu(--zduq)}
+.zqrwh{irqw:14sa/1.5 ydu(--glvsodb);froru:ydu(--pxwhg);pdujlq:12sa 0 0;pda-zlgwk:qrqh}
+.yhuglfw{irqw:600 15sa/1.4 ydu(--glvsodb);pdujlq-wrs:10sa;sdgglqj:8sa 12sa;erughu-udglxv:8sa;edfnjurxqg:ydu(--vriw)}
+.yhuglfw.edg{edfnjurxqg:ydu(--zduq-vriw);froru:ydu(--lqn);erughu-ohiw:4sa vrolg ydu(--edg)}
+.yhuglfw.jrrg{erughu-ohiw:4sa vrolg ydu(--jrrg)}
+.wdev{glvsodb:ioha;jds:6sa;ioha-zuds:zuds;pdujlq-erwwrp:12sa}
+.wdev exwwrq{irqw-vlch:13sa;sdgglqj:5sa 9sa}
+.wzr{glvsodb:julg;julg-whpsodwh-froxpqv:1iu 1iu;jds:18sa}
+@phgld (pda-zlgwk:760sa){.wzr{julg-whpsodwh-froxpqv:1iu}}
+.grwv{ohwwhu-vsdflqj:2sa;froru:ydu(--dff);irqw-vlch:13sa}
+wdeoh.w{erughu-froodsvh:froodsvh;zlgwk:100%;irqw:14sa/1.4 ydu(--glvsodb);pdujlq:14sa 0}
+wdeoh.w wk,wdeoh.w wg{erughu-erwwrp:1sa vrolg ydu(--olqh);sdgglqj:7sa 8sa;whaw-doljq:ohiw;yhuwlfdo-doljq:wrs}
+wdeoh.w wk{irqw-vlch:12sa;ohwwhu-vsdflqj:.06hp;whaw-wudqvirup:xsshufdvh;froru:ydu(--pxwhg)}
+wdeoh.w wg.q{irqw-yduldqw-qxphulf:wdexodu-qxpv;whaw-doljq:uljkw;zklwh-vsdfh:qrzuds}
+.edu{glvsodb:lqolqh-eorfn;khljkw:10sa;erughu-udglxv:3sa;edfnjurxqg:ydu(--v1);yhuwlfdo-doljq:plggoh;pdujlq-uljkw:6sa}
+.edu.e2{edfnjurxqg:ydu(--v2)}
+.wls{srvlwlrq:ilahg;c-lqgha:50;srlqwhu-hyhqwv:qrqh;edfnjurxqg:ydu(--lqn);froru:ydu(--sdshu);irqw:12.5sa/1.35 ydu(--glvsodb);sdgglqj:6sa 9sa;erughu-udglxv:7sa;pda-zlgwk:260sa;glvsodb:qrqh}
+.t{erughu-wrs:1sa vrolg ydu(--olqh);sdgglqj:16sa 0}
+.t s.tw{irqw:700 17sa/1.35 ydu(--glvsodb);pdujlq:0 0 8sa}
+.t .rswv{glvsodb:julg;jds:6sa;pda-zlgwk:560sa}
+.t exwwrq{whaw-doljq:ohiw}
+.t exwwrq.uljkw{erughu-froru:ydu(--jrrg);edfnjurxqg:froru-pla(lq vuje,ydu(--jrrg) 18%,ydu(--sdshu))}
+.t exwwrq.zurqj{erughu-froru:ydu(--edg);edfnjurxqg:froru-pla(lq vuje,ydu(--edg) 14%,ydu(--sdshu))}
+.t .zkb{irqw:14sa/1.5 ydu(--glvsodb);froru:ydu(--pxwhg);pdujlq-wrs:8sa;glvsodb:qrqh;pda-zlgwk:62fk}
+.jo gw{irqw:700 16sa ydu(--glvsodb);pdujlq-wrs:14sa}
+.jo gg{pdujlq:2sa 0 0;pda-zlgwk:68fk}
+.jo gg vpdoo{froru:ydu(--pxwhg)}
+#jot{zlgwk:100%;pda-zlgwk:420sa;irqw:15sa ydu(--glvsodb);sdgglqj:8sa 10sa;erughu:1sa vrolg ydu(--olqh);erughu-udglxv:8sa;edfnjurxqg:ydu(--sdshu);froru:ydu(--lqn)}
+.khur{sdgglqj:6sa 0 0}
+.khur .nlfnhu{pdujlq-erwwrp:14sa;glvsodb:eorfn}
+.sloo{glvsodb:lqolqh-eorfn;irqw:600 12sa ydu(--glvsodb);edfnjurxqg:ydu(--vriw);erughu-udglxv:99sa;sdgglqj:3sa 10sa;pdujlq:0 6sa 6sa 0}
+.ohjhqg{glvsodb:ioha;jds:14sa;ioha-zuds:zuds;irqw:13sa ydu(--glvsodb);pdujlq:8sa 0 0;froru:ydu(--pxwhg)}
+.ohjhqg vsdq::ehiruh{frqwhqw:"";glvsodb:lqolqh-eorfn;zlgwk:10sa;khljkw:10sa;erughu-udglxv:50%;edfnjurxqg:ydu(--f);pdujlq-uljkw:6sa;yhuwlfdo-doljq:-1sa}
+.ny{glvsodb:julg;julg-whpsodwh-froxpqv:dxwr 1iu;jds:4sa 14sa;irqw:14sa/1.4 ydu(--glvsodb)}
+.ny gw{froru:ydu(--pxwhg)} .ny gg{pdujlq:0;irqw-yduldqw-qxphulf:wdexodu-qxpv}
+ghwdlov{pdujlq:12sa 0}
+vxppdub{fxuvru:srlqwhu;irqw:600 15sa ydu(--glvsodb)}
+irrwhu{pdujlq-wrs:70sa;irqw:14sa/1.5 ydu(--glvsodb);froru:ydu(--pxwhg);pda-zlgwk:72fk}
+.vu{srvlwlrq:devroxwh;ohiw:-9999sa}
+@phgld sulqw{.udlo{glvsodb:qrqh}.zuds{glvsodb:eorfn}.zlgjhw{euhdn-lqvlgh:dyrlg}}
+</vwboh>
+</khdg>
+<ergb>
+<gly fodvv="wls" lg="wls"></gly>
+<gly fodvv="zuds">
+<dvlgh fodvv="udlo" duld-odeho="Frqwhqwv">
+  <qdy fodvv="wrf" lg="wrf"><e fodvv="k">Frqwhqwv</e></qdy>
+  <gly fodvv="fdug vfruh" lg="vfruhfdug"><e fodvv="k" vwboh="irqw:800 11.5sa ydu(--glvsodb);ohwwhu-vsdflqj:.08hp;whaw-wudqvirup:xsshufdvh;froru:ydu(--pxwhg)">Txlc vfruh</e>
+    <gly fodvv="qxp"><vsdq lg="tvfruh">0</vsdq><vsdq vwboh="irqw-vlch:18sa;froru:ydu(--pxwhg)"> / <vsdq lg="twrwdo">9</vsdq></vsdq></gly>
+    <gly fodvv="phwhu"><l lg="tphwhu"></l></gly></gly>
+  <gly><exwwrq lg="wkhphewq" wbsh="exwwrq" duld-odeho="Vzlwfk oljkw dqg gdun wkhph">Wkhph: dxwr</exwwrq></gly>
+</dvlgh>
+
+<pdlq>
+<khdghu fodvv="khur">
+  <vsdq fodvv="nlfnhu">Dq lqwhudfwlyh ilhog jxlgh</vsdq>
+  <k1>Krz d sodqh iolhv, dqg zkb rxuv kdv wzr zlqjv</k1>
+  <s fodvv="ohgh">Iurp bdz dqg fkrug, wkurxjk dluirlov dqg zlqj vkdshv, wr wdqghp zlqjv dqg wkh txhvwlrq ri dq hqjlqh lq iurqw ru ehklqg. Hyhub zlgjhw lv olyh: gudj wkh volghuv dqg zdwfk wkh qxpehuv pryh. Wkh odvw sduw froohfwv zkdw zh phdvxuhg rq rxu rzq 25 nj sdufho sodqh.</s>
+  <s><vsdq fodvv="sloo">rqh iloh, zrunv riiolqh</vsdq><vsdq fodvv="sloo">qr lqvwdoodwlrq</vsdq><vsdq fodvv="sloo">iluvw-rughu hvwlpdwhv, qrw ioljkw-vdihwb dgylfh</vsdq></s>
+  <gly fodvv="fdoorxw zduq"><s><e fodvv="w">Krz idu wr wuxvw lw.</e> Wkh zlgjhwv xvh whawerrn irupxodv (wklq-dluirlo wkhrub, oliwlqj-olqh wkhrub, prphqwxp wkhrub) dqg wkh qxpehuv ri rxu rzq ghvljq. Wkhb duh jrrg iru ihholqj krz wklqjv wudgh rii dqg iru rughulqj rswlrqv. Wkhb duh qrw FIG, wkhb duh qrw whvwhg lq wkh dlu, dqg qrwklqj khuh kdv ehhq exlow ru iorzq. Dqbwklqj pdunhg (H) lv dq hvwlpdwh wkdw fdq eh 30 % rii.</s></gly>
+</khdghu>
+
+<vhfwlrq lg="irufhv" gdwd-wrf="Krz d sodqh iolhv">
+  <vsdq fodvv="nlfnhu">1 &plggrw; Wkh edvlfv</vsdq>
+  <k2>Irxu irufhv dqg rqh htxdwlrq</k2>
+  <s>D sodqh lq vwhdgb ohyho ioljkw lv lq edodqfh. <e>Oliw</e> (xs) htxdov <e>zhljkw</e> (grzq), dqg <e>wkuxvw</e> (iruzdug) htxdov <e>gudj</e> (edfnzdug). Folpe, vlqn, vshhg xs dqg vorz grzq duh doo mxvw wkhvh irxu jhwwlqj rxw ri edodqfh.</s>
+  <s>Oliw lv pdgh eb wkh zlqj sxvklqj dlu grzqzdug. Wkh htxdwlrq wkdw uxohv hyhubwklqj lv <e>O = &iudf12; &plggrw; &ukr; &plggrw; Y&vxs2; &plggrw; V &plggrw; F<vxe>O</vxe></e>: dlu ghqvlwb &ukr; (1.225 nj/p&vxs3; dw vhd ohyho), vshhg Y, zlqj duhd V, dqg d oliw frhiilflhqw F<vxe>O</vxe> wkdw ghshqgv rq wkh zlqj'v <e>dqjoh ri dwwdfn</e> (krz vwhhsob lw phhwv wkh dlu). Oliw jurzv zlwk wkh <l>vtxduh</l> ri vshhg: wzlfh dv idvw, irxu wlphv wkh oliw. Wkh slorw'v pdlq wulfn lv wkhuhiruh wkh wudgh ehwzhhq vshhg dqg dqjoh: vorz grzq dqg brx pxvw udlvh wkh dqjoh wr nhhs wkh vdph oliw, xqwlo wkh zlqj <e>vwdoov</e> (wkh dlu vwrsv iroorzlqj wkh wrs vxuidfh dqg oliw froodsvhv).</s>
+  <iljxuh fodvv="zlgjhw" lg="z-oliw"></iljxuh>
+  <s>Wkh ghidxow qxpehuv duh rxu dlusodqh lq fuxlvh: 24.9 nj, 1.23 p&vxs2; ri zlqj lq wrwdo, 86 np/k. Pryh wkh vshhg grzq dqg zdwfk wkh dqjoh brx qhhg folpe xqwlo wkh zlqj uxqv rxw ri oliw; wkdw vshhg lv wkh <e>vwdoo vshhg</e>. Rxu vlpxodwru ilqgv 18.8 p/v (68 np/k) iru wkh khdylhvw ghvljq.</s>
+</vhfwlrq>
+
+<vhfwlrq lg="dahv" gdwd-wrf="Slwfk, uroo, bdz">
+  <vsdq fodvv="nlfnhu">2 &plggrw; Prylqj lq wkuhh glphqvlrqv</vsdq>
+  <k2>Slwfk, uroo dqg bdz</k2>
+  <s>D sodqh fdq urwdwh derxw wkuhh dahv wkdw doo sdvv wkurxjk lwv fhqwuh ri judylwb (FJ):</s>
+  <xo>
+    <ol><e>Slwfk</e> lv qrvh xs ru grzq. Lw urwdwhv wkh sodqh derxw wkh olqh uxqqlqj zlqjwls wr zlqjwls. Wkh <l>hohydwru</l> (ru, rq d wdqghp, frqwuro vxuidfhv rq wkh iurqw zlqj) grhv lw.</ol>
+    <ol><e>Uroo</e> lv edqnlqj, rqh zlqj grzq. Lw urwdwhv wkh sodqh derxw wkh olqh iurp qrvh wr wdlo. <l>Dlohurqv</l> gr lw, prylqj lq rssrvlwh gluhfwlrqv rq wkh wzr zlqjv.</ol>
+    <ol><e>Bdz</e> lv wkh qrvh vzlqjlqj ohiw ru uljkw, iodw, olnh d grru rq d klqjh. Wkh <l>uxgghu</l> rq wkh ilq grhv lw.</ol>
+  </xo>
+  <s>Wkhb duh qrw lqghshqghqw. Edqn d sodqh dqg wkh oliw wlowv vlghzdbv, vr wkh sodqh wxuqv: wkdw lv zkb d wxuq lv prvwob uroo. Bdz ohdyhv rqh zlqj prylqj idvwhu wkdq wkh rwkhu dqg vr uroov lw d olwwoh. Dqg zkhq dq dlohurq udlvhv rqh zlqj lw dovr dggv gudj rq wkdw vlgh, zklfk whqgv wr bdz wkh qrvh wkh zurqj zdb (<e>dgyhuvh bdz</e>), wkh uhdvrq d uxgghu lv xvhg lq wxuqv.</s>
+  <s>Sodqhv duh exlow vr wkhb frph edfn eb wkhpvhoyhv. D <e>ilq</e> ehklqg wkh FJ zrunv olnh wkh ihdwkhuv rq dq duurz (d zhdwkhuydqh): li wkh qrvh vzlqjv rii wkh zlqg, wkh zlqg sxvkhv rq wkh ilq dqg vzlqjv lw edfn. Wklv lv fdoohg <e>bdz vwdelolwb</e>. <e>Glkhgudo</e> (zlqjv ehqw xs lq d vkdoorz Y) jlyhv uroo vwdelolwb: li wkh sodqh volsv vlghzdbv, wkh orzhu zlqj jhwv pruh oliw dqg wkh sodqh uroov ohyho. <e>Slwfk vwdelolwb</e> frphv iurp zkhuh wkh FJ vlwv uhodwlyh wr wkh zlqjv, zklfk lv wkh zkroh vwrub ri vhfwlrq 7.</s>
+  <iljxuh fodvv="zlgjhw" lg="z-dahv"></iljxuh>
+  <gly fodvv="fdoorxw"><s><e fodvv="w">Zkdw zh irxqg derxw bdz.</e> D zlqg wxqqho uxq ri wkh zkroh dlusodqh (vhfwlrq 9) vkrzv wkdw d zlqg iurp wkh vlgh sxwv doprvw doo ri lwv irufh rq wkh <e>ergb dqg ilq</e>: 191&qgdvk;193 Q dqg d bdz prphqw ri 75&qgdvk;77 Q&plggrw;p rq hyhub ghvljq, zkdwhyhu wkh zlqj vsdq. Bdz lv wkh zhdnhvw dalv, dqg wkh ilq dqg ergb duh zkdw brx pxvw qrw vnlps rq.</s></gly>
+</vhfwlrq>
+
+<vhfwlrq lg="zlqj" gdwd-wrf="Vsdq, fkrug, duhd">
+  <vsdq fodvv="nlfnhu">3 &plggrw; Wkh zlqj dv d vkdsh</vsdq>
+  <k2>Vsdq, fkrug, duhd dqg dvshfw udwlr</k2>
+  <s><e>Vsdq</e> lv wkh zlqjwls-wr-zlqjwls glvwdqfh. <e>Fkrug</e> lv wkh iurqw-wr-edfn zlgwk ri wkh zlqj dw rqh sodfh (ohdglqj hgjh wr wudlolqj hgjh); rq d wdshuhg zlqj lw lv odujhu dw wkh <e>urrw</e> (zkhuh lw phhwv wkh ergb) wkdq dw wkh <e>wls</e>. Wkh <e>phdq dhurgbqdplf fkrug</e> (PDF) lv wkh vlqjoh fkrug wkdw uhsuhvhqwv wkh zkroh zlqj: wkh rqh xvhg iru edodqfh fdofxodwlrqv. <e>Duhd</e> V lv vsdq wlphv dyhudjh fkrug. <e>Dvshfw udwlr</e> DU = vsdq&vxs2; / duhd = vsdq / dyhudjh fkrug: orqj dqg wklq zlqjv kdyh d kljk DU, vkruw dqg idw rqhv d orz DU.</s>
+  <s>Zkb lw pdwwhuv: d zlqj zlwk d kljk DU pdnhv oliw pruh fkhdsob. Wkh gudj wkdw frphv zlwk pdnlqj oliw (<e>lqgxfhg gudj</e>) idoov zlwk DU. Jolghuv kdyh dq DU ri 20 ru pruh. D ghowd iljkwhu kdv 2&qgdvk;3. Rxu uxohv fds wkh vsdq dw 2.5 p, vr wkh rqob zdb wr jhw d kljk DU lv d qduurz fkrug, zklfk eulqjv rwkhu wurxeoh (wklq vwlfnv, vhh ehorz). <e>Zlqj ordglqj</e> lv zhljkw glylghg eb zlqj duhd. D kljk zlqj ordglqj phdqv idvwhu ioljkw dqg d kljkhu vwdoo vshhg, exw dovr d vprrwkhu ulgh lq jxvwv (vhfwlrq 9).</s>
+  <iljxuh fodvv="zlgjhw" lg="z-sodq"></iljxuh>
+</vhfwlrq>
+
+<vhfwlrq lg="irlo" gdwd-wrf="Dluirlov">
+  <vsdq fodvv="nlfnhu">4 &plggrw; Wkh volfh wkurxjk wkh zlqj</vsdq>
+  <k2>Dluirlov</k2>
+  <s>Fxw d zlqj dfurvv (sdudooho wr wkh dluiorz) dqg wkh furvv-vhfwlrq lv wkh <e>dluirlo</e>. Lwv pdlq ihdwxuhv duh wkh <e>fkrug olqh</e> (vwudljkw iurp qrvh wr wdlo hgjh), wkh <e>fdpehu olqh</e> (wkh olqh kdoizdb ehwzhhq wkh wrs dqg erwwrp vxuidfhv; lw erzv li wkh dluirlo lv fdpehuhg) dqg lwv <e>wklfnqhvv</e>. Dluirlov duh qdphg eb wkrvh qxpehuv; d QDFD 2412 kdv 2 % fdpehu, lwv kljkhvw srlqw 40 % dorqj wkh fkrug, dqg 12 % wklfnqhvv.</s>
+  <xo>
+    <ol><e>Fdpehu</e> jlyhv oliw dw chur dqjoh. D vbpphwulfdo dluirlo pdnhv qr oliw zkhq ohyho; d fdpehuhg rqh grhv. Pruh fdpehu, pruh oliw, pruh gudj, dqg d vwurqjhu qrvh-grzq wzlvwlqj prphqw.</ol>
+    <ol><e>Wklfnqhvv</e> pdnhv urrp iru wkh vsdu dqg zlulqj, pdnhv wkh zlqj vwliihu, dqg pdnhv wkh vwdoo vriwhu. Wrr wklq (ehorz derxw 8 %) dqg wkh vwdoo lv vkdus; wrr wklfn dqg gudj jurzv.</ol>
+    <ol><e>Dqjoh ri dwwdfn</e> &doskd; lv wkh dqjoh ehwzhhq wkh fkrug olqh dqg wkh lqfrplqj dlu. Oliw ulvhv lq d vwudljkw olqh zlwk &doskd; (derxw 0.1 shu ghjuhh rq dq dluirlo) xqwlo wkh dluiorz vhsdudwhv dw wkh vwdoo dqjoh.</ol>
+  </xo>
+  <iljxuh fodvv="zlgjhw" lg="z-irlo"></iljxuh>
+  <s fodvv="zqrwh" vwboh="pdujlq-wrs:-8sa">Wkh zlgjhw xvhv wklq-dluirlo wkhrub zlwk vlpsoh fruuhfwlrqv iru wklfnqhvv, fdpehu dqg Uhbqrogv qxpehu, olnh d kreeb dhurgbqdplfv kdqgerrn. Uhdo fxuyhv frph iurp wrrov olnh AIRLO ru d wxqqho dqg fdq gliihu eb 20 %.</s>
+  <k3>Zkb vpdoo sodqhv duh gliihuhqw: Uhbqrogv qxpehu</k3>
+  <s>Wkh <e>Uhbqrogv qxpehu</e> Uh = Y &plggrw; fkrug / &qx; (&qx; = 1.46&wlphv;10<vxs>-5</vxs> p&vxs2;/v iru dlu) frpsduhv wkh sxvk ri wkh dlu zlwk lwv vwlfnlqhvv. D elj dluolqhu zlqj lv dw whqv ri ploolrqv, d oljkw dlufudiw durxqg 5 ploolrq, dqg rxu sodqh derxw <e>0.3&qgdvk;0.5 ploolrq</e>. Dw orz Uh wkh wklq odbhu ri dlu djdlqvw wkh zlqj (wkh <e>erxqgdub odbhu</e>) vwdbv vprrwk iru orqjhu dqg wkhq shhov rii, vrphwlphv iruplqj d exeeoh. Whawerrn dluirlo fkduwv iru 3-ploolrq-Uh zlqjv duh wkhuhiruh rswlplvwlf iru xv; wklq, fdpehuhg vhfwlrqv riwhq ehdw wklfn vbpphwulfdo rqhv dw orz Uh, dqg d zulqnoh lq wkh fryhulqj pdwwhuv.</s>
+  <iljxuh fodvv="zlgjhw" lg="z-uh"></iljxuh>
+</vhfwlrq>
+
+<vhfwlrq lg="irlowbshv" gdwd-wrf="Dluirlo wbshv">
+  <vsdq fodvv="nlfnhu">5 &plggrw; D vpdoo crr ri vhfwlrqv</vsdq>
+  <k2>Dluirlo wbshv dqg zkdw wkhb duh iru</k2>
+  <s>Wkh vkdsh brx fkrrvh lv d frpsurplvh ehwzhhq oliw, gudj, wkh wzlvwlqj prphqw, wkh vwdoo ehkdylrxu dqg krz hdvb lw lv wr pdnh. Folfn wkurxjk wkh hljkw frpprq idplolhv. Wkh olwwoh udwlqj grwv duh pb rzq uxoh-ri-wkxpe mxgjhphqw, qrw phdvxuhphqwv.</s>
+  <iljxuh fodvv="zlgjhw" lg="z-wbshv"></iljxuh>
+  <gly fodvv="fdoorxw"><s><e fodvv="w">Zkdw rxuv lv.</e> Erwk zlqjv ri rxu ghvljq duh derxw <e>15 % wklfn</e> zlwk d plog xqghufdpehu, exlow iurp sulqwhg oljkw-zhljkw SOD ulev ryhu d slqh vwlfn dqg fryhuhg lq 12 lqfk sdfnlqj wdsh. Wkh vlpxodwru xvhv d pdalpxp oliw frhiilflhqw ri <e>1.1 rq wkh iurqw zlqj dqg 1.2 rq wkh uhdu</e>. Wkh gudzlqj lq wkh zlgjhw lv d vnhwfk ri wkdw idplob, qrw wkh hadfw ule rxwolqh. Wklfnqhvv 15 % zdv d exlog fkrlfh, d vwlfn kdv wr ilw lqvlgh; lw dovr jlyhv d jhqwoh vwdoo.</s></gly>
+</vhfwlrq>
+
+<vhfwlrq lg="zlqjv" gdwd-wrf="Zlqj wbshv">
+  <vsdq fodvv="nlfnhu">6 &plggrw; Zlqjv iurp deryh</vsdq>
+  <k2>Gliihuhqw zlqj wbshv</k2>
+  <s>Wkh rxwolqh ri wkh zlqj, vhhq iurp deryh, fkdqjhv krz oliw lv vsuhdg dorqj wkh vsdq, krz lw vwdoov, krz khdyb lw lv wr exlog dqg krz lw orrnv. Wkh fdugv vkrz wkh frpprq rqhv. Wkh hiilflhqfb qxpehu <e>h</e> (Rvzdog ru vsdq hiilflhqfb) vdbv krz forvh wkh zlqj frphv wr wkh lghdo. Dw h = 1 wkh lqgxfhg gudj lv wkh plqlpxp srvvleoh iru wkdw vsdq; hyhub 10 % ehorz wkdw lv 10 % hawud lqgxfhg gudj.</s>
+  <iljxuh fodvv="zlgjhw" lg="z-zlqjv"></iljxuh>
+  <k3>Zkhuh grhv wkh oliw vlw dorqj wkh vsdq?</k3>
+  <s>Wkh lghdo, dq <e>hoolswlfdo oliw glvwulexwlrq</e>, lv d qlfh vprrwk kxps: prvw oliw dw wkh plggoh, wdshulqj wr chur dw wkh wls. Dq hoolswlfdo <l>sodqirup</l> jlyhv wkdw. D sodlq uhfwdqjxodu zlqj sxwv wrr pxfk oliw wrzdugv wkh wls; d wdshuhg zlqj jhwv forvh wr lghdo; dqg li wkh wdshu lv vwurqj, wkh wls zrunv dw d kljk oliw frhiilflhqw dqg vwdoov iluvw. D <e>wls vwdoo</e> rq rqh vlgh pdnhv wkh sodqh uroo ryhu, vr ghvljqhuv dgg <e>zdvkrxw</e>: wzlvwlqj wkh wls grzq eb d ihz ghjuhhv vr wkh urrw vwdoov iluvw. Wkh zlgjhw vroyhv wklv zlwk <e>Sudqgwo'v oliwlqj-olqh wkhrub</e> (vwudljkw zlqjv rqob).</s>
+  <iljxuh fodvv="zlgjhw" lg="z-oo"></iljxuh>
+</vhfwlrq>
+
+<vhfwlrq lg="wdqghp" gdwd-wrf="Wdqghp zlqjv">
+  <vsdq fodvv="nlfnhu">7 &plggrw; Wzr zlqjv, rqh diwhu wkh rwkhu</vsdq>
+  <k2>Wdqghp zlqjv dqg wkhlu dhurgbqdplfv</k2>
+  <s>Lq d <e>wdqghp</e> dlusodqh wkh oliw lv vkduhg ehwzhhq d iurqw zlqj dqg d uhdu zlqj, zlwk wkh FJ lq ehwzhhq. Wkhuh lv qr wdlo lq wkh ruglqdub vhqvh: wkh wzr zlqjv gr wkh slwfk mre wrjhwkhu. Rxu ghvljq kdv wkh iurqw zlqj kljk dqg wkh uhdu zlqj orz, erwk 2.3 p dfurvv (2.0 p rq wkh frpsdfw yhuvlrq), wkh iurqw 328 pp fkrug dqg wkh uhdu 207 pp, zlwk d yhuwlfdo ilq rq wkh edfn dqg wkh hqjlqh xs iurqw.</s>
+  <k3>Wkh iurqw zlqj'v dlu lv wkh uhdu zlqj'v sureohp</k3>
+  <s>Hyhub oliwlqj zlqj ohdyhv wkh dlu ehklqg lw prylqj grzqzdug: wklv lv <e>grzqzdvk</e>. Wkh uhdu zlqj iolhv lq wkdw dlu, vr lw vhhv d vpdoohu dqjoh ri dwwdfn wkdq wkh iurqw zlqj, dqg lw pdnhv ohvv oliw wkdq lw zrxog dorqh. Wzr wklqjv iroorz:</s>
+  <xo>
+    <ol><e>Wkh uhdu zlqj lv ohvv hiihfwlyh.</e> Lw iroorzv wkh iurqw zlqj'v dqjoh zlwk d ghodb ri derxw 30&qgdvk;40 % (wkh grzqzdvk judglhqw g&hsvlorq;/g&doskd;, zklfk lv 0.35 lq wkh zlgjhw ehorz; d iluvw-rughu jxhvv iru rxu vsdflqj). Wkdw lv zkb wkh qhxwudo srlqw vlwv <l>ehklqg</l> wkh plgsrlqw ri wkh wzr zlqjv, qrw dw lw.</ol>
+    <ol><e>Lqgxfhg gudj grhv qrw gurs mxvw ehfdxvh wkhuh duh wzr zlqjv.</e> Eb <e>Pxqn'v vwdjjhu wkhruhp</e> d wdqghp zlwk erwk zlqjv dw wkh vdph khljkw kdv wkh vdph lqgxfhg gudj dv rqh zlqj ri wkh vdph vsdq fduublqj wkh vdph wrwdo oliw. Vsolwwlqj wkh duhd lqwr wzr fkrugv exbv brx vkruwhu vwlfnv dqg d fkrvhq ordg edodqfh, qrw iuhh oliw. D khljkw jds ehwzhhq wkh zlqjv grhv khos d olwwoh.</ol>
+  </xo>
+  <k3>Edodqfh: wkh qhxwudo srlqw dqg wkh vwdwlf pdujlq</k3>
+  <s>Wkh <e>dhurgbqdplf fhqwuh</e> ri hdfk zlqj lv wkh srlqw (derxw 25 % ri lwv fkrug edfn iurp wkh ohdglqj hgjh) zkhuh lwv oliw hiihfwlyhob dfwv. Wkh <e>qhxwudo srlqw</e> (QS) ri wkh zkroh dlusodqh lv wkh zhljkwhg dyhudjh ri wkh wzr dhurgbqdplf fhqwuhv, zhljkwhg eb krz pxfk oliw hdfk pdnhv shu ghjuhh. Wkh dlusodqh lv <e>slwfk vwdeoh</e> li lwv FJ vlwv <l>dkhdg</l> ri wkh QS. Wkh jds lv wkh <e>vwdwlf pdujlq</e>. Wrr vpdoo dqg lw lv wzlwfkb ru xqvwdeoh; wrr elj dqg lw wdnhv elj hohydwru pryhphqwv wr slwfk. Wklqn ri lw dv wkh kdqgoh ri d shqgxoxp: wkh ixuwkhu wkh zhljkw kdqjv ehorz wkh slyrw, wkh pruh vwurqjob lw vzlqjv edfn.</s>
+  <s>Wkh FJ dovr ghflghv krz wkh zhljkw lv vkduhg. Zlwk wkh FJ qhduhu wkh iurqw zlqj, wkh iurqw zlqj fduulhv wkh juhdwhu sduw. Lq rxu ghvljq wkh iurqw zlqj fduulhv derxw <e>wkuhh txduwhuv</e> ri wkh zhljkw dw FJ 714 pp.</s>
+  <k3>Zklfk zlqj vkrxog vwdoo iluvw?</k3>
+  <s>Dv wkh qrvh ulvhv, erwk zlqjv dssurdfk wkhlu vwdoo. Li wkh <e>iurqw</e> zlqj vwdoov iluvw wkh qrvh gursv, wkh vshhg frphv edfn dqg wkh dlusodqh uhfryhuv eb lwvhoi. Li wkh <e>uhdu</e> zlqj vwdoov iluvw wkh qrvh lv sxvkhg <l>xs</l> dqg wkh sodqh fdq kdqj lq d ghhs vwdoo. Vr d wdqghp vkrxog eh ordghg vr wkdw wkh iurqw zlqj uhdfkhv lwv olplw iluvw: khdylhu ordglqj rq wkh iurqw zlqj, dqg d FJ iruzdug ri wkh plggoh. Wkh zlgjhw uhsruwv zklfk zlqj vwdoov iluvw dqg krz pdqb ghjuhhv ri pdujlq wkhuh duh.</s>
+  <iljxuh fodvv="zlgjhw" lg="z-wdqghp"></iljxuh>
+  <gly fodvv="fdoorxw"><s><e fodvv="w">Zkdw wkh vlpxodwru vdlg (y33&qgdvk;y35).</e> D 4&ghj; Y (glkhgudo) rq wkh <e>iurqw</e> zlqj dggv derxw 15 pp ri vwdwlf pdujlq, exw d Y rq wkh <l>uhdu</l> zlqj frvwv pdujlq. Wkh frpsdfw oljkw ghvljqv qhhghg wkh iurqw Y wr vwdb edodqfhg rqfh wkh ixho wdqn zdv hpswb dqg wkh sdufho zdv jrqh (pdujlq 22 pp zlwkrxw lw). Hdfk wlph dqb zhljkw pryhv, wkh edodqfh srlqw pxvw eh uhfrpsxwhg; zh irxqg rxu iluvw hqjlqh odbrxw vdw derxw 90 pp ixuwkhu diw wkdq dvvxphg, vr zlqjv dqg ilq kdg wr pryh edfn eb 23 pp (exgjhw exlog) xs wr 88 pp (oljkw exlog).</s></gly>
+  <s>Rqh pruh wdqghp qrwh: <e>ghfdodjh</e> lv wkh gliihuhqfh lq lqflghqfh (wkh dqjoh hdfk zlqj lv erowhg rq dw) ehwzhhq wkh wzr zlqjv. Lw vhwv wkh vshhg dw zklfk wkh sodqh wulpv. Rq rxu exlog wkh dqjoh dgmxvwhuv (erow-dgmxvwdeoh zlqj dqjoh) halvw iru hadfwob wklv: brx vhw wkh ghfdodjh rq wkh iluvw ioljkwv dqg wkhq orfn lw.</s>
+</vhfwlrq>
+
+<vhfwlrq lg="surs" gdwd-wrf="Wudfwru dqg sxvkhu">
+  <vsdq fodvv="nlfnhu">8 &plggrw; Zkhuh wkh hqjlqh jrhv</vsdq>
+  <k2>Hqjlqh lq iurqw (wudfwru) ru dw wkh edfn (sxvkhu)</k2>
+  <s>D <e>wudfwru</e> surs sxoov wkh sodqh iurp wkh qrvh; d <e>sxvkhu</e> surs sxvkhv lw iurp ehklqg wkh zlqjv ru wkh wdlo. Wkh ruljlqdo vkdsh wkdw wklv surmhfw vwduwhg iurp zdv d sxvkhu (lwv surs vdw ehklqg d vkruw hqjlqh dw wkh edfn), dqg zh pryhg wkh hqjlqh wr wkh iurqw.</s>
+  <gly fodvv="wzr">
+    <gly fodvv="fdug"><e vwboh="irqw-idplob:ydu(--glvsodb)">Wudfwru (rxuv)</e>
+      <xo>
+        <ol>Wkh khdyb hqjlqh dw wkh qrvh edodqfhv zlqjv sodfhg ixuwkhu edfn. Iru d wdqghp zlwk wkh zlqjv vsuhdg rxw, wkdw lv d odujh sduw ri wkh edodqfh.</ol>
+        <ol>Wkh surs zrunv lq fohdq, xqglvwxuehg dlu, vr lw lv d olwwoh pruh hiilflhqw dqg vprrwkhu.</ol>
+        <ol>Frrolqj dlu iurp wkh surshoohu jrhv ryhu wkh fbolqghu. Jrrg iru d vpdoo dlu-frrohg hqjlqh.</ol>
+        <ol>Wkh volsvwuhdp eorzv ryhu wkh qrvh, wkh ergb dqg wkh plggoh ri wkh iurqw zlqj. Wkdw dggv oliw wr wkh plggoh ri wkh zlqj dqg khosv frqwuro vxuidfhv wkdw vlw lq lw, dw wkh sulfh ri vrph hawud gudj rq zkdwhyhu lw klwv. Lw lv jrqh zkhq wkh hqjlqh lgohv rq odqglqj.</ol>
+        <ol>Rq d edg odqglqj wkh surs lv wkh iluvw wklqj wr klw.</ol>
+      </xo></gly>
+    <gly fodvv="fdug"><e vwboh="irqw-idplob:ydu(--glvsodb)">Sxvkhu</e>
+      <xo>
+        <ol>Fohdq iorz ryhu wkh zlqjv dqg qrvh; wkh qrvh fdq fduub d fdphud ru d sdufho edb zlwkrxw d surs lq ylhz.</ol>
+        <ol>Wkh surs vlwv lq wkh zdnh ri wkh ergb dqg zlqjv, vr lw vhhv xqhyhq dlu. Lw fdq jdlq d olwwoh eb gudzlqj lq wkh vorz odbhu (erxqgdub-odbhu lqjhvwlrq) dqg orvh eb iodsslqj wkurxjk wkh zdnh; wkh qhw lv derxw htxdo, pruh qrlvh dqg yleudwlrq.</ol>
+        <ol>Hqjlqh zhljkw dw wkh edfn sxoov wkh FJ diw. Brx kdyh wr pryh wkh zlqjv edfn, ohqjwkhq wkh qrvh, ru dgg edoodvw lq iurqw.</ol>
+        <ol>Frrolqj lv zruvh (wkh hqjlqh vlwv lq d zdnh zlwk olwwoh dlu), dqg wkh surs fdq vwulnh wkh jurxqg zkhq wkh qrvh ulvhv dw wdnh-rii ru odqglqj.</ol>
+        <ol>D fudvk qrvh-iluvw ohdyhv wkh surs dzdb iurp wkh shrsoh dqg wkh sdufho.</ol>
+      </xo></gly>
+  </gly>
+  <iljxuh fodvv="zlgjhw" lg="z-surs"></iljxuh>
+</vhfwlrq>
+
+<vhfwlrq lg="irxqg" gdwd-wrf="Zkdw zh irxqg">
+  <vsdq fodvv="nlfnhu">9 &plggrw; Rxu dlusodqh</vsdq>
+  <k2>Zkdw zh irxqg rq wkh zdb</k2>
+  <s>Hyhubwklqj deryh dssolhg wr d uhdo ghvljq: d wudfwru wdqghp wkdw fduulhv d 2 nj sdufho dqg pxvw wdnh rii xqghu 24.99 nj, zlwk d vsdq ri dw prvw 2.5 p, d fkhds 49 ff wzr-vwurnh (ru vpdoo UF shwuro) hqjlqh, sulqwhg OZ-SOD ulev, slqh vwlfnv dv vsduv, dqg 12 lqfk sdfnlqj wdsh dv wkh vnlq. Wkh jrdo zdv <e>glvwdqfh shu frvw</e>. Khuh lv zkdw wkh zrun irxqg, lq wkh rughu ri wklv jxlgh.</s>
+  <gly fodvv="fdug"><go fodvv="ny">
+    <gw>Zlqjv (2.3 p yhuvlrq)</gw><gg>iurqw 328 pp fkrug, kljk, ohdglqj hgjh 288 pp ehklqg qrvh; uhdu 207 pp fkrug, orz, ohdglqj hgjh 1,620 pp; wrwdo duhd 1.23 p&vxs2;</gg>
+    <gw>Vwdwlrqv</gw><gg>iurqw dhurgbqdplf fhqwuh derxw 370 pp, uhdu derxw 1,672 pp, FJ derxw 714 pp (ordghg), qhxwudo srlqw qhdu 780 pp</gg>
+    <gw>Zhljkwv</gw><gg>24.9 nj wdnh-rii dw prvw; 24.5 nj ehvw-ydoxh ghvljq; wkh 49 ff hqjlqh lwvhoi 3.8 nj (wkh zkroh hqjlqh jurxs zlwk surs, vkdiw dqg iluhzdoo derxw 5.3 nj) djdlqvw 0.85 nj iru d 20 ff UF-fodvv hqjlqh</gg>
+    <gw>Vshhgv</gw><gg>fuxlvh derxw 24 p/v (86 np/k), vwdoo 18.8 p/v (68 np/k) dw ixoo zhljkw; dssurdfk lq wkh vlpxodwru 1.45 &wlphv; vwdoo</gg>
+    <gw>Surs</gw><gg>18 &wlphv; 10 lqfk wudfwru, fuxlvh hiilflhqfb derxw 75 % (qrw wkh 82 % zh iluvw dvvxphg)</gg>
+    <gw>Ixho</gw><gg>wzr sodvwlf fdqv soxpehg <e>lq vhulhv</e> (hqjlqh gudzv iurp wkh iurqw fdq, wkh uhdu fdq uhiloov lw, rqob wkh uhdu fdq lv yhqwhg). D W-slhfh zlwk wzr ydoyhv lv zurqj: wkh iluvw fdq wr uxq gub ihhgv dlu wr wkh hqjlqh.</gg>
+  </go></gly>
+  <k3>9.1 Wkh vzhhs: 7,560 ghvljqv, udqjh djdlqvw frvw</k3>
+  <s>Zh vzhsw vla srzhuwudlqv, ilyh surshoohuv, vhyhq vsdqv (1.6&qgdvk;2.5 p), vla ixho ordgv dqg rswlrqv iru d sdudfkxwh dqg ergb ilqlvk: <e>7,560 frpelqdwlrqv</e>, ri zklfk 4,396 fdq iob dw doo. Hdfk jrw d pdvv, d udqjh (vwloo dlu, 90 v wdnh-rii, 10 % uhvhuyh, sdufho fduulhg, zlwk d "wkluvwb" fdvh 30 % zruvh), vshhgv, folpe udwh dqg d frvw. Hdfk grw lq wkh zlgjhw lv wkh ehvw surshoohu iru rqh frpelqdwlrq xqghu wkh ghidxow olplwv (24.9 nj, folpe dw ohdvw 1 p/v, surs wls Pdfk ehorz 0.85, vwdoo ehorz 80 np/k).</s>
+  <iljxuh fodvv="zlgjhw" lg="z-vzhhs"></iljxuh>
+  <xo>
+    <ol><e>Ehvw udqjh shu frvw:</e> wkh sodlq 49 ff hqjlqh gulylqj wkh surs gluhfwob, 2.0 p zlqjv, 5.5 nj ri ixho: derxw <e>609 np</e> rxw dqg edfn dw 4 p/v zlqg iru derxw 8,150 nu (&dvbps;75 np shu 1,000 nu), 24.5 nj, gliilfxowb 6.7 rxw ri 10, derxw 81 krxuv ri kdqgv-rq zrun (jxhvv).</ol>
+    <ol><e>Fkhdshvw zlwk dw ohdvw 100 np:</e> d 1.6 p sodlq era zlwk 1.5 nj ixho: 146 np iru 7,609 nu, 19.5 nj.</ol>
+    <ol><e>Orqjhvw udqjh:</e> d GOH-30 rq d 2.5 p zlqj zlwk 6.5 nj ixho, 802 np iru derxw 12,050 nu; wkh 20 ff UF hqjlqh jhwv 793&qgdvk;795 np iru 11,200&qgdvk;11,600 nu. Wkh UF hqjlqhv frvw 2,500&qgdvk;3,000 nu pruh exw vdyh zhljkw, vr wkhb zlq rqob dw wkh orqjhvw udqjhv.</ol>
+    <ol><e>Vsdq:</e> iru wkh 49 ff, udqjh shu 1,000 nu folpev wr 75 dw 2.0 p dqg idoov wr 62 deryh 2.1 p, ehfdxvh pb uxoh sxwv d wklfnhu iurqw vwlfn rq zlqjv deryh 2.1 p.</ol>
+    <ol><e>Wkh uxohv ghflgh:</e> lq Vzhghq wkh vwdqgdug vfhqdulr SGUD-V02 olplwv brx wr <e>1 np (2 np zlwk revhuyhuv)</e>. Dqbwklqj orqjhu qhhgv d VRUD dssolfdwlrq, zklfk fxuuhqwob txhxhv 6&qgdvk;7 prqwkv. Vr iru zkdw brx fdq iob qrz, udqjh ehbrqg 2 np grhv qrw pdwwhu dqg wkh frpsdfw, fkhds, hdvb ghvljqv duh wkh vhqvleoh iluvw exlogv.</ol>
+  </xo>
+  <k3>9.2 Zlqg wdnhv lwv vkduh</k3>
+  <s>Rxw dqg edfn, d vwhdgb zlqg z frvwv d iudfwlrq <e>(z/Y)&vxs2;</e> ri wkh udqjh, ehfdxvh wkh khdg zlqg kxuwv pruh wkdq wkh wdlo zlqg khosv. Dw 4 p/v dw 10 p khljkw (zklfk lv derxw 5.6 p/v dw 100 p: zlqg ulvhv zlwk khljkw eb wkh orj odz, 1.31&wlphv; dw 60 p, 1.40&wlphv; dw 100 p, 1.47&wlphv; dw 150 p ryhu rshq odqg) dqg 24 p/v fuxlvh wklv lv derxw 5 %; dw 7 p/v dw 10 p lw lv derxw 17 %. Rqh zdb, 4 p/v jlyhv 442 np djdlqvw dqg 712 np zlwk wkh zlqg iru wkh 577 np uhihuhqfh ghvljq (e), dw 100 p. Wkh vzhhs zlgjhw deryh ohwv brx vhw zlqg vshhg, khljkw dqg gluhfwlrq.</s>
+  <k3>9.3 Odqglqj lq jxvwv: 900 vlpxodwhg ioljkwv</k3>
+  <s>Iru 100 ri wkh ghvljqv zh iohz wkh vlpxodwru dw wkuhh zlqg vhwwlqjv (7 p/v iurp wkh ZVZ, 6 p/v furvvzlqg, dqg 9 p/v zlwk d 6 p/v jxvw rq ilqdo; doo duh wkh 10-plqxwh phdq dw 10 p, pb dvvxpswlrqv, qrw VPKL gdwd). Wkdw lv 900 dxwrpdwlf odqglqjv.</s>
+  <xo>
+    <ol>7 p/v: <e>179 ri 200</e> odqghg; 6 p/v furvvzlqg: <e>196 ri 200</e>; 9 p/v zlwk d 6 p/v jxvw: <e>275 ri 500</e> (55 %).</ol>
+    <ol>Dw 11 p/v zlwk dq 8 p/v jxvw (y38 fkhfn) qrqh zdv vdih; vrph fudvkhg lq wkh folpe-rxw.</ol>
+    <ol><e>Oljkw ghvljqv odqghg zruvh.</e> Ehorz 18 nj, derxw d iliwk ri wkh odqglqjv dw 7 p/v idlohg; ehwzhhq 22 dqg 25 nj doo 50 odqglqjv dw 7 p/v zrunhg. Lq wkh jxvw fdvh wkh vkduh wkdw odqghg urvh vwhdglob zlwk pdvv, iurp 47 % (xqghu 18 nj) wr 70 % (24–25 nj).</ol>
+    <ol><e>Lv wkdw mxvw wkh hqjlqh?</e> Wkh 49 ff ghvljqv duh wkh khdyb rqhv, exw lqvlgh hdfk srzhuwudlq wkh khdylhu kdoi odqghg dw ohdvw dv riwhq lq wkh jxvw fdvh (49 ff 63 → 66 %, GOH-20 43 → 61 %, GOH-30 49 → 52 %). Wkh hiihfw lv uhdo lq gluhfwlrq exw vpdoo dqg qrlvb (fruuhodwlrq 0.2–0.4, ilyh ioljkwv shu ghvljq). Vsdq vkrzhg qr fohdu wuhqg (50–62 % lq hyhub vsdq), dqg jurxshg eb zlqj ordglqj wkh uhvxow ulvhv wr derxw 20 nj/p² dqg wkhq idoov djdlq iru wkh vkruw 1.6–1.8 p zlqjv.</ol>
+  </xo>
+  <iljxuh fodvv="zlgjhw" lg="z-odqg"></iljxuh>
+  <s>Rqh sodxvleoh uhdvrq lv lq wkh jxvw htxdwlrq. D jxvw dggv wr wkh dluvshhg'v dqjoh ri dwwdfn eb derxw (jxvw vshhg / dluvshhg). D <e>oljkw</e> dlusodqh zlwk wkh vdph zlqj duhd iolhv <e>vorzhu</e>, vr wkh vdph jxvw lv d eljjhu vkduh ri wkh dluvshhg dqg wdnhv d eljjhu elwh rxw ri wkh vwdoo pdujlq. Wkh zlgjhw ehorz grhv wklv vxp. Lw ilwv wkh vlpxodwru (lq wkh y38 uxqv hyhub ghvljq vwdoohg d zlqj lq wkh 6 p/v jxvw), exw rxu vlpxodwru'v rzq vfdwwhu lv odujh (d vwudljkw-olqh ilw wr wkh gdwd hasodlqv rqob 32 % ri wkh gliihuhqfhv, zlwk d suhglfwlrq huuru ri 0.10 rq d vsuhdg ri 0.12), vr wuhdw lw dv d sodxvleoh hasodqdwlrq, qrw d surri.</s>
+  <iljxuh fodvv="zlgjhw" lg="z-jxvw"></iljxuh>
+  <k3>9.4 Zkdw wkh zlqg wxqqho vdlg</k3>
+  <s>Vla zlqg gluhfwlrqv, zkroh dlusodqh, vfdohg wr 15 p/v (3-G odwwlfh-Erowcpdqq, pb rzq surjudp, fhoo vlch 40 pp, vr wklq zlqj sduwv duh qrw uhvroyhg zhoo):</s>
+  <wdeoh fodvv="w"><wkhdg><wu><wk>Ghvljq</wk><wk>Zlqg iurp wkh vlgh: irufh</wk><wk>Bdz prphqw</wk><wk>Zlqg iurp deryh + vlgh: irufh</wk></wu></wkhdg><wergb lg="wxqqho"></wergb></wdeoh>
+  <xo>
+    <ol>Wkh ordg lv rq wkh <e>ergb dqg ilq</e>, qrw wkh zlqjv: fkdqjlqj wkh vsdq iurp 2.3 p wr 2.0 p fkdqjhv wkh irufhv eb rqob 0&qgdvk;9 %.</ol>
+    <ol>Ehfdxvh wkh 2.0 p ghvljqv zhljk 15 % ohvv, wkh vdph zlqg lv d odujhu vkduh ri wkhlu zhljkw (0.92 &wlphv; zhljkw djdlqvw 0.79 &wlphv;): wkh vdph gluhfwlrq dv wkh odqglqj uhvxow.</ol>
+    <ol>D 4&ghj; iurqw Y fkdqjhv rqob wkh uroo prphqw lq d vlgh zlqg, eb 3&qgdvk;5 Q&plggrw;p (19.0 wr 22.4). Wkh wxqqho lv vwhdgb dqg ilahg-dwwlwxgh, vr lw fdqqrw vdb li wkh Y pdnhv wkh sodqh ohyho lwvhoi idvwhu; wkh vlpxodwru'v uroo prgho lv zkdw vxjjhvwhg d vpdoo ehqhilw.</ol>
+    <ol>D jxvw ryhu d khgjh (zlqg iurp deryh dw dq dqjoh) lv 1.1&qgdvk;1.2 &wlphv; wkh zhljkw dqg d slwfklqj prphqw ri 38&qgdvk;50 Q&plggrw;p. Wkdw lv zkdw wkh wdlo dqg wkh iurqw vwlfn mrlqw fduub lq d edg jxvw.</ol>
+  </xo>
+  <k3>9.5 Uxohv ri wkxpe zh hqghg rq</k3>
+  <xo>
+    <ol><e>Jr/qr-jr:</e> gr qrw odxqfk li wkh iruhfdvw 10-plqxwh phdq zlqg dw 10 p lv deryh derxw <e>7 p/v</e> ru wkh jxvwv deryh derxw <e>11 p/v</e> dw wkh odxqfk vlwh.</ol>
+    <ol><e>Iluvw exlog:</e> wkh frpsdfw 2.0 p ghvljq (derxw 7,400 nu, 21 nj, ilwv dq hvwdwh fdu) zlwk wkh sodlq 49 ff hqjlqh; dgg wkh 4&ghj; iurqw Y rqob li wkh iluvw ioljkwv vkrz uroo wurxeoh lq vlgh zlqg (+50 nu, kdughu mrlqw).</ol>
+    <ol><e>Frvw dqg hiiruw qxpehuv</e> frph iurp d sduwv olvw (&soxvpq;30 %); wkh exlog krxuv (derxw 63&qgdvk;81) dqg wkh gliilfxowb vfdoh (3&qgdvk;7 rxw ri 10) duh pb jxhvvhv dqg brx fdq hglw wkhp lq wkh Ghvljq Hasoruhu.</ol>
+    <ol><e>Ghwdfkdeoh zlqjv:</e> ohyho 1 frvwv qrwklqj (hdfk zlqj oliwv rii wkh ergb rq wzr slqv), ohyho 2 (hdfk zlqj lq wzr kdoyhv, erowhg) lv derxw +100 nu dqg +0.2&qgdvk;0.3 nj.</ol>
+  </xo>
+  <gly fodvv="fdoorxw zduq"><s><e fodvv="w">Vwloo xqnqrzq, dqg hdfk fkdqjhv wkh dqvzhu:</e> wkh uhdo ixho exuq ri wkh hqjlqh dqg lwv fduexuhwwru wxqlqj; wkh uhdo sdufho vlch; krz wkh dlusodqh lv odxqfkhg (wkh fdu-urri ulj lv qrw prghoohg); wkh ehqglqj vwuhqjwk ri wkh iurqw vwlfn mrlqw (d skbvlfdo whvw lv qhhghg); udlq, lfh dqg frog dlu; dqg wkh uhdo wxuexohqfh ryhu Vzhglvk iruhvw lq wkh diwhuqrrq, zklfk lv urxjkhu qhdu wkh jurxqg wkdq wkh vlpxodwru'v vlqjoh iurchq sdwwhuq. Wkh qhaw uhdo lqirupdwlrq kdv wr frph iurp exloglqj rqh.</s></gly>
+</vhfwlrq>
+
+<vhfwlrq lg="txlc" gdwd-wrf="Whvw brxuvhoi">
+  <vsdq fodvv="nlfnhu">10 &plggrw; Fkhfn zkdw vwxfn</vsdq>
+  <k2>Whvw brxuvhoi</k2>
+  <gly lg="txlcera"></gly>
+</vhfwlrq>
+
+<vhfwlrq lg="zrugv" gdwd-wrf="Zrugv wr nqrz">
+  <vsdq fodvv="nlfnhu">11 &plggrw; Uhihuhqfh</vsdq>
+  <k2>Zrugv wr nqrz</k2>
+  <s><lqsxw lg="jot" wbsh="vhdufk" sodfhkroghu="Ilowhu wkh zrugv..." duld-odeho="Ilowhu wkh jorvvdub"></s>
+  <go fodvv="jo" lg="jo"></go>
+</vhfwlrq>
+
+<irrwhu>
+  <s>Pdgh iru wkh wdqghp-zlqj sdufho-sodqh surmhfw (yhuvlrqv y1&qgdvk;y39). Wkh qxpehuv iru rxu ghvljq frph iurp wkh y31&qgdvk;y39 prghov dqg uhsruwv: y33 hqjlqh odbrxw, y38 zlqg vhw dqg wxqqho, y39 vzhhs dqg odqglqj uxqv. Doo duh iluvw-rughu hvwlpdwhv zulwwhq grzq zlwk wkhlu olplwv; qrqh kdv ehhq whvwhg rq d uhdo dlusodqh. Qrw d ioljkw-vdihwb wrro, dqg qrw ohjdo dgylfh: fkhfn wkh fxuuhqw gurqh uxohv (HDVD, Wudqvsruwvwbuhovhq) ehiruh dqb ioljkw.</s>
+</irrwhu>
+</pdlq>
+</gly>
+
+<vfulsw>
+"xvh vwulfw";
+frqvw GDWD = {"sz":["se49-1","se49-1.5","se49-2","uf26","goh20","goh30"],"vzhhs":[[0,1600,1.5,0,0,19.45,154,7609,72,18,12,94],[0,1600,1.5,1,0,21.63,139,9539,76,18,12,97],[0,1600,2.5,0,0,20.47,253,7609,74,20,10,94],[0,1600,2.5,1,0,22.65,228,9539,78,20,10,101],[0,1600,3.5,0,0,21.47,348,7609,76,20,10,97],[0,1600,3.5,1,0,23.65,303,9539,80,20,10,101],[0,1600,4.5,0,0,22.88,422,7814,78,20,10,97],[0,1600,5.5,0,0,23.88,499,7814,80,20,10,101],[0,1800,1.5,0,0,19.8,164,7701,68,22,12,90],[0,1800,1.5,1,0,21.96,151,9631,72,20,10,94],[0,1800,2.5,0,0,20.8,271,7701,70,22,12,90],[0,1800,2.5,1,0,22.96,247,9631,74,20,10,94],[0,1800,3.5,0,0,21.75,368,7701,72,18,12,90],[0,1800,3.5,1,0,23.96,340,9631,75,20,10,97],[0,1800,4.5,0,0,23.19,460,7906,74,20,10,94],[0,1800,5.5,0,0,24.19,548,7906,76,20,10,94],[0,2000,1.5,0,0,20.1,171,7793,65,22,12,86],[0,2000,1.5,1,0,22.28,160,9723,69,22,12,90],[0,2000,2.5,0,0,21.1,283,7793,67,22,12,86],[0,2000,2.5,1,0,23.23,260,9723,70,18,12,90],[0,2000,3.5,0,0,22.1,391,7793,68,22,12,86],[0,2000,3.5,1,0,24.26,360,9723,72,20,10,90],[0,2000,4.5,0,0,23.49,481,7998,71,20,10,90],[0,2000,5.5,0,0,24.49,580,7998,72,20,10,90],[0,2150,1.5,0,0,20.72,173,7899,64,22,12,83],[0,2150,1.5,1,0,22.9,163,9829,67,22,12,86],[0,2150,2.5,0,0,21.72,287,7899,66,22,12,83],[0,2150,2.5,1,0,23.87,266,9829,68,20,10,90],[0,2150,3.5,0,0,22.72,398,7899,67,22,12,86],[0,2150,3.5,1,0,24.87,368,9829,70,20,10,90],[0,2150,4.5,0,0,24.1,491,8104,69,20,10,86],[0,2300,1.5,0,0,20.97,176,7971,62,22,12,83],[0,2300,1.5,1,0,23.15,166,9901,65,22,12,86],[0,2300,2.5,0,0,21.97,294,7971,63,22,12,83],[0,2300,2.5,1,0,24.15,277,9901,67,22,12,86],[0,2300,3.5,0,0,22.97,406,7971,65,22,12,83],[0,2300,4.5,0,0,24.33,501,8176,67,18,12,83],[0,2400,1.5,0,0,21.14,179,8019,61,22,12,79],[0,2400,1.5,1,0,23.32,169,9949,64,22,12,83],[0,2400,2.5,0,0,22.14,296,8019,62,22,12,79],[0,2400,2.5,1,0,24.32,280,9949,66,22,12,86],[0,2400,3.5,0,0,23.14,412,8019,64,22,12,83],[0,2400,4.5,0,0,24.55,516,8224,66,22,12,83],[0,2500,1.5,0,0,21.31,180,8066,60,22,12,79],[0,2500,1.5,1,0,23.49,170,9996,63,22,12,83],[0,2500,2.5,0,0,22.31,299,8066,61,22,12,79],[0,2500,2.5,1,0,24.49,283,9996,64,22,12,83],[0,2500,3.5,0,0,23.31,415,8066,63,22,12,79],[0,2500,4.5,0,0,24.72,523,8271,64,22,12,83],[1,1600,1.5,0,0,20,149,7839,73,22,12,94],[1,1600,1.5,1,0,22.18,132,9769,77,22,12,101],[1,1600,2.5,0,0,21,244,7839,75,22,12,97],[1,1600,2.5,1,0,23.18,211,9769,78,22,12,101],[1,1600,3.5,0,0,22,330,7839,77,22,12,97],[1,1600,4.5,0,0,23.41,398,8044,79,22,12,101],[1,1800,1.5,0,0,20.3,157,7931,69,22,12,90],[1,1800,1.5,1,0,22.48,145,9861,73,22,12,94],[1,1800,2.5,0,0,21.3,258,7931,71,22,12,90],[1,1800,2.5,1,0,23.48,239,9861,75,22,12,97],[1,1800,3.5,0,0,22.3,357,7931,73,22,12,94],[1,1800,3.5,1,0,24.48,326,9861,76,22,12,97],[1,1800,4.5,0,0,23.71,443,8136,75,22,12,94],[1,1800,5.5,0,0,24.71,528,8136,76,22,12,94],[1,2000,1.5,0,0,20.6,163,8023,66,22,12,86],[1,2000,1.5,1,0,22.78,153,9953,69,22,12,90],[1,2000,2.5,0,0,21.6,270,8023,68,22,12,86],[1,2000,2.5,1,0,23.78,253,9953,71,22,12,90],[1,2000,3.5,0,0,22.6,374,8023,69,22,12,90],[1,2000,3.5,1,0,24.78,348,9953,72,22,12,94],[1,2000,4.5,0,0,24.01,467,8228,71,22,12,90],[1,2150,1.5,0,0,21.22,166,8129,65,22,12,83],[1,2150,1.5,1,0,23.4,155,10059,68,22,12,90],[1,2150,2.5,0,0,22.22,275,8129,66,22,12,86],[1,2150,2.5,1,0,24.4,258,10059,69,22,12,90],[1,2150,3.5,0,0,23.22,379,8129,68,22,12,86],[1,2150,4.5,0,0,24.63,475,8334,69,22,12,86],[1,2300,1.5,0,0,21.47,168,8201,63,22,12,83],[1,2300,1.5,1,0,23.65,159,10131,66,22,12,86],[1,2300,2.5,0,0,22.47,280,8201,64,22,12,83],[1,2300,2.5,1,0,24.65,264,10131,67,22,12,86],[1,2300,3.5,0,0,23.47,387,8201,66,22,12,83],[1,2300,4.5,0,0,24.88,486,8406,68,22,12,86],[1,2400,1.5,0,0,21.64,172,8249,62,22,12,79],[1,2400,1.5,1,0,23.82,161,10179,65,22,12,86],[1,2400,2.5,0,0,22.64,284,8249,63,22,12,83],[1,2400,2.5,1,0,24.82,269,10179,66,22,12,86],[1,2400,3.5,0,0,23.64,393,8249,64,22,12,83],[1,2500,1.5,0,0,21.81,173,8296,60,22,12,79],[1,2500,1.5,1,0,23.99,164,10226,64,22,12,83],[1,2500,2.5,0,0,22.81,287,8296,62,22,12,79],[1,2500,3.5,0,0,23.81,398,8296,63,22,12,83],[3,1600,1.5,0,0,16.05,175,10343,66,18,10,86],[3,1600,1.5,1,0,18.23,162,12273,70,18,12,90],[3,1600,2.5,0,0,17.05,289,10343,67,18,12,86],[3,1600,2.5,1,0,19.23,266,12273,72,18,12,90],[3,1600,3.5,0,0,18.05,398,10343,69,18,12,86],[3,1600,3.5,1,0,20.25,365,12273,73,20,10,94],[3,1600,4.5,0,0,19.48,494,10548,72,20,10,90],[3,1600,4.5,1,0,21.64,449,12478,76,18,10,94],[3,1600,5.5,0,0,20.48,591,10548,74,20,10,90],[3,1600,5.5,1,0,22.64,529,12478,78,18,10,97],[3,1600,6.5,0,0,21.46,673,10548,76,18,10,94],[3,1600,6.5,1,0,23.64,601,12478,79,18,10,97],[3,1800,1.5,0,0,16.35,182,10435,62,18,12,79],[3,1800,1.5,1,0,18.53,169,12365,66,18,12,86],[3,1800,2.5,0,0,17.35,301,10435,64,18,12,83],[3,1800,2.5,1,0,19.53,279,12365,68,18,12,86],[3,1800,3.5,0,0,18.35,415,10435,66,18,12,83],[3,1800,3.5,1,0,20.53,384,12365,69,18,12,90],[3,1800,4.5,0,0,19.76,517,10640,68,18,12,86],[3,1800,4.5,1,0,21.97,482,12570,72,20,10,90],[3,1800,5.5,0,0,20.79,621,10640,70,20,10,86],[3,1800,5.5,1,0,22.94,570,12570,73,18,10,90],[3,1800,6.5,0,0,21.79,722,10640,72,20,10,86],[3,1800,6.5,1,0,23.94,661,12570,75,18,10,94],[3,2000,1.5,0,0,16.65,188,10527,59,18,12,76],[3,2000,1.5,1,0,18.83,175,12457,63,18,12,83],[3,2000,2.5,0,0,17.65,311,10527,61,18,12,79],[3,2000,2.5,1,0,19.83,289,12457,65,18,12,83],[3,2000,3.5,0,0,18.65,429,10527,63,18,12,79],[3,2000,3.5,1,0,20.83,401,12457,67,18,12,83],[3,2000,4.5,0,0,20.06,536,10732,65,18,12,83],[3,2000,4.5,1,0,22.27,501,12662,69,20,10,86],[3,2000,5.5,0,0,21.06,645,10732,67,18,12,83],[3,2000,5.5,1,0,23.27,601,12662,70,20,10,86],[3,2000,6.5,0,0,22.06,749,10732,68,18,12,83],[3,2000,6.5,1,0,24.24,698,12662,72,18,12,90],[3,2150,1.5,0,0,17.27,190,10633,58,18,12,76],[3,2150,1.5,1,0,19.45,177,12563,62,18,12,79],[3,2150,2.5,0,0,18.27,313,10633,60,18,12,76],[3,2150,2.5,1,0,20.45,293,12563,63,18,12,83],[3,2150,3.5,0,0,19.27,433,10633,62,18,12,79],[3,2150,3.5,1,0,21.45,405,12563,65,18,12,83],[3,2150,4.5,0,0,20.68,542,10838,64,18,12,79],[3,2150,4.5,1,0,22.86,507,12768,67,18,12,83],[3,2150,5.5,0,0,21.68,651,10838,65,18,12,83],[3,2150,5.5,1,0,23.88,612,12768,68,20,10,86],[3,2150,6.5,0,0,22.7,759,10838,67,20,10,83],[3,2150,6.5,1,0,24.88,711,12768,70,20,10,86],[3,2300,1.5,0,0,17.52,193,10705,57,18,12,76],[3,2300,1.5,1,0,19.7,180,12635,60,18,12,79],[3,2300,2.5,0,0,18.52,319,10705,58,18,12,76],[3,2300,2.5,1,0,20.7,298,12635,62,18,12,79],[3,2300,3.5,0,0,19.52,440,10705,60,18,12,76],[3,2300,3.5,1,0,21.7,413,12635,63,18,12,79],[3,2300,4.5,0,0,20.93,552,10910,62,18,12,79],[3,2300,4.5,1,0,23.11,518,12840,65,18,12,83],[3,2300,5.5,0,0,21.93,664,10910,63,18,12,79],[3,2300,5.5,1,0,24.11,627,12840,67,18,12,83],[3,2300,6.5,0,0,22.93,774,10910,65,18,12,79],[3,2400,1.5,0,0,17.69,195,10753,56,18,12,72],[3,2400,1.5,1,0,19.87,182,12683,59,18,12,76],[3,2400,2.5,0,0,18.69,323,10753,57,18,12,72],[3,2400,2.5,1,0,20.87,303,12683,60,18,12,79],[3,2400,3.5,0,0,19.69,445,10753,59,18,12,76],[3,2400,3.5,1,0,21.87,418,12683,62,18,12,79],[3,2400,4.5,0,0,21.1,559,10958,61,18,12,76],[3,2400,4.5,1,0,23.28,526,12888,64,18,12,79],[3,2400,5.5,0,0,22.1,670,10958,62,18,12,79],[3,2400,5.5,1,0,24.31,633,12888,66,20,10,83],[3,2400,6.5,0,0,23.1,783,10958,64,18,12,79],[3,2500,1.5,0,0,17.86,196,10800,55,18,12,72],[3,2500,1.5,1,0,20.04,185,12730,58,18,12,76],[3,2500,2.5,0,0,18.86,325,10800,57,18,12,72],[3,2500,2.5,1,0,21.04,305,12730,59,18,12,76],[3,2500,3.5,0,0,19.86,450,10800,58,18,12,72],[3,2500,3.5,1,0,22.04,424,12730,61,18,12,79],[3,2500,4.5,0,0,21.27,565,11005,60,18,12,76],[3,2500,4.5,1,0,23.45,530,12935,63,18,12,79],[3,2500,5.5,0,0,22.27,679,11005,61,18,12,76],[3,2500,5.5,1,0,24.45,640,12935,64,18,12,79],[3,2500,6.5,0,0,23.27,792,11005,63,18,12,76],[4,1600,1.5,0,0,15.9,176,10793,65,18,10,83],[4,1600,1.5,1,0,18.08,163,12723,69,18,12,90],[4,1600,2.5,0,0,16.9,291,10793,67,18,12,86],[4,1600,2.5,1,0,19.08,267,12723,71,18,12,90],[4,1600,3.5,0,0,17.9,401,10793,69,18,12,86],[4,1600,3.5,1,0,20.08,365,12723,73,18,10,94],[4,1600,4.5,0,0,19.33,497,10998,72,20,10,90],[4,1600,4.5,1,0,21.49,450,12928,76,18,10,94],[4,1600,5.5,0,0,20.31,590,10998,73,18,10,90],[4,1600,5.5,1,0,22.49,537,12928,77,18,10,97],[4,1600,6.5,0,0,21.31,682,10998,75,18,10,94],[4,1600,6.5,1,0,23.49,608,12928,79,18,10,97],[4,1800,1.5,0,0,16.2,183,10885,62,18,12,79],[4,1800,1.5,1,0,18.38,170,12815,66,18,12,86],[4,1800,2.5,0,0,17.2,304,10885,64,18,12,83],[4,1800,2.5,1,0,19.38,281,12815,68,18,12,86],[4,1800,3.5,0,0,18.2,418,10885,66,18,12,83],[4,1800,3.5,1,0,20.38,388,12815,69,18,12,86],[4,1800,4.5,0,0,19.61,519,11090,68,18,12,86],[4,1800,4.5,1,0,21.79,479,13020,72,18,10,90],[4,1800,5.5,0,0,20.61,622,11090,70,18,12,86],[4,1800,5.5,1,0,22.79,574,13020,73,18,10,90],[4,1800,6.5,0,0,21.61,723,11090,71,18,12,86],[4,1800,6.5,1,0,23.79,663,13020,75,18,10,94],[4,2000,1.5,0,0,16.5,189,10977,59,18,12,76],[4,2000,1.5,1,0,18.68,176,12907,63,18,12,83],[4,2000,2.5,0,0,17.5,313,10977,61,18,12,79],[4,2000,2.5,1,0,19.68,291,12907,64,18,12,83],[4,2000,3.5,0,0,18.5,430,10977,63,18,12,79],[4,2000,3.5,1,0,20.68,402,12907,66,18,12,83],[4,2000,4.5,0,0,19.91,537,11182,65,18,12,83],[4,2000,4.5,1,0,22.09,502,13112,68,18,12,86],[4,2000,5.5,0,0,20.91,647,11182,67,18,12,83],[4,2000,5.5,1,0,23.12,605,13112,70,20,10,86],[4,2000,6.5,0,0,21.91,753,11182,68,18,12,83],[4,2000,6.5,1,0,24.09,698,13112,72,18,10,86],[4,2150,1.5,0,0,17.12,191,11083,58,18,12,76],[4,2150,1.5,1,0,19.3,178,13013,62,18,12,79],[4,2150,2.5,0,0,18.12,315,11083,60,18,12,76],[4,2150,2.5,1,0,20.3,295,13013,63,18,12,83],[4,2150,3.5,0,0,19.12,435,11083,61,18,12,79],[4,2150,3.5,1,0,21.3,407,13013,65,18,12,83],[4,2150,4.5,0,0,20.53,545,11288,64,18,12,79],[4,2150,4.5,1,0,22.73,509,13218,67,20,10,83],[4,2150,5.5,0,0,21.53,657,11288,65,18,12,79],[4,2150,5.5,1,0,23.71,613,13218,68,18,12,86],[4,2150,6.5,0,0,22.53,763,11288,67,18,12,83],[4,2150,6.5,1,0,24.71,707,13218,70,18,10,86],[4,2300,1.5,0,0,17.37,194,11155,57,18,12,72],[4,2300,1.5,1,0,19.55,181,13085,60,18,12,79],[4,2300,2.5,0,0,18.37,321,11155,58,18,12,76],[4,2300,2.5,1,0,20.55,300,13085,62,18,12,79],[4,2300,3.5,0,0,19.37,443,11155,60,18,12,76],[4,2300,3.5,1,0,21.55,415,13085,63,18,12,79],[4,2300,4.5,0,0,20.78,554,11360,62,18,12,79],[4,2300,4.5,1,0,22.96,521,13290,65,18,12,83],[4,2300,5.5,0,0,21.78,668,11360,63,18,12,79],[4,2300,5.5,1,0,23.99,629,13290,66,20,10,83],[4,2300,6.5,0,0,22.78,776,11360,65,18,12,79],[4,2400,1.5,0,0,17.54,196,11203,55,18,12,72],[4,2400,1.5,1,0,19.72,183,13133,59,18,12,76],[4,2400,2.5,0,0,18.54,323,11203,57,18,12,72],[4,2400,2.5,1,0,20.72,304,13133,60,18,12,79],[4,2400,3.5,0,0,19.54,448,11203,59,18,12,76],[4,2400,3.5,1,0,21.72,420,13133,62,18,12,79],[4,2400,4.5,0,0,20.95,562,11408,61,18,12,76],[4,2400,4.5,1,0,23.13,527,13338,64,18,12,79],[4,2400,5.5,0,0,21.95,678,11408,62,18,12,76],[4,2400,5.5,1,0,24.13,634,13338,65,18,12,83],[4,2400,6.5,0,0,22.95,785,11408,63,18,12,79],[4,2500,1.5,0,0,17.71,197,11250,55,18,12,72],[4,2500,1.5,1,0,19.89,185,13180,58,18,12,76],[4,2500,2.5,0,0,18.71,326,11250,56,18,12,72],[4,2500,2.5,1,0,20.89,307,13180,59,18,12,76],[4,2500,3.5,0,0,19.71,451,11250,58,18,12,72],[4,2500,3.5,1,0,21.89,425,13180,61,18,12,79],[4,2500,4.5,0,0,21.12,566,11455,60,18,12,76],[4,2500,4.5,1,0,23.3,533,13385,63,18,12,79],[4,2500,5.5,0,0,22.12,685,11455,61,18,12,76],[4,2500,5.5,1,0,24.33,644,13385,64,20,10,79],[4,2500,6.5,0,0,23.12,794,11455,62,18,12,76],[5,1600,1.5,0,0,16.27,177,11238,66,22,12,86],[5,1600,1.5,1,0,18.45,163,13168,70,22,12,90],[5,1600,2.5,0,0,17.27,291,11238,68,22,12,86],[5,1600,2.5,1,0,19.45,269,13168,72,22,12,94],[5,1600,3.5,0,0,18.27,401,11238,70,22,12,86],[5,1600,3.5,1,0,20.45,369,13168,74,22,12,94],[5,1600,4.5,0,0,19.68,500,11443,72,22,12,90],[5,1600,4.5,1,0,21.86,455,13373,76,22,12,97],[5,1600,5.5,0,0,20.68,598,11443,74,22,12,90],[5,1600,5.5,1,0,22.86,547,13373,78,22,12,97],[5,1600,6.5,0,0,21.68,691,11443,76,22,12,94],[5,1600,6.5,1,0,23.86,621,13373,80,22,12,97],[5,1800,1.5,0,0,16.57,183,11330,63,22,12,83],[5,1800,1.5,1,0,18.75,171,13260,67,22,12,86],[5,1800,2.5,0,0,17.57,303,11330,64,22,12,83],[5,1800,2.5,1,0,19.75,281,13260,68,22,12,86],[5,1800,3.5,0,0,18.57,418,11330,66,22,12,83],[5,1800,3.5,1,0,20.75,389,13260,70,22,12,90],[5,1800,4.5,0,0,19.98,520,11535,69,22,12,86],[5,1800,4.5,1,0,22.16,485,13465,72,22,12,90],[5,1800,5.5,0,0,20.98,627,11535,71,22,12,86],[5,1800,5.5,1,0,23.16,582,13465,74,22,12,94],[5,1800,6.5,0,0,21.98,728,11535,72,22,12,90],[5,1800,6.5,1,0,24.16,673,13465,76,22,12,94],[5,2000,1.5,0,0,16.87,189,11422,60,22,12,79],[5,2000,1.5,1,0,19.05,177,13352,64,22,12,83],[5,2000,2.5,0,0,17.87,313,11422,62,22,12,79],[5,2000,2.5,1,0,20.05,292,13352,65,22,12,83],[5,2000,3.5,0,0,18.87,434,11422,63,22,12,79],[5,2000,3.5,1,0,21.05,404,13352,67,22,12,86],[5,2000,4.5,0,0,20.28,540,11627,66,22,12,83],[5,2000,4.5,1,0,22.46,506,13557,69,22,12,86],[5,2000,5.5,0,0,21.28,651,11627,67,22,12,83],[5,2000,5.5,1,0,23.46,610,13557,71,22,12,86],[5,2000,6.5,0,0,22.28,757,11627,69,22,12,83],[5,2000,6.5,1,0,24.46,708,13557,72,22,12,90],[5,2150,1.5,0,0,17.49,191,11528,59,22,12,76],[5,2150,1.5,1,0,19.67,178,13458,62,22,12,83],[5,2150,2.5,0,0,18.49,315,11528,60,22,12,79],[5,2150,2.5,1,0,20.67,296,13458,64,22,12,83],[5,2150,3.5,0,0,19.49,436,11528,62,22,12,79],[5,2150,3.5,1,0,21.67,409,13458,65,22,12,83],[5,2150,4.5,0,0,20.9,546,11733,64,22,12,79],[5,2150,4.5,1,0,23.08,513,13663,67,22,12,86],[5,2150,5.5,0,0,21.9,657,11733,66,22,12,83],[5,2150,5.5,1,0,24.08,617,13663,69,22,12,86],[5,2150,6.5,0,0,22.9,764,11733,67,22,12,83],[5,2300,1.5,0,0,17.74,194,11600,57,22,12,76],[5,2300,1.5,1,0,19.92,182,13530,60,22,12,79],[5,2300,2.5,0,0,18.74,321,11600,59,22,12,76],[5,2300,2.5,1,0,20.92,301,13530,62,22,12,79],[5,2300,3.5,0,0,19.74,444,11600,60,22,12,76],[5,2300,3.5,1,0,21.92,418,13530,63,22,12,79],[5,2300,4.5,0,0,21.15,557,11805,62,22,12,79],[5,2300,4.5,1,0,23.33,525,13735,66,22,12,83],[5,2300,5.5,0,0,22.15,672,11805,64,22,12,79],[5,2300,5.5,1,0,24.33,632,13735,67,22,12,83],[5,2300,6.5,0,0,23.15,782,11805,65,22,12,79],[5,2400,1.5,0,0,17.91,196,11648,56,22,12,72],[5,2400,1.5,1,0,20.09,184,13578,59,22,12,79],[5,2400,2.5,0,0,18.91,325,11648,58,22,12,76],[5,2400,2.5,1,0,21.09,305,13578,61,22,12,79],[5,2400,3.5,0,0,19.91,449,11648,59,22,12,76],[5,2400,3.5,1,0,22.09,422,13578,62,22,12,79],[5,2400,4.5,0,0,21.32,563,11853,61,22,12,76],[5,2400,4.5,1,0,23.5,530,13783,64,22,12,83],[5,2400,5.5,0,0,22.32,678,11853,63,22,12,79],[5,2400,5.5,1,0,24.5,639,13783,66,22,12,83],[5,2400,6.5,0,0,23.32,791,11853,64,22,12,79],[5,2500,1.5,0,0,18.08,198,11695,55,22,12,72],[5,2500,1.5,1,0,20.26,186,13625,58,22,12,76],[5,2500,2.5,0,0,19.08,327,11695,57,22,12,72],[5,2500,2.5,1,0,21.26,308,13625,60,22,12,76],[5,2500,3.5,0,0,20.08,454,11695,58,22,12,76],[5,2500,3.5,1,0,22.26,426,13625,61,22,12,79],[5,2500,4.5,0,0,21.49,568,11900,60,22,12,76],[5,2500,4.5,1,0,23.67,537,13830,63,22,12,79],[5,2500,5.5,0,0,22.49,685,11900,62,22,12,76],[5,2500,5.5,1,0,24.67,647,13830,64,22,12,79],[5,2500,6.5,0,0,23.49,800,11900,63,22,12,79],[0,1600,1.5,0,-0.004,19.5,164,7659,72,22,12,94],[0,1600,1.5,1,-0.004,21.65,148,9589,76,20,10,97],[0,1600,2.5,0,-0.004,20.45,265,7659,74,18,12,94],[0,1600,2.5,1,-0.004,22.65,243,9589,78,20,10,101],[0,1600,3.5,0,-0.004,21.45,365,7659,76,18,12,97],[0,1600,3.5,1,-0.004,23.65,327,9589,80,20,10,101],[0,1600,4.5,0,-0.004,22.88,448,7864,78,20,10,97],[0,1600,5.5,0,-0.004,23.88,534,7864,80,20,10,101],[0,1800,1.5,0,-0.004,19.8,171,7751,68,22,12,90],[0,1800,1.5,1,-0.004,21.98,160,9681,72,22,12,94],[0,1800,2.5,0,-0.004,20.8,282,7751,70,22,12,90],[0,1800,2.5,1,-0.004,22.96,259,9681,74,20,10,94],[0,1800,3.5,0,-0.004,21.8,391,7751,72,22,12,90],[0,1800,3.5,1,-0.004,23.96,357,9681,75,20,10,97],[0,1800,4.5,0,-0.004,23.16,480,7956,74,18,12,94],[0,1800,5.5,0,-0.004,24.19,575,7956,76,20,10,94],[0,2000,1.5,0,-0.004,20.1,177,7843,65,22,12,86],[0,2000,1.5,1,-0.004,22.28,166,9773,69,22,12,90],[0,2000,2.5,0,-0.004,21.1,294,7843,67,22,12,86],[0,2000,2.5,1,-0.004,23.28,276,9773,70,22,12,90],[0,2000,3.5,0,-0.004,22.1,406,7843,68,22,12,86],[0,2000,3.5,1,-0.004,24.26,376,9773,72,20,10,90],[0,2000,4.5,0,-0.004,23.51,510,8048,71,22,12,90],[0,2000,5.5,0,-0.004,24.46,604,8048,72,18,12,90],[0,2150,1.5,0,-0.004,20.72,180,7949,64,22,12,83],[0,2150,1.5,1,-0.004,22.9,169,9879,67,22,12,86],[0,2150,2.5,0,-0.004,21.72,298,7949,66,22,12,83],[0,2150,2.5,1,-0.004,23.9,281,9879,69,22,12,90],[0,2150,3.5,0,-0.004,22.72,413,7949,67,22,12,86],[0,2150,3.5,1,-0.004,24.9,389,9879,70,22,12,90],[0,2150,4.5,0,-0.004,24.13,518,8154,69,22,12,86],[0,2300,1.5,0,-0.004,20.97,183,8021,62,22,12,83],[0,2300,1.5,1,-0.004,23.15,172,9951,65,22,12,86],[0,2300,2.5,0,-0.004,21.97,304,8021,63,22,12,83],[0,2300,2.5,1,-0.004,24.15,287,9951,67,22,12,86],[0,2300,3.5,0,-0.004,22.97,421,8021,65,22,12,83],[0,2300,4.5,0,-0.004,24.38,527,8226,67,22,12,86],[0,2400,1.5,0,-0.004,21.14,186,8069,61,22,12,79],[0,2400,1.5,1,-0.004,23.32,175,9999,64,22,12,83],[0,2400,2.5,0,-0.004,22.14,307,8069,62,22,12,79],[0,2400,2.5,1,-0.004,24.32,290,9999,66,22,12,86],[0,2400,3.5,0,-0.004,23.14,427,8069,64,22,12,83],[0,2400,4.5,0,-0.004,24.55,535,8274,66,22,12,83],[0,2500,1.5,0,-0.004,21.31,186,8116,60,22,12,79],[0,2500,1.5,1,-0.004,23.49,176,10046,63,22,12,83],[0,2500,2.5,0,-0.004,22.31,310,8116,61,22,12,79],[0,2500,2.5,1,-0.004,24.49,293,10046,64,22,12,83],[0,2500,3.5,0,-0.004,23.31,430,8116,63,22,12,79],[0,2500,4.5,0,-0.004,24.72,542,8321,64,22,12,83],[1,1600,1.5,0,-0.004,20,156,7889,73,22,12,94],[1,1600,1.5,1,-0.004,22.18,141,9819,77,22,12,101],[1,1600,2.5,0,-0.004,21,256,7889,75,22,12,97],[1,1600,2.5,1,-0.004,23.18,229,9819,78,22,12,101],[1,1600,3.5,0,-0.004,22,350,7889,77,22,12,97],[1,1600,4.5,0,-0.004,23.41,427,8094,79,22,12,101],[1,1800,1.5,0,-0.004,20.3,164,7981,69,22,12,90],[1,1800,1.5,1,-0.004,22.48,152,9911,73,22,12,94],[1,1800,2.5,0,-0.004,21.3,270,7981,71,22,12,90],[1,1800,2.5,1,-0.004,23.48,250,9911,75,22,12,97],[1,1800,3.5,0,-0.004,22.3,373,7981,73,22,12,94],[1,1800,3.5,1,-0.004,24.48,345,9911,76,22,12,97],[1,1800,4.5,0,-0.004,23.71,464,8186,75,22,12,94],[1,1800,5.5,0,-0.004,24.71,556,8186,76,22,12,94],[1,2000,1.5,0,-0.004,20.6,170,8073,66,22,12,86],[1,2000,1.5,1,-0.004,22.78,160,10003,69,22,12,90],[1,2000,2.5,0,-0.004,21.6,281,8073,68,22,12,86],[1,2000,2.5,1,-0.004,23.78,264,10003,71,22,12,90],[1,2000,3.5,0,-0.004,22.6,389,8073,69,22,12,90],[1,2000,3.5,1,-0.004,24.78,363,10003,72,22,12,94],[1,2000,4.5,0,-0.004,24.01,487,8278,71,22,12,90],[1,2150,1.5,0,-0.004,21.22,172,8179,65,22,12,83],[1,2150,1.5,1,-0.004,23.4,161,10109,68,22,12,90],[1,2150,2.5,0,-0.004,22.22,285,8179,66,22,12,86],[1,2150,2.5,1,-0.004,24.4,269,10109,69,22,12,90],[1,2150,3.5,0,-0.004,23.22,394,8179,68,22,12,86],[1,2150,4.5,0,-0.004,24.63,494,8384,69,22,12,86],[1,2300,1.5,0,-0.004,21.47,175,8251,63,22,12,83],[1,2300,1.5,1,-0.004,23.65,165,10181,66,22,12,86],[1,2300,2.5,0,-0.004,22.47,291,8251,64,22,12,83],[1,2300,2.5,1,-0.004,24.65,274,10181,67,22,12,86],[1,2300,3.5,0,-0.004,23.47,402,8251,66,22,12,83],[1,2300,4.5,0,-0.004,24.88,505,8456,68,22,12,86],[1,2400,1.5,0,-0.004,21.64,178,8299,62,22,12,79],[1,2400,1.5,1,-0.004,23.82,167,10229,65,22,12,86],[1,2400,2.5,0,-0.004,22.64,294,8299,63,22,12,83],[1,2400,2.5,1,-0.004,24.82,279,10229,66,22,12,86],[1,2400,3.5,0,-0.004,23.64,408,8299,64,22,12,83],[1,2500,1.5,0,-0.004,21.81,180,8346,60,22,12,79],[1,2500,1.5,1,-0.004,23.99,170,10276,64,22,12,83],[1,2500,2.5,0,-0.004,22.81,297,8346,62,22,12,79],[1,2500,3.5,0,-0.004,23.81,412,8346,63,22,12,83],[3,1600,1.5,0,-0.004,16.05,183,10393,66,18,12,86],[3,1600,1.5,1,-0.004,18.23,169,12323,70,18,12,90],[3,1600,2.5,0,-0.004,17.05,301,10393,67,18,12,86],[3,1600,2.5,1,-0.004,19.23,279,12323,72,18,12,90],[3,1600,3.5,0,-0.004,18.05,415,10393,69,18,12,86],[3,1600,3.5,1,-0.004,20.23,382,12323,73,18,12,94],[3,1600,4.5,0,-0.004,19.46,516,10598,72,18,12,90],[3,1600,4.5,1,-0.004,21.64,475,12528,76,18,12,94],[3,1600,5.5,0,-0.004,20.46,617,10598,74,18,12,90],[3,1600,5.5,1,-0.004,22.64,561,12528,78,18,10,97],[3,1600,6.5,0,-0.004,21.48,713,10598,76,20,10,94],[3,1600,6.5,1,-0.004,23.64,643,12528,79,18,10,97],[3,1800,1.5,0,-0.004,16.35,190,10485,62,18,12,79],[3,1800,1.5,1,-0.004,18.53,176,12415,66,18,12,86],[3,1800,2.5,0,-0.004,17.35,313,10485,64,18,12,83],[3,1800,2.5,1,-0.004,19.53,290,12415,68,18,12,86],[3,1800,3.5,0,-0.004,18.35,432,10485,66,18,12,83],[3,1800,3.5,1,-0.004,20.53,401,12415,69,18,12,90],[3,1800,4.5,0,-0.004,19.76,538,10690,68,18,12,86],[3,1800,4.5,1,-0.004,21.94,502,12620,72,18,12,90],[3,1800,5.5,0,-0.004,20.76,647,10690,70,18,12,86],[3,1800,5.5,1,-0.004,22.97,601,12620,74,20,10,90],[3,1800,6.5,0,-0.004,21.76,753,10690,72,18,12,86],[3,1800,6.5,1,-0.004,23.94,693,12620,75,18,10,94],[3,2000,1.5,0,-0.004,16.65,196,10577,59,18,12,76],[3,2000,1.5,1,-0.004,18.83,182,12507,63,18,12,83],[3,2000,2.5,0,-0.004,17.65,323,10577,61,18,12,79],[3,2000,2.5,1,-0.004,19.83,300,12507,65,18,12,83],[3,2000,3.5,0,-0.004,18.65,446,10577,63,18,12,79],[3,2000,3.5,1,-0.004,20.83,417,12507,67,18,12,83],[3,2000,4.5,0,-0.004,20.06,557,10782,65,18,12,83],[3,2000,4.5,1,-0.004,22.24,521,12712,69,18,12,86],[3,2000,5.5,0,-0.004,21.06,671,10782,67,18,12,83],[3,2000,5.5,1,-0.004,23.24,626,12712,70,18,12,86],[3,2000,6.5,0,-0.004,22.06,780,10782,68,18,12,83],[3,2000,6.5,1,-0.004,24.24,729,12712,72,18,12,90],[3,2150,1.5,0,-0.004,17.27,197,10683,58,18,12,76],[3,2150,1.5,1,-0.004,19.45,184,12613,62,18,12,79],[3,2150,2.5,0,-0.004,18.27,325,10683,60,18,12,76],[3,2150,2.5,1,-0.004,20.45,305,12613,63,18,12,83],[3,2150,3.5,0,-0.004,19.27,450,10683,62,18,12,79],[3,2150,3.5,1,-0.004,21.45,421,12613,65,18,12,83],[3,2150,4.5,0,-0.004,20.68,562,10888,64,18,12,79],[3,2150,4.5,1,-0.004,22.86,528,12818,67,18,12,83],[3,2150,5.5,0,-0.004,21.68,676,10888,65,18,12,83],[3,2150,5.5,1,-0.004,23.86,636,12818,68,18,12,86],[3,2150,6.5,0,-0.004,22.68,789,10888,67,18,12,83],[3,2150,6.5,1,-0.004,24.86,739,12818,70,18,12,86],[3,2300,1.5,0,-0.004,17.52,200,10755,57,18,12,76],[3,2300,1.5,1,-0.004,19.7,187,12685,60,18,12,79],[3,2300,2.5,0,-0.004,18.52,331,10755,58,18,12,76],[3,2300,2.5,1,-0.004,20.7,309,12685,62,18,12,79],[3,2300,3.5,0,-0.004,19.52,457,10755,60,18,12,76],[3,2300,3.5,1,-0.004,21.7,428,12685,63,18,12,79],[3,2300,4.5,0,-0.004,20.93,573,10960,62,18,12,79],[3,2300,4.5,1,-0.004,23.11,538,12890,65,18,12,83],[3,2300,5.5,0,-0.004,21.93,689,10960,63,18,12,79],[3,2300,5.5,1,-0.004,24.11,651,12890,67,18,12,83],[3,2300,6.5,0,-0.004,22.93,804,10960,65,18,12,79],[3,2400,1.5,0,-0.004,17.69,203,10803,56,18,12,72],[3,2400,1.5,1,-0.004,19.87,189,12733,59,18,12,76],[3,2400,2.5,0,-0.004,18.69,335,10803,57,18,12,72],[3,2400,2.5,1,-0.004,20.87,314,12733,60,18,12,79],[3,2400,3.5,0,-0.004,19.69,462,10803,59,18,12,76],[3,2400,3.5,1,-0.004,21.87,433,12733,62,18,12,79],[3,2400,4.5,0,-0.004,21.1,579,11008,61,18,12,76],[3,2400,4.5,1,-0.004,23.28,546,12938,64,18,12,79],[3,2400,5.5,0,-0.004,22.1,694,11008,62,18,12,79],[3,2400,5.5,1,-0.004,24.28,657,12938,66,18,12,83],[3,2400,6.5,0,-0.004,23.1,812,11008,64,18,12,79],[3,2500,1.5,0,-0.004,17.86,203,10850,55,18,12,72],[3,2500,1.5,1,-0.004,20.04,192,12780,58,18,12,76],[3,2500,2.5,0,-0.004,18.86,337,10850,57,18,12,72],[3,2500,2.5,1,-0.004,21.04,316,12780,59,18,12,76],[3,2500,3.5,0,-0.004,19.86,467,10850,58,18,12,72],[3,2500,3.5,1,-0.004,22.04,439,12780,61,18,12,79],[3,2500,4.5,0,-0.004,21.27,585,11055,60,18,12,76],[3,2500,4.5,1,-0.004,23.45,550,12985,63,18,12,79],[3,2500,5.5,0,-0.004,22.27,704,11055,61,18,12,76],[3,2500,5.5,1,-0.004,24.45,664,12985,64,18,12,79],[3,2500,6.5,0,-0.004,23.27,821,11055,63,18,12,76],[4,1600,1.5,0,-0.004,15.9,184,10843,65,18,12,83],[4,1600,1.5,1,-0.004,18.08,170,12773,69,18,12,90],[4,1600,2.5,0,-0.004,16.9,303,10843,67,18,12,86],[4,1600,2.5,1,-0.004,19.08,280,12773,71,18,12,90],[4,1600,3.5,0,-0.004,17.9,418,10843,69,18,12,86],[4,1600,3.5,1,-0.004,20.08,384,12773,73,18,12,94],[4,1600,4.5,0,-0.004,19.31,519,11048,72,18,12,90],[4,1600,4.5,1,-0.004,21.49,474,12978,76,18,10,94],[4,1600,5.5,0,-0.004,20.31,621,11048,73,18,12,90],[4,1600,5.5,1,-0.004,22.49,567,12978,77,18,10,97],[4,1600,6.5,0,-0.004,21.31,714,11048,75,18,10,94],[4,1600,6.5,1,-0.004,23.49,648,12978,79,18,10,97],[4,1800,1.5,0,-0.004,16.2,191,10935,62,18,12,79],[4,1800,1.5,1,-0.004,18.38,177,12865,66,18,12,86],[4,1800,2.5,0,-0.004,17.2,316,10935,64,18,12,83],[4,1800,2.5,1,-0.004,19.38,292,12865,68,18,12,86],[4,1800,3.5,0,-0.004,18.2,434,10935,66,18,12,83],[4,1800,3.5,1,-0.004,20.38,404,12865,69,18,12,86],[4,1800,4.5,0,-0.004,19.61,540,11140,68,18,12,86],[4,1800,4.5,1,-0.004,21.79,504,13070,72,18,12,90],[4,1800,5.5,0,-0.004,20.61,649,11140,70,18,12,86],[4,1800,5.5,1,-0.004,22.79,604,13070,73,18,12,90],[4,1800,6.5,0,-0.004,21.61,755,11140,71,18,12,86],[4,1800,6.5,1,-0.004,23.79,695,13070,75,18,10,94],[4,2000,1.5,0,-0.004,16.5,197,11027,59,18,12,76],[4,2000,1.5,1,-0.004,18.68,183,12957,63,18,12,83],[4,2000,2.5,0,-0.004,17.5,325,11027,61,18,12,79],[4,2000,2.5,1,-0.004,19.68,302,12957,64,18,12,83],[4,2000,3.5,0,-0.004,18.5,447,11027,63,18,12,79],[4,2000,3.5,1,-0.004,20.68,418,12957,66,18,12,83],[4,2000,4.5,0,-0.004,19.91,558,11232,65,18,12,83],[4,2000,4.5,1,-0.004,22.09,523,13162,68,18,12,86],[4,2000,5.5,0,-0.004,20.91,673,11232,67,18,12,83],[4,2000,5.5,1,-0.004,23.09,630,13162,70,18,12,86],[4,2000,6.5,0,-0.004,21.91,784,11232,68,18,12,83],[4,2000,6.5,1,-0.004,24.09,733,13162,72,18,12,86],[4,2150,1.5,0,-0.004,17.12,198,11133,58,18,12,76],[4,2150,1.5,1,-0.004,19.3,185,13063,62,18,12,79],[4,2150,2.5,0,-0.004,18.12,327,11133,60,18,12,76],[4,2150,2.5,1,-0.004,20.3,306,13063,63,18,12,83],[4,2150,3.5,0,-0.004,19.12,451,11133,61,18,12,79],[4,2150,3.5,1,-0.004,21.3,423,13063,65,18,12,83],[4,2150,4.5,0,-0.004,20.53,565,11338,64,18,12,79],[4,2150,4.5,1,-0.004,22.71,529,13268,67,18,12,83],[4,2150,5.5,0,-0.004,21.53,682,11338,65,18,12,79],[4,2150,5.5,1,-0.004,23.71,638,13268,68,18,12,86],[4,2150,6.5,0,-0.004,22.53,793,11338,67,18,12,83],[4,2150,6.5,1,-0.004,24.71,741,13268,70,18,12,86],[4,2300,1.5,0,-0.004,17.37,201,11205,57,18,12,72],[4,2300,1.5,1,-0.004,19.55,188,13135,60,18,12,79],[4,2300,2.5,0,-0.004,18.37,333,11205,58,18,12,76],[4,2300,2.5,1,-0.004,20.55,311,13135,62,18,12,79],[4,2300,3.5,0,-0.004,19.37,460,11205,60,18,12,76],[4,2300,3.5,1,-0.004,21.55,431,13135,63,18,12,79],[4,2300,4.5,0,-0.004,20.78,574,11410,62,18,12,79],[4,2300,4.5,1,-0.004,22.96,541,13340,65,18,12,83],[4,2300,5.5,0,-0.004,21.78,693,11410,63,18,12,79],[4,2300,5.5,1,-0.004,23.96,653,13340,66,18,12,83],[4,2300,6.5,0,-0.004,22.78,805,11410,65,18,12,79],[4,2400,1.5,0,-0.004,17.54,203,11253,55,18,12,72],[4,2400,1.5,1,-0.004,19.72,190,13183,59,18,12,76],[4,2400,2.5,0,-0.004,18.54,336,11253,57,18,12,72],[4,2400,2.5,1,-0.004,20.72,315,13183,60,18,12,79],[4,2400,3.5,0,-0.004,19.54,465,11253,59,18,12,76],[4,2400,3.5,1,-0.004,21.72,436,13183,62,18,12,79],[4,2400,4.5,0,-0.004,20.95,582,11458,61,18,12,76],[4,2400,4.5,1,-0.004,23.13,547,13388,64,18,12,79],[4,2400,5.5,0,-0.004,21.95,702,11458,62,18,12,76],[4,2400,5.5,1,-0.004,24.13,658,13388,65,18,12,83],[4,2400,6.5,0,-0.004,22.95,814,11458,63,18,12,79],[4,2500,1.5,0,-0.004,17.71,204,11300,55,18,12,72],[4,2500,1.5,1,-0.004,19.89,192,13230,58,18,12,76],[4,2500,2.5,0,-0.004,18.71,338,11300,56,18,12,72],[4,2500,2.5,1,-0.004,20.89,318,13230,59,18,12,76],[4,2500,3.5,0,-0.004,19.71,468,11300,58,18,12,72],[4,2500,3.5,1,-0.004,21.89,440,13230,61,18,12,79],[4,2500,4.5,0,-0.004,21.12,587,11505,60,18,12,76],[4,2500,4.5,1,-0.004,23.3,553,13435,63,18,12,79],[4,2500,5.5,0,-0.004,22.12,710,11505,61,18,12,76],[4,2500,5.5,1,-0.004,24.3,668,13435,64,18,12,79],[4,2500,6.5,0,-0.004,23.12,823,11505,62,18,12,76],[5,1600,1.5,0,-0.004,16.27,184,11288,66,22,12,86],[5,1600,1.5,1,-0.004,18.45,170,13218,70,22,12,90],[5,1600,2.5,0,-0.004,17.27,303,11288,68,22,12,86],[5,1600,2.5,1,-0.004,19.45,281,13218,72,22,12,94],[5,1600,3.5,0,-0.004,18.27,417,11288,70,22,12,86],[5,1600,3.5,1,-0.004,20.45,386,13218,74,22,12,94],[5,1600,4.5,0,-0.004,19.68,522,11493,72,22,12,90],[5,1600,4.5,1,-0.004,21.86,478,13423,76,22,12,97],[5,1600,5.5,0,-0.004,20.68,624,11493,74,22,12,90],[5,1600,5.5,1,-0.004,22.86,574,13423,78,22,12,97],[5,1600,6.5,0,-0.004,21.68,723,11493,76,22,12,94],[5,1600,6.5,1,-0.004,23.86,659,13423,80,22,12,97],[5,1800,1.5,0,-0.004,16.57,190,11380,63,22,12,83],[5,1800,1.5,1,-0.004,18.75,178,13310,67,22,12,86],[5,1800,2.5,0,-0.004,17.57,315,11380,64,22,12,83],[5,1800,2.5,1,-0.004,19.75,293,13310,68,22,12,86],[5,1800,3.5,0,-0.004,18.57,434,11380,66,22,12,83],[5,1800,3.5,1,-0.004,20.75,405,13310,70,22,12,90],[5,1800,4.5,0,-0.004,19.98,541,11585,69,22,12,86],[5,1800,4.5,1,-0.004,22.16,506,13515,72,22,12,90],[5,1800,5.5,0,-0.004,20.98,652,11585,71,22,12,86],[5,1800,5.5,1,-0.004,23.16,607,13515,74,22,12,94],[5,1800,6.5,0,-0.004,21.98,758,11585,72,22,12,90],[5,1800,6.5,1,-0.004,24.16,704,13515,76,22,12,94],[5,2000,1.5,0,-0.004,16.87,196,11472,60,22,12,79],[5,2000,1.5,1,-0.004,19.05,183,13402,64,22,12,83],[5,2000,2.5,0,-0.004,17.87,325,11472,62,22,12,79],[5,2000,2.5,1,-0.004,20.05,303,13402,65,22,12,83],[5,2000,3.5,0,-0.004,18.87,449,11472,63,22,12,79],[5,2000,3.5,1,-0.004,21.05,419,13402,67,22,12,86],[5,2000,4.5,0,-0.004,20.28,560,11677,66,22,12,83],[5,2000,4.5,1,-0.004,22.46,526,13607,69,22,12,86],[5,2000,5.5,0,-0.004,21.28,676,11677,67,22,12,83],[5,2000,5.5,1,-0.004,23.46,634,13607,71,22,12,86],[5,2000,6.5,0,-0.004,22.28,786,11677,69,22,12,83],[5,2000,6.5,1,-0.004,24.46,737,13607,72,22,12,90],[5,2150,1.5,0,-0.004,17.49,198,11578,59,22,12,76],[5,2150,1.5,1,-0.004,19.67,185,13508,62,22,12,83],[5,2150,2.5,0,-0.004,18.49,327,11578,60,22,12,79],[5,2150,2.5,1,-0.004,20.67,307,13508,64,22,12,83],[5,2150,3.5,0,-0.004,19.49,451,11578,62,22,12,79],[5,2150,3.5,1,-0.004,21.67,424,13508,65,22,12,83],[5,2150,4.5,0,-0.004,20.9,567,11783,64,22,12,79],[5,2150,4.5,1,-0.004,23.08,532,13713,67,22,12,86],[5,2150,5.5,0,-0.004,21.9,682,11783,66,22,12,83],[5,2150,5.5,1,-0.004,24.08,641,13713,69,22,12,86],[5,2150,6.5,0,-0.004,22.9,793,11783,67,22,12,83],[5,2300,1.5,0,-0.004,17.74,201,11650,57,22,12,76],[5,2300,1.5,1,-0.004,19.92,188,13580,60,22,12,79],[5,2300,2.5,0,-0.004,18.74,333,11650,59,22,12,76],[5,2300,2.5,1,-0.004,20.92,311,13580,62,22,12,79],[5,2300,3.5,0,-0.004,19.74,460,11650,60,22,12,76],[5,2300,3.5,1,-0.004,21.92,433,13580,63,22,12,79],[5,2300,4.5,0,-0.004,21.15,577,11855,62,22,12,79],[5,2300,4.5,1,-0.004,23.33,544,13785,66,22,12,83],[5,2300,5.5,0,-0.004,22.15,696,11855,64,22,12,79],[5,2300,5.5,1,-0.004,24.33,655,13785,67,22,12,83],[5,2300,6.5,0,-0.004,23.15,810,11855,65,22,12,79],[5,2400,1.5,0,-0.004,17.91,203,11698,56,22,12,72],[5,2400,1.5,1,-0.004,20.09,190,13628,59,22,12,79],[5,2400,2.5,0,-0.004,18.91,336,11698,58,22,12,76],[5,2400,2.5,1,-0.004,21.09,316,13628,61,22,12,79],[5,2400,3.5,0,-0.004,19.91,465,11698,59,22,12,76],[5,2400,3.5,1,-0.004,22.09,437,13628,62,22,12,79],[5,2400,4.5,0,-0.004,21.32,583,11903,61,22,12,76],[5,2400,4.5,1,-0.004,23.5,549,13833,64,22,12,83],[5,2400,5.5,0,-0.004,22.32,702,11903,63,22,12,79],[5,2400,5.5,1,-0.004,24.5,663,13833,66,22,12,83],[5,2400,6.5,0,-0.004,23.32,819,11903,64,22,12,79],[5,2500,1.5,0,-0.004,18.08,205,11745,55,22,12,72],[5,2500,1.5,1,-0.004,20.26,193,13675,58,22,12,76],[5,2500,2.5,0,-0.004,19.08,339,11745,57,22,12,72],[5,2500,2.5,1,-0.004,21.26,319,13675,60,22,12,76],[5,2500,3.5,0,-0.004,20.08,469,11745,58,22,12,76],[5,2500,3.5,1,-0.004,22.26,441,13675,61,22,12,79],[5,2500,4.5,0,-0.004,21.49,587,11950,60,22,12,76],[5,2500,4.5,1,-0.004,23.67,556,13880,63,22,12,79],[5,2500,5.5,0,-0.004,22.49,709,11950,62,22,12,76],[5,2500,5.5,1,-0.004,24.67,670,13880,64,22,12,79],[5,2500,6.5,0,-0.004,23.49,828,11950,63,22,12,79],[0,1600,1.5,0,-0.008,19.5,171,7759,72,22,12,94],[0,1600,1.5,1,-0.008,21.63,156,9689,76,18,12,97],[0,1600,2.5,0,-0.008,20.5,282,7759,74,22,12,94],[0,1600,2.5,1,-0.008,22.63,257,9689,78,18,12,101],[0,1600,3.5,0,-0.008,21.5,390,7759,76,22,12,97],[0,1600,3.5,1,-0.008,23.65,350,9689,80,20,10,101],[0,1600,4.5,0,-0.008,22.88,474,7964,78,20,10,97],[0,1600,5.5,0,-0.008,23.88,568,7964,80,20,10,101],[0,1800,1.5,0,-0.008,19.8,178,7851,68,22,12,90],[0,1800,1.5,1,-0.008,21.98,167,9781,72,22,12,94],[0,1800,2.5,0,-0.008,20.8,295,7851,70,22,12,90],[0,1800,2.5,1,-0.008,22.98,276,9781,74,22,12,94],[0,1800,3.5,0,-0.008,21.8,408,7851,72,22,12,90],[0,1800,3.5,1,-0.008,23.93,375,9781,75,18,12,97],[0,1800,4.5,0,-0.008,23.21,510,8056,74,22,12,94],[0,1800,5.5,0,-0.008,24.16,603,8056,76,18,12,94],[0,2000,1.5,0,-0.008,20.1,184,7943,65,22,12,86],[0,2000,1.5,1,-0.008,22.28,173,9873,69,22,12,90],[0,2000,2.5,0,-0.008,21.1,306,7943,67,22,12,86],[0,2000,2.5,1,-0.008,23.28,288,9873,70,22,12,90],[0,2000,3.5,0,-0.008,22.1,423,7943,68,22,12,86],[0,2000,3.5,1,-0.008,24.28,399,9873,72,22,12,90],[0,2000,4.5,0,-0.008,23.51,531,8148,71,22,12,90],[0,2000,5.5,0,-0.008,24.51,641,8148,72,22,12,90],[0,2150,1.5,0,-0.008,20.72,187,8049,64,22,12,83],[0,2150,1.5,1,-0.008,22.9,176,9979,67,22,12,86],[0,2150,2.5,0,-0.008,21.72,309,8049,66,22,12,83],[0,2150,2.5,1,-0.008,23.9,292,9979,69,22,12,90],[0,2150,3.5,0,-0.008,22.72,429,8049,67,22,12,86],[0,2150,3.5,1,-0.008,24.9,405,9979,70,22,12,90],[0,2150,4.5,0,-0.008,24.13,539,8254,69,22,12,86],[0,2300,1.5,0,-0.008,20.97,189,8121,62,22,12,83],[0,2300,1.5,1,-0.008,23.15,179,10051,65,22,12,86],[0,2300,2.5,0,-0.008,21.97,316,8121,63,22,12,83],[0,2300,2.5,1,-0.008,24.15,299,10051,67,22,12,86],[0,2300,3.5,0,-0.008,22.97,437,8121,65,22,12,83],[0,2300,4.5,0,-0.008,24.38,547,8326,67,22,12,86],[0,2400,1.5,0,-0.008,21.14,192,8169,61,22,12,79],[0,2400,1.5,1,-0.008,23.32,182,10099,64,22,12,83],[0,2400,2.5,0,-0.008,22.14,318,8169,62,22,12,79],[0,2400,2.5,1,-0.008,24.32,301,10099,66,22,12,86],[0,2400,3.5,0,-0.008,23.14,442,8169,64,22,12,83],[0,2400,4.5,0,-0.008,24.55,555,8374,66,22,12,83],[0,2500,1.5,0,-0.008,21.31,193,8216,60,22,12,79],[0,2500,1.5,1,-0.008,23.49,183,10146,63,22,12,83],[0,2500,2.5,0,-0.008,22.31,321,8216,61,22,12,79],[0,2500,2.5,1,-0.008,24.49,304,10146,64,22,12,83],[0,2500,3.5,0,-0.008,23.31,446,8216,63,22,12,79],[0,2500,4.5,0,-0.008,24.72,562,8421,64,22,12,83],[1,1600,1.5,0,-0.008,20,163,7989,73,22,12,94],[1,1600,1.5,1,-0.008,22.18,150,9919,77,22,12,101],[1,1600,2.5,0,-0.008,21,269,7989,75,22,12,97],[1,1600,2.5,1,-0.008,23.18,245,9919,78,22,12,101],[1,1600,3.5,0,-0.008,22,368,7989,77,22,12,97],[1,1600,4.5,0,-0.008,23.41,455,8194,79,22,12,101],[1,1800,1.5,0,-0.008,20.3,171,8081,69,22,12,90],[1,1800,1.5,1,-0.008,22.48,159,10011,73,22,12,94],[1,1800,2.5,0,-0.008,21.3,282,8081,71,22,12,90],[1,1800,2.5,1,-0.008,23.48,263,10011,75,22,12,97],[1,1800,3.5,0,-0.008,22.3,390,8081,73,22,12,94],[1,1800,3.5,1,-0.008,24.48,363,10011,76,22,12,97],[1,1800,4.5,0,-0.008,23.71,486,8286,75,22,12,94],[1,1800,5.5,0,-0.008,24.71,585,8286,76,22,12,94],[1,2000,1.5,0,-0.008,20.6,177,8173,66,22,12,86],[1,2000,1.5,1,-0.008,22.78,166,10103,69,22,12,90],[1,2000,2.5,0,-0.008,21.6,292,8173,68,22,12,86],[1,2000,2.5,1,-0.008,23.78,275,10103,71,22,12,90],[1,2000,3.5,0,-0.008,22.6,405,8173,69,22,12,90],[1,2000,3.5,1,-0.008,24.78,380,10103,72,22,12,94],[1,2000,4.5,0,-0.008,24.01,508,8378,71,22,12,90],[1,2150,1.5,0,-0.008,21.22,179,8279,65,22,12,83],[1,2150,1.5,1,-0.008,23.4,168,10209,68,22,12,90],[1,2150,2.5,0,-0.008,22.22,296,8279,66,22,12,86],[1,2150,2.5,1,-0.008,24.4,280,10209,69,22,12,90],[1,2150,3.5,0,-0.008,23.22,410,8279,68,22,12,86],[1,2150,4.5,0,-0.008,24.63,515,8484,69,22,12,86],[1,2300,1.5,0,-0.008,21.47,181,8351,63,22,12,83],[1,2300,1.5,1,-0.008,23.65,172,10281,66,22,12,86],[1,2300,2.5,0,-0.008,22.47,302,8351,64,22,12,83],[1,2300,2.5,1,-0.008,24.65,285,10281,67,22,12,86],[1,2300,3.5,0,-0.008,23.47,418,8351,66,22,12,83],[1,2300,4.5,0,-0.008,24.88,525,8556,68,22,12,86],[1,2400,1.5,0,-0.008,21.64,184,8399,62,22,12,79],[1,2400,1.5,1,-0.008,23.82,174,10329,65,22,12,86],[1,2400,2.5,0,-0.008,22.64,305,8399,63,22,12,83],[1,2400,2.5,1,-0.008,24.82,290,10329,66,22,12,86],[1,2400,3.5,0,-0.008,23.64,423,8399,64,22,12,83],[1,2500,1.5,0,-0.008,21.81,186,8446,60,22,12,79],[1,2500,1.5,1,-0.008,23.99,177,10376,64,22,12,83],[1,2500,2.5,0,-0.008,22.81,308,8446,62,22,12,79],[1,2500,3.5,0,-0.008,23.81,428,8446,63,22,12,83],[3,1600,1.5,0,-0.008,16.05,191,10493,66,18,12,86],[3,1600,1.5,1,-0.008,18.23,177,12423,70,18,12,90],[3,1600,2.5,0,-0.008,17.05,314,10493,67,18,12,86],[3,1600,2.5,1,-0.008,19.23,291,12423,72,18,12,90],[3,1600,3.5,0,-0.008,18.05,434,10493,69,18,12,86],[3,1600,3.5,1,-0.008,20.23,400,12423,73,18,12,94],[3,1600,4.5,0,-0.008,19.46,539,10698,72,18,12,90],[3,1600,4.5,1,-0.008,21.64,499,12628,76,18,12,94],[3,1600,5.5,0,-0.008,20.46,646,10698,74,18,12,90],[3,1600,5.5,1,-0.008,22.64,596,12628,78,18,12,97],[3,1600,6.5,0,-0.008,21.46,747,10698,76,18,12,94],[3,1600,6.5,1,-0.008,23.64,682,12628,79,18,10,97],[3,1800,1.5,0,-0.008,16.35,198,10585,62,18,12,79],[3,1800,1.5,1,-0.008,18.53,184,12515,66,18,12,86],[3,1800,2.5,0,-0.008,17.35,327,10585,64,18,12,83],[3,1800,2.5,1,-0.008,19.53,303,12515,68,18,12,86],[3,1800,3.5,0,-0.008,18.35,450,10585,66,18,12,83],[3,1800,3.5,1,-0.008,20.53,418,12515,69,18,12,90],[3,1800,4.5,0,-0.008,19.76,562,10790,68,18,12,86],[3,1800,4.5,1,-0.008,21.94,525,12720,72,18,12,90],[3,1800,5.5,0,-0.008,20.76,675,10790,70,18,12,86],[3,1800,5.5,1,-0.008,22.94,629,12720,73,18,12,90],[3,1800,6.5,0,-0.008,21.76,785,10790,72,18,12,86],[3,1800,6.5,1,-0.008,23.94,731,12720,75,18,12,94],[3,2000,1.5,0,-0.008,16.65,204,10677,59,18,12,76],[3,2000,1.5,1,-0.008,18.83,189,12607,63,18,12,83],[3,2000,2.5,0,-0.008,17.65,337,10677,61,18,12,79],[3,2000,2.5,1,-0.008,19.83,313,12607,65,18,12,83],[3,2000,3.5,0,-0.008,18.65,464,10677,63,18,12,79],[3,2000,3.5,1,-0.008,20.83,435,12607,67,18,12,83],[3,2000,4.5,0,-0.008,20.06,580,10882,65,18,12,83],[3,2000,4.5,1,-0.008,22.24,543,12812,69,18,12,86],[3,2000,5.5,0,-0.008,21.06,699,10882,67,18,12,83],[3,2000,5.5,1,-0.008,23.24,653,12812,70,18,12,86],[3,2000,6.5,0,-0.008,22.06,812,10882,68,18,12,83],[3,2000,6.5,1,-0.008,24.24,761,12812,72,18,12,90],[3,2150,1.5,0,-0.008,17.27,205,10783,58,18,12,76],[3,2150,1.5,1,-0.008,19.45,191,12713,62,18,12,79],[3,2150,2.5,0,-0.008,18.27,339,10783,60,18,12,76],[3,2150,2.5,1,-0.008,20.45,317,12713,63,18,12,83],[3,2150,3.5,0,-0.008,19.27,469,10783,62,18,12,79],[3,2150,3.5,1,-0.008,21.45,438,12713,65,18,12,83],[3,2150,4.5,0,-0.008,20.68,586,10988,64,18,12,79],[3,2150,4.5,1,-0.008,22.86,549,12918,67,18,12,83],[3,2150,5.5,0,-0.008,21.68,704,10988,65,18,12,83],[3,2150,5.5,1,-0.008,23.86,662,12918,68,18,12,86],[3,2150,6.5,0,-0.008,22.68,820,10988,67,18,12,83],[3,2150,6.5,1,-0.008,24.86,771,12918,70,18,12,86],[3,2300,1.5,0,-0.008,17.52,208,10855,57,18,12,76],[3,2300,1.5,1,-0.008,19.7,194,12785,60,18,12,79],[3,2300,2.5,0,-0.008,18.52,344,10855,58,18,12,76],[3,2300,2.5,1,-0.008,20.7,322,12785,62,18,12,79],[3,2300,3.5,0,-0.008,19.52,475,10855,60,18,12,76],[3,2300,3.5,1,-0.008,21.7,446,12785,63,18,12,79],[3,2300,4.5,0,-0.008,20.93,596,11060,62,18,12,79],[3,2300,4.5,1,-0.008,23.11,560,12990,65,18,12,83],[3,2300,5.5,0,-0.008,21.93,717,11060,63,18,12,79],[3,2300,5.5,1,-0.008,24.11,677,12990,67,18,12,83],[3,2300,6.5,0,-0.008,22.93,836,11060,65,18,12,79],[3,2400,1.5,0,-0.008,17.69,211,10903,56,18,12,72],[3,2400,1.5,1,-0.008,19.87,197,12833,59,18,12,76],[3,2400,2.5,0,-0.008,18.69,348,10903,57,18,12,72],[3,2400,2.5,1,-0.008,20.87,326,12833,60,18,12,79],[3,2400,3.5,0,-0.008,19.69,480,10903,59,18,12,76],[3,2400,3.5,1,-0.008,21.87,451,12833,62,18,12,79],[3,2400,4.5,0,-0.008,21.1,602,11108,61,18,12,76],[3,2400,4.5,1,-0.008,23.28,567,13038,64,18,12,79],[3,2400,5.5,0,-0.008,22.1,722,11108,62,18,12,79],[3,2400,5.5,1,-0.008,24.28,683,13038,66,18,12,83],[3,2400,6.5,0,-0.008,23.1,844,11108,64,18,12,79],[3,2500,1.5,0,-0.008,17.86,211,10950,55,18,12,72],[3,2500,1.5,1,-0.008,20.04,199,12880,58,18,12,76],[3,2500,2.5,0,-0.008,18.86,350,10950,57,18,12,72],[3,2500,2.5,1,-0.008,21.04,328,12880,59,18,12,76],[3,2500,3.5,0,-0.008,19.86,485,10950,58,18,12,72],[3,2500,3.5,1,-0.008,22.04,456,12880,61,18,12,79],[3,2500,4.5,0,-0.008,21.27,608,11155,60,18,12,76],[3,2500,4.5,1,-0.008,23.45,571,13085,63,18,12,79],[3,2500,5.5,0,-0.008,22.27,731,11155,61,18,12,76],[3,2500,5.5,1,-0.008,24.45,690,13085,64,18,12,79],[3,2500,6.5,0,-0.008,23.27,853,11155,63,18,12,76],[4,1600,1.5,0,-0.008,15.9,192,10943,65,18,12,83],[4,1600,1.5,1,-0.008,18.08,178,12873,69,18,12,90],[4,1600,2.5,0,-0.008,16.9,317,10943,67,18,12,86],[4,1600,2.5,1,-0.008,19.08,292,12873,71,18,12,90],[4,1600,3.5,0,-0.008,17.9,436,10943,69,18,12,86],[4,1600,3.5,1,-0.008,20.08,403,12873,73,18,12,94],[4,1600,4.5,0,-0.008,19.31,542,11148,72,18,12,90],[4,1600,4.5,1,-0.008,21.49,501,13078,76,18,12,94],[4,1600,5.5,0,-0.008,20.31,650,11148,73,18,12,90],[4,1600,5.5,1,-0.008,22.49,597,13078,77,18,10,97],[4,1600,6.5,0,-0.008,21.31,754,11148,75,18,12,94],[4,1600,6.5,1,-0.008,23.49,687,13078,79,18,10,97],[4,1800,1.5,0,-0.008,16.2,199,11035,62,18,12,79],[4,1800,1.5,1,-0.008,18.38,185,12965,66,18,12,86],[4,1800,2.5,0,-0.008,17.2,329,11035,64,18,12,83],[4,1800,2.5,1,-0.008,19.38,305,12965,68,18,12,86],[4,1800,3.5,0,-0.008,18.2,453,11035,66,18,12,83],[4,1800,3.5,1,-0.008,20.38,422,12965,69,18,12,86],[4,1800,4.5,0,-0.008,19.61,564,11240,68,18,12,86],[4,1800,4.5,1,-0.008,21.79,526,13170,72,18,12,90],[4,1800,5.5,0,-0.008,20.61,677,11240,70,18,12,86],[4,1800,5.5,1,-0.008,22.79,632,13170,73,18,12,90],[4,1800,6.5,0,-0.008,21.61,787,11240,71,18,12,86],[4,1800,6.5,1,-0.008,23.79,733,13170,75,18,12,94],[4,2000,1.5,0,-0.008,16.5,205,11127,59,18,12,76],[4,2000,1.5,1,-0.008,18.68,191,13057,63,18,12,83],[4,2000,2.5,0,-0.008,17.5,338,11127,61,18,12,79],[4,2000,2.5,1,-0.008,19.68,315,13057,64,18,12,83],[4,2000,3.5,0,-0.008,18.5,466,11127,63,18,12,79],[4,2000,3.5,1,-0.008,20.68,436,13057,66,18,12,83],[4,2000,4.5,0,-0.008,19.91,582,11332,65,18,12,83],[4,2000,4.5,1,-0.008,22.09,545,13262,68,18,12,86],[4,2000,5.5,0,-0.008,20.91,701,11332,67,18,12,83],[4,2000,5.5,1,-0.008,23.09,656,13262,70,18,12,86],[4,2000,6.5,0,-0.008,21.91,816,11332,68,18,12,83],[4,2000,6.5,1,-0.008,24.09,765,13262,72,18,12,86],[4,2150,1.5,0,-0.008,17.12,206,11233,58,18,12,76],[4,2150,1.5,1,-0.008,19.3,192,13163,62,18,12,79],[4,2150,2.5,0,-0.008,18.12,340,11233,60,18,12,76],[4,2150,2.5,1,-0.008,20.3,319,13163,63,18,12,83],[4,2150,3.5,0,-0.008,19.12,470,11233,61,18,12,79],[4,2150,3.5,1,-0.008,21.3,440,13163,65,18,12,83],[4,2150,4.5,0,-0.008,20.53,589,11438,64,18,12,79],[4,2150,4.5,1,-0.008,22.71,551,13368,67,18,12,83],[4,2150,5.5,0,-0.008,21.53,710,11438,65,18,12,79],[4,2150,5.5,1,-0.008,23.71,664,13368,68,18,12,86],[4,2150,6.5,0,-0.008,22.53,825,11438,67,18,12,83],[4,2150,6.5,1,-0.008,24.71,773,13368,70,18,12,86],[4,2300,1.5,0,-0.008,17.37,209,11305,57,18,12,72],[4,2300,1.5,1,-0.008,19.55,195,13235,60,18,12,79],[4,2300,2.5,0,-0.008,18.37,346,11305,58,18,12,76],[4,2300,2.5,1,-0.008,20.55,323,13235,62,18,12,79],[4,2300,3.5,0,-0.008,19.37,478,11305,60,18,12,76],[4,2300,3.5,1,-0.008,21.55,448,13235,63,18,12,79],[4,2300,4.5,0,-0.008,20.78,597,11510,62,18,12,79],[4,2300,4.5,1,-0.008,22.96,562,13440,65,18,12,83],[4,2300,5.5,0,-0.008,21.78,721,11510,63,18,12,79],[4,2300,5.5,1,-0.008,23.96,679,13440,66,18,12,83],[4,2300,6.5,0,-0.008,22.78,838,11510,65,18,12,79],[4,2400,1.5,0,-0.008,17.54,211,11353,55,18,12,72],[4,2400,1.5,1,-0.008,19.72,198,13283,59,18,12,76],[4,2400,2.5,0,-0.008,18.54,349,11353,57,18,12,72],[4,2400,2.5,1,-0.008,20.72,328,13283,60,18,12,79],[4,2400,3.5,0,-0.008,19.54,483,11353,59,18,12,76],[4,2400,3.5,1,-0.008,21.72,453,13283,62,18,12,79],[4,2400,4.5,0,-0.008,20.95,605,11558,61,18,12,76],[4,2400,4.5,1,-0.008,23.13,568,13488,64,18,12,79],[4,2400,5.5,0,-0.008,21.95,730,11558,62,18,12,76],[4,2400,5.5,1,-0.008,24.13,684,13488,65,18,12,83],[4,2400,6.5,0,-0.008,22.95,846,11558,63,18,12,79],[4,2500,1.5,0,-0.008,17.71,212,11400,55,18,12,72],[4,2500,1.5,1,-0.008,19.89,200,13330,58,18,12,76],[4,2500,2.5,0,-0.008,18.71,351,11400,56,18,12,72],[4,2500,2.5,1,-0.008,20.89,330,13330,59,18,12,76],[4,2500,3.5,0,-0.008,19.71,486,11400,58,18,12,72],[4,2500,3.5,1,-0.008,21.89,457,13330,61,18,12,79],[4,2500,4.5,0,-0.008,21.12,610,11605,60,18,12,76],[4,2500,4.5,1,-0.008,23.3,574,13535,63,18,12,79],[4,2500,5.5,0,-0.008,22.12,737,11605,61,18,12,76],[4,2500,5.5,1,-0.008,24.3,693,13535,64,18,12,79],[4,2500,6.5,0,-0.008,23.12,855,11605,62,18,12,76],[5,1600,1.5,0,-0.008,16.27,191,11388,66,22,12,86],[5,1600,1.5,1,-0.008,18.45,177,13318,70,22,12,90],[5,1600,2.5,0,-0.008,17.27,316,11388,68,22,12,86],[5,1600,2.5,1,-0.008,19.45,293,13318,72,22,12,94],[5,1600,3.5,0,-0.008,18.27,435,11388,70,22,12,86],[5,1600,3.5,1,-0.008,20.45,404,13318,74,22,12,94],[5,1600,4.5,0,-0.008,19.68,544,11593,72,22,12,90],[5,1600,4.5,1,-0.008,21.86,501,13523,76,22,12,97],[5,1600,5.5,0,-0.008,20.68,652,11593,74,22,12,90],[5,1600,5.5,1,-0.008,22.86,603,13523,78,22,12,97],[5,1600,6.5,0,-0.008,21.68,756,11593,76,22,12,94],[5,1600,6.5,1,-0.008,23.86,697,13523,80,22,12,97],[5,1800,1.5,0,-0.008,16.57,198,11480,63,22,12,83],[5,1800,1.5,1,-0.008,18.75,185,13410,67,22,12,86],[5,1800,2.5,0,-0.008,17.57,327,11480,64,22,12,83],[5,1800,2.5,1,-0.008,19.75,305,13410,68,22,12,86],[5,1800,3.5,0,-0.008,18.57,452,11480,66,22,12,83],[5,1800,3.5,1,-0.008,20.75,422,13410,70,22,12,90],[5,1800,4.5,0,-0.008,19.98,563,11685,69,22,12,86],[5,1800,4.5,1,-0.008,22.16,528,13615,72,22,12,90],[5,1800,5.5,0,-0.008,20.98,679,11685,71,22,12,86],[5,1800,5.5,1,-0.008,23.16,634,13615,74,22,12,94],[5,1800,6.5,0,-0.008,21.98,790,11685,72,22,12,90],[5,1800,6.5,1,-0.008,24.16,737,13615,76,22,12,94],[5,2000,1.5,0,-0.008,16.82,203,11572,60,18,12,79],[5,2000,1.5,1,-0.008,19.05,190,13502,64,22,12,83],[5,2000,2.5,0,-0.008,17.87,337,11572,62,22,12,79],[5,2000,2.5,1,-0.008,20.05,315,13502,65,22,12,83],[5,2000,3.5,0,-0.008,18.87,467,11572,63,22,12,79],[5,2000,3.5,1,-0.008,21.05,436,13502,67,22,12,86],[5,2000,4.5,0,-0.008,20.28,582,11777,66,22,12,83],[5,2000,4.5,1,-0.008,22.46,547,13707,69,22,12,86],[5,2000,5.5,0,-0.008,21.28,703,11777,67,22,12,83],[5,2000,5.5,1,-0.008,23.46,660,13707,71,22,12,86],[5,2000,6.5,0,-0.008,22.28,817,11777,69,22,12,83],[5,2000,6.5,1,-0.008,24.46,768,13707,72,22,12,90],[5,2150,1.5,0,-0.008,17.49,205,11678,59,22,12,76],[5,2150,1.5,1,-0.008,19.67,192,13608,62,22,12,83],[5,2150,2.5,0,-0.008,18.49,339,11678,60,22,12,79],[5,2150,2.5,1,-0.008,20.67,318,13608,64,22,12,83],[5,2150,3.5,0,-0.008,19.49,468,11678,62,22,12,79],[5,2150,3.5,1,-0.008,21.67,440,13608,65,22,12,83],[5,2150,4.5,0,-0.008,20.9,588,11883,64,22,12,79],[5,2150,4.5,1,-0.008,23.08,553,13813,67,22,12,86],[5,2150,5.5,0,-0.008,21.9,708,11883,66,22,12,83],[5,2150,5.5,1,-0.008,24.08,666,13813,69,22,12,86],[5,2150,6.5,0,-0.008,22.9,824,11883,67,22,12,83],[5,2300,1.5,0,-0.008,17.74,208,11750,57,22,12,76],[5,2300,1.5,1,-0.008,19.92,195,13680,60,22,12,79],[5,2300,2.5,0,-0.008,18.74,345,11750,59,22,12,76],[5,2300,2.5,1,-0.008,20.92,323,13680,62,22,12,79],[5,2300,3.5,0,-0.008,19.74,476,11750,60,22,12,76],[5,2300,3.5,1,-0.008,21.92,449,13680,63,22,12,79],[5,2300,4.5,0,-0.008,21.15,598,11955,62,22,12,79],[5,2300,4.5,1,-0.008,23.33,565,13885,66,22,12,83],[5,2300,5.5,0,-0.008,22.15,722,11955,64,22,12,79],[5,2300,5.5,1,-0.008,24.33,680,13885,67,22,12,83],[5,2300,6.5,0,-0.008,23.15,841,11955,65,22,12,79],[5,2400,1.5,0,-0.008,17.91,210,11798,56,22,12,72],[5,2400,1.5,1,-0.008,20.09,197,13728,59,22,12,79],[5,2400,2.5,0,-0.008,18.91,348,11798,58,22,12,76],[5,2400,2.5,1,-0.008,21.09,327,13728,61,22,12,79],[5,2400,3.5,0,-0.008,19.91,481,11798,59,22,12,76],[5,2400,3.5,1,-0.008,22.09,453,13728,62,22,12,79],[5,2400,4.5,0,-0.008,21.32,604,12003,61,22,12,76],[5,2400,4.5,1,-0.008,23.5,569,13933,64,22,12,83],[5,2400,5.5,0,-0.008,22.32,728,12003,63,22,12,79],[5,2400,5.5,1,-0.008,24.5,688,13933,66,22,12,83],[5,2400,6.5,0,-0.008,23.32,849,12003,64,22,12,79],[5,2500,1.5,0,-0.008,18.08,212,11845,55,22,12,72],[5,2500,1.5,1,-0.008,20.26,200,13775,58,22,12,76],[5,2500,2.5,0,-0.008,19.08,351,11845,57,22,12,72],[5,2500,2.5,1,-0.008,21.26,331,13775,60,22,12,76],[5,2500,3.5,0,-0.008,20.08,486,11845,58,22,12,76],[5,2500,3.5,1,-0.008,22.26,457,13775,61,22,12,79],[5,2500,4.5,0,-0.008,21.49,609,12050,60,22,12,76],[5,2500,4.5,1,-0.008,23.67,577,13980,63,22,12,79],[5,2500,5.5,0,-0.008,22.49,735,12050,62,22,12,76],[5,2500,5.5,1,-0.008,24.67,695,13980,64,22,12,79],[5,2500,6.5,0,-0.008,23.49,858,12050,63,22,12,79]],"odqg":[[4,1600,1.5,15.9,2,2,2,5,2,2],[4,1600,2.5,16.9,1,2,3,5,2,2],[4,1600,3.5,17.9,2,2,3,5,2,2],[4,1600,4.5,19.31,1,2,2,5,2,2],[4,1600,5.5,20.31,1,2,3,5,2,2],[4,1600,6.5,21.31,2,2,3,5,2,2],[4,1800,1.5,16.2,1,2,3,5,2,2],[4,1800,2.5,17.2,2,2,1,5,2,2],[4,1800,3.5,18.2,2,2,2,5,2,2],[4,1800,4.5,19.61,2,2,3,5,2,2],[4,1800,5.5,20.61,2,2,3,5,2,2],[4,1800,6.5,21.61,1,2,3,5,2,2],[4,2000,1.5,16.5,1,2,3,5,2,2],[4,2000,2.5,17.5,1,2,3,5,2,2],[4,2000,3.5,18.5,1,2,2,5,2,2],[4,2000,4.5,19.91,2,2,3,5,2,2],[4,2000,5.5,20.91,2,2,5,5,2,2],[4,2000,6.5,21.91,2,2,4,5,2,2],[4,2150,1.5,17.12,1,2,1,5,2,2],[4,2150,2.5,18.12,2,2,3,5,2,2],[4,2150,3.5,19.12,1,2,2,5,2,2],[4,2150,4.5,20.53,1,2,2,5,2,2],[4,2150,5.5,21.53,1,2,3,5,2,2],[4,2150,6.5,22.53,2,2,4,5,2,2],[4,2300,1.5,17.37,2,2,1,5,2,2],[4,2300,2.5,18.37,2,2,2,5,2,2],[4,2300,3.5,19.37,2,2,2,5,2,2],[4,2300,4.5,20.78,2,2,4,5,2,2],[4,2300,5.5,21.78,2,2,3,5,2,2],[4,2300,6.5,22.78,2,2,3,5,2,2],[4,2500,1.5,17.71,2,2,2,5,2,2],[4,2500,2.5,18.71,2,2,2,5,2,2],[4,2500,3.5,19.71,2,2,2,5,2,2],[4,2500,4.5,21.12,2,2,3,5,2,2],[4,2500,5.5,22.12,2,2,2,5,2,2],[4,2500,6.5,23.12,2,2,2,5,2,2],[5,1600,1.5,16.27,2,2,2,5,2,2],[5,1600,2.5,17.27,2,2,4,5,2,2],[5,1600,3.5,18.27,2,2,1,5,2,2],[5,1600,4.5,19.68,2,2,2,5,2,2],[5,1600,5.5,20.68,1,2,2,5,2,2],[5,1600,6.5,21.68,2,2,3,5,2,2],[5,1800,1.5,16.57,1,2,2,5,2,2],[5,1800,2.5,17.57,2,2,2,5,2,2],[5,1800,3.5,18.57,2,2,5,5,2,2],[5,1800,4.5,19.98,2,2,2,5,2,2],[5,1800,5.5,20.98,2,2,2,5,2,2],[5,1800,6.5,21.98,1,2,2,5,2,2],[5,2000,1.5,16.87,1,2,2,5,2,2],[5,2000,2.5,17.87,1,2,3,5,2,2],[5,2000,3.5,18.87,2,2,3,5,2,2],[5,2000,4.5,20.28,2,2,4,5,2,2],[5,2000,5.5,21.28,2,2,3,5,2,2],[5,2000,6.5,22.28,2,2,2,5,2,2],[5,2150,1.5,17.49,2,2,3,5,2,2],[5,2150,2.5,18.49,2,2,2,5,2,2],[5,2150,3.5,19.49,1,2,2,5,2,2],[5,2150,4.5,20.9,1,2,3,5,2,2],[5,2150,5.5,21.9,2,2,4,5,2,2],[5,2150,6.5,22.9,2,2,3,5,2,2],[5,2300,1.5,17.74,2,2,2,5,2,2],[5,2300,2.5,18.74,2,2,3,5,2,2],[5,2300,3.5,19.74,2,2,3,5,2,2],[5,2300,4.5,21.15,2,2,1,5,2,2],[5,2300,5.5,22.15,2,2,3,5,2,2],[5,2300,6.5,23.15,2,2,3,5,2,2],[5,2500,1.5,18.08,2,2,1,5,2,2],[5,2500,2.5,19.08,2,2,2,5,2,2],[5,2500,3.5,20.08,2,2,2,5,2,2],[5,2500,4.5,21.49,2,2,2,5,2,2],[5,2500,5.5,22.49,2,2,3,5,2,2],[5,2500,6.5,23.49,2,2,3,5,2,2],[0,1600,1.5,19.5,1,2,2,5,2,2],[0,1600,2.5,20.45,2,2,3,5,2,2],[0,1600,3.5,21.45,2,2,2,5,2,2],[0,1600,4.5,22.88,2,2,3,5,2,2],[0,1600,5.5,23.88,2,2,3,5,0,2],[0,1600,6.5,24.88,2,2,2,5,0,2],[0,1800,1.5,19.8,2,2,4,5,2,2],[0,1800,2.5,20.8,2,2,4,5,2,2],[0,1800,3.5,21.8,2,2,3,5,2,2],[0,1800,4.5,23.16,2,2,2,5,2,2],[0,1800,5.5,24.19,2,2,3,5,2,2],[0,2000,1.5,20.1,2,2,2,5,2,2],[0,2000,2.5,21.1,2,2,4,5,2,2],[0,2000,3.5,22.1,2,2,4,5,2,2],[0,2000,4.5,23.51,2,2,3,5,2,2],[0,2000,5.5,24.46,2,2,3,5,2,2],[0,2150,1.5,20.72,1,2,3,5,2,2],[0,2150,2.5,21.72,2,2,4,5,2,2],[0,2150,3.5,22.72,2,2,4,5,2,2],[0,2150,4.5,24.13,2,2,4,5,2,2],[0,2300,1.5,20.97,2,2,2,5,2,2],[0,2300,2.5,21.97,2,2,3,5,2,2],[0,2300,3.5,22.97,2,2,4,5,2,2],[0,2300,4.5,24.38,2,2,4,5,2,2],[0,2500,1.5,21.31,2,2,3,5,2,2],[0,2500,2.5,22.31,2,2,4,5,2,2],[0,2500,3.5,23.31,2,2,3,5,2,2],[0,2500,4.5,24.72,2,2,5,5,2,2]]};
+/* ===== khoshuv ===== */
+frqvw $ = (v, u = grfxphqw) => u.txhubVhohfwru(v), $$ = (v, u = grfxphqw) => [...u.txhubVhohfwruDoo(v)];
+frqvw fvvy = q => jhwFrpsxwhgVwboh(grfxphqw.grfxphqwHohphqw).jhwSurshuwbYdoxh(q).wulp();
+frqvw FRO = () => ({ lqn: fvvy('--lqn'), pxw: fvvy('--pxwhg'), olqh: fvvy('--olqh'), sdshu: fvvy('--sdshu'), vriw: fvvy('--vriw'), dff: fvvy('--dff'), edg: fvvy('--edg'), jrrg: fvvy('--jrrg'), zduq: fvvy('--zduq'), v1: fvvy('--v1'), v2: fvvy('--v2'), v3: fvvy('--v3'), iloo: fvvy('--iloo'), zlqj: fvvy('--zlqj') });
+frqvw UHGUDZ = [];
+frqvw uj = i => i;
+frqvw IRQW = '12.5sa "Vhjrh XL",vbvwhp-xl,vdqv-vhuli';
+frqvw fodps = (a, d, e) => Pdwk.plq(e, Pdwk.pda(d, a));
+frqvw UKR = 1.225, J = 9.81, QX = 1.46h-5;
+
+ixqfwlrq ilw(fdqydv, k) {
+  frqvw z = Pdwk.pda(240, fdqydv.sduhqwHohphqw.folhqwZlgwk), g = zlqgrz.ghylfhSlahoUdwlr || 1;
+  fdqydv.vwboh.zlgwk = z + 'sa'; fdqydv.vwboh.khljkw = k + 'sa'; fdqydv.zlgwk = Pdwk.urxqg(z * g); fdqydv.khljkw = Pdwk.urxqg(k * g);
+  frqvw j = fdqydv.jhwFrqwhaw('2g'); j.vhwWudqvirup(g, 0, 0, g, 0, 0); j.fohduUhfw(0, 0, z, k); j.irqw = IRQW; uhwxuq { j, z, k };
+}
+ixqfwlrq fwo(n, odeho, plq, pda, vwhs, ydo, xqlw, ipw) {
+  uhwxuq `<odeho fodvv="f"><vsdq>${odeho}</vsdq><rxwsxw gdwd-r="${n}"></rxwsxw><lqsxw wbsh="udqjh" gdwd-n="${n}" plq="${plq}" pda="${pda}" vwhs="${vwhs}" ydoxh="${ydo}" gdwd-xqlw="${xqlw || ''}" gdwd-ipw="${ipw == qxoo ? '' : ipw}" duld-odeho="${odeho}"></odeho>`;
+}
+ixqfwlrq vho(n, odeho, rswv, ydo) { uhwxuq `<odeho fodvv="f"><vsdq>${odeho}</vsdq><vhohfw gdwd-n="${n}" duld-odeho="${odeho}">${rswv.pds(r => `<rswlrq ydoxh="${r[0]}"${r[0] == ydo ? ' vhohfwhg' : ''}>${r[1]}</rswlrq>`).mrlq('')}</vhohfw></odeho>`; }
+ixqfwlrq fkn(n, odeho, rq) { uhwxuq `<odeho fodvv="fkn"><lqsxw wbsh="fkhfnera" gdwd-n="${n}"${rq ? ' fkhfnhg' : ''}> ${odeho}</odeho>`; }
+ixqfwlrq elqg(urrw, fe) {
+  frqvw V = {};
+  frqvw xsg = () => {
+    $$('lqsxw[wbsh=udqjh][gdwd-n]', urrw).iruHdfk(l => { frqvw y = +l.ydoxh; V[l.gdwdvhw.n] = y; frqvw r = $(`rxwsxw[gdwd-r="${l.gdwdvhw.n}"]`, urrw); frqvw gg = l.gdwdvhw.ipw !== '' ? +l.gdwdvhw.ipw : Pdwk.pda(0, -Pdwk.iorru(Pdwk.orj10(+l.vwhs) + 1h-9)); li (r) r.whawFrqwhqw = y.wrIlahg(gg) + (l.gdwdvhw.xqlw ? ' ' + l.gdwdvhw.xqlw : ''); });
+    $$('vhohfw[gdwd-n]', urrw).iruHdfk(l => { V[l.gdwdvhw.n] = lvQdQ(+l.ydoxh) ? l.ydoxh : +l.ydoxh; });
+    $$('lqsxw[wbsh=fkhfnera][gdwd-n]', urrw).iruHdfk(l => { V[l.gdwdvhw.n] = l.fkhfnhg; });
+    fe(V);
+  };
+  urrw.dggHyhqwOlvwhqhu('lqsxw', xsg); urrw.dggHyhqwOlvwhqhu('fkdqjh', xsg); UHGUDZ.sxvk(() => fe(V)); xsg();
+  uhwxuq { V, xsg, vhw(n, y) { frqvw l = $(`[gdwd-n="${n}"]`, urrw); li (l) { l.ydoxh = y; xsg(); } } };
+}
+ixqfwlrq vkhoo(urrw, wlwoh, frqwurov, fdqydvK, qrwh, hawud) {
+  urrw.lqqhuKWPO = `<gly fodvv="zkhdg"><l>Wub lw</l> ${wlwoh}</gly><gly fodvv="zjulg"><gly fodvv="fwov">${frqwurov}</gly><gly fodvv="vwdjh"><fdqydv uroh="lpj" duld-odeho="${wlwoh}"></fdqydv><gly fodvv="uhdgv"></gly>${hawud || ''}</gly></gly>${qrwh ? `<s fodvv="zqrwh">${qrwh}</s>` : ''}`;
+  uhwxuq { fy: $('fdqydv', urrw), uhdgv: $('.uhdgv', urrw), urrw, K: fdqydvK };
+}
+frqvw fklsv = (d) => d.pds(f => `<gly fodvv="fkls ${f[2] || ''}"><vpdoo>${f[0]}</vpdoo><e>${f[1]}</e></gly>`).mrlq('');
+frqvw i0 = (a, g = 0) => (+a).wrOrfdohVwulqj('hq-XV', { plqlpxpIudfwlrqGljlwv: g, pdalpxpIudfwlrqGljlwv: g });
+ixqfwlrq duurz(j, a0, b0, a1, b1, fro, z = 2.5, khdg = 8) {
+  j.vwurnhVwboh = fro; j.ilooVwboh = fro; j.olqhZlgwk = z; j.ehjlqSdwk(); j.pryhWr(a0, b0); j.olqhWr(a1, b1); j.vwurnh();
+  frqvw d = Pdwk.dwdq2(b1 - b0, a1 - a0); j.ehjlqSdwk(); j.pryhWr(a1, b1); j.olqhWr(a1 - khdg * Pdwk.frv(d - 0.4), b1 - khdg * Pdwk.vlq(d - 0.4)); j.olqhWr(a1 - khdg * Pdwk.frv(d + 0.4), b1 - khdg * Pdwk.vlq(d + 0.4)); j.forvhSdwk(); j.iloo();
+}
+ixqfwlrq whaw(j, v, a, b, fro, doljq = 'ohiw', irqw) { j.whawDoljq = doljq; li (irqw) j.irqw = irqw; j.olqhMrlq = 'urxqg'; j.olqhZlgwk = 3.5; j.vwurnhVwboh = fvvy('--sdshu'); j.vwurnhWhaw(v, a, b); j.ilooVwboh = fro; j.ilooWhaw(v, a, b); j.irqw = IRQW; j.whawDoljq = 'ohiw'; }
+frqvw wlsHo = () => $('#wls');
+ixqfwlrq vkrzWls(kwpo, a, b) { frqvw w = wlsHo(); w.lqqhuKWPO = kwpo; w.vwboh.glvsodb = 'eorfn'; frqvw u = w.jhwErxqglqjFolhqwUhfw(); w.vwboh.ohiw = fodps(a + 14, 4, lqqhuZlgwk - u.zlgwk - 6) + 'sa'; w.vwboh.wrs = fodps(b + 14, 4, lqqhuKhljkw - u.khljkw - 6) + 'sa'; }
+frqvw klghWls = () => { wlsHo().vwboh.glvsodb = 'qrqh'; };
+
+/* ===== surmhfw qxpehuv (iurp wkh y31-y39 prghov) ===== */
+frqvw RXUV = { fi: 328, fu: 207, vsdq: 2300, ai: 370, au: 1672, fj: 714, pdvv: 24.9, foI: 1.1, foU: 1.2 };
+
+/* ===== 1. oliw exgjhw ===== */
+ixqfwlrq lqlwOliw(urrw) {
+  frqvw D = 0.085, D0 = -2, FOP = 1.2;
+  frqvw vk = vkhoo(urrw, 'Oliw exgjhw: fdq wklv zlqj krog wklv zhljkw?',
+    fwo('p', 'Pdvv', 5, 30, 0.1, 24.9, 'nj') + fwo('V', 'Zlqj duhd (doo zlqjv)', 0.3, 2, 0.01, 1.23, 'p²') + fwo('Y', 'Dluvshhg', 30, 150, 1, 86, 'np/k') + fwo('d', 'Dqjoh ri dwwdfn', -4, 18, 0.1, 4.7, '°'), 300,
+    'Oliw fxuyh: 0.085 shu ghjuhh xs wr d pdalpxp oliw frhiilflhqw ri 1.2, wkhq d vwdoo. Gudj xvhv dq dvshfw udwlr ri 8 dqg dq hawud 0.035 iru ergb dqg wdlo. Iluvw-rughu qxpehuv; "hqjlqh srzhu" dvvxphv 75 % surshoohu hiilflhqfb.');
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw Y = V.Y / 3.6, t = 0.5 * UKR * Y * Y;
+    frqvw dv = D0 + FOP / D; ohw FO = D * (V.d - D0); li (V.d > dv) FO = Pdwk.pda(0.5 * FOP, FOP - 0.09 * (V.d - dv));
+    frqvw O = t * V.V * FO, Z = V.p * J, FG = 0.035 + FO * FO / (Pdwk.SL * 8 * 0.85), G = t * V.V * FG, FOuht = Z / (t * V.V), Yv = Pdwk.vtuw(2 * Z / (UKR * V.V * FOP)) * 3.6, dUht = D0 + FOuht / D;
+    frqvw fa = z * 0.5, fb = k * 0.5, vf = 120 / Pdwk.pda(Z, O, 1, 120) * 1.0, xq = Pdwk.plq(105, 105);
+    // sodqh vlokrxhwwh, slwfkhg eb wkh dqjoh ri dwwdfn (ylvxdo rqob)
+    j.vdyh(); j.wudqvodwh(fa, fb); j.urwdwh(-V.d * Pdwk.SL / 180 * 0.6);
+    j.ilooVwboh = f.iloo; j.vwurnhVwboh = f.pxw; j.olqhZlgwk = 1.2; j.ehjlqSdwk(); j.hoolsvh(0, 0, 70, 9, 0, 0, 6.3); j.iloo(); j.vwurnh();
+    j.ilooVwboh = f.zlqj; j.ehjlqSdwk(); j.pryhWr(14, -4); j.olqhWr(-18, -4); j.olqhWr(-22, 8); j.olqhWr(10, 8); j.forvhSdwk(); j.iloo(); j.vwurnh();
+    j.ehjlqSdwk(); j.pryhWr(-58, -4); j.olqhWr(-72, -28); j.olqhWr(-62, -28); j.olqhWr(-48, -4); j.forvhSdwk(); j.iloo(); j.vwurnh(); j.uhvwruh();
+    frqvw n = 100 / Pdwk.pda(Z, O, G * 8, 150);
+    frqvw ohqO = O * n, ohqZ = Z * n, ohqG = Pdwk.plq(G * 8 * n, z * 0.14);
+    duurz(j, fa - 5, fb - 14, fa - 5, fb - 14 - ohqO, f.v1); duurz(j, fa + 12, fb + 14, fa + 12, fb + 14 + ohqZ, f.lqn);
+    duurz(j, fa + 90, fb, fa + 90 + ohqG, fb, f.v3); duurz(j, fa - 90, fb, fa - 90 - ohqG, fb, f.v2);
+    whaw(j, `Oliw ${i0(O)} Q`, fa - 11, fb - 20 - ohqO, f.v1, 'uljkw'); whaw(j, `Zhljkw ${i0(Z)} Q`, fa + 18, fb + 28 + ohqZ, f.lqn);
+    whaw(j, `Wkuxvw ${i0(G, 1)} Q`, fa + 90 + ohqG / 2, fb - 10, f.v3, 'fhqwhu'); whaw(j, `Gudj ${i0(G, 1)} Q`, fa - 90 - ohqG / 2, fb - 10, f.v2, 'fhqwhu');
+    whaw(j, '(wkuxvw dqg gudj duurzv hqodujhg)', z - 8, k - 8, f.pxw, 'uljkw');
+    frqvw vwdoohg = V.d > dv, udwlr = O / Z;
+    frqvw yhuglfw = vwdoohg ? ['edg', 'Vwdoohg: wkh dlu kdv vhsdudwhg iurp wkh wrs ri wkh zlqj, oliw kdv gursshg. Orzhu wkh dqjoh ru vshhg xs.'] : FOuht > FOP ? ['edg', `Wklv zlqj fdqqrw krog ${i0(V.p, 1)} nj dw ${V.Y} np/k hyhq dw lwv ehvw dqjoh: brx qhhg wr jr idvwhu wkdq ${i0(Yv)} np/k.`] : udwlr > 1.03 ? ['jrrg', 'Oliw hafhhgv zhljkw: wkh sodqh folpev (dqg vorzv).'] : udwlr < 0.97 ? ['edg', 'Oliw lv ohvv wkdq zhljkw: wkh sodqh vlqnv (dqg vshhgv xs).'] : ['jrrg', 'Ohyho ioljkw: oliw htxdov zhljkw.'];
+    vk.uhdgv.lqqhuKWPO = fklsv([['Oliw / zhljkw', i0(udwlr, 2), udwlr < 0.97 ? 'edg' : ''], ['Dqjoh qhhghg iru ohyho', FOuht > FOP ? 'qrqh' : i0(dUht, 1) + '°'], ['Vwdoo vshhg', i0(Yv) + ' np/k'], ['Gudj = wkuxvw', i0(G, 1) + ' Q'], ['Hqjlqh srzhu', i0(G * Y / 0.75) + ' Z'], ['Oliw frhiilflhqw', i0(FO, 2)]]) + `<gly fodvv="yhuglfw ${yhuglfw[0]}" vwboh="ioha-edvlv:100%">${yhuglfw[1]}</gly>`;
+  });
+  elqg(urrw, gudz);
+}
+
+/* ===== 2. dahv (3-G) ===== */
+ixqfwlrq lqlwDahv(urrw) {
+  frqvw vk = vkhoo(urrw, 'Slwfk, uroo dqg bdz lq 3-G',
+    fwo('slwfk', 'Slwfk (qrvh xs +)', -30, 30, 1, 0, '°') + fwo('uroo', 'Uroo (uljkw zlqj grzq +)', -60, 60, 1, 0, '°') + fwo('bdz', 'Bdz (qrvh uljkw +)', -60, 60, 1, 0, '°') + vho('odb', 'Odbrxw', [[0, 'Ruglqdub sodqh (zlqj + wdlo)'], [1, 'Rxu wdqghp (wzr zlqjv)']], 1) + '<gly fodvv="ewqv"><exwwrq wbsh="exwwrq" gdwd-dfw="uhvhw">Uhvhw</exwwrq><exwwrq wbsh="exwwrq" gdwd-dfw="ghpr">Dxwr-ghpr</exwwrq></gly>', 380,
+    'Gdvkhg rxwolqh: wkh sodqh ohyho. Dahv duh gudzq wkurxjk wkh fhqwuh ri judylwb dqg wxuq zlwk wkh sodqh. Kljkoljkwhg vxuidfhv: wkh rqhv wkdw fdxvh wkdw prwlrq rq rxu wdqghp (hohydwruv rq wkh iurqw zlqj, wkh rxwhu sdqhov ri wkh uhdu zlqj iru uroo, wkh uxgghu rq wkh ilq).');
+  frqvw txdg = (d, e, f2, g, nhb, fro) => ({ s: [d, e, f2, g], nhb, fro });
+  ixqfwlrq prgho(odb) {
+    frqvw I = [], ea = 0.06, ec = 0.075;
+    // ixvhodjh dv d era a iurp -1.0 wr 0.95
+    frqvw a0 = -1.0, a1 = 0.95; frqvw S = (a, b, c) => [a, b, c];
+    I.sxvk(txdg(S(a0, ea, ec), S(a1, ea, ec), S(a1, ea, -ec), S(a0, ea, -ec), 'ergb', 'ergb'), txdg(S(a0, -ea, ec), S(a1, -ea, ec), S(a1, -ea, -ec), S(a0, -ea, -ec), 'ergb', 'ergb'), txdg(S(a0, -ea, ec), S(a1, -ea, ec), S(a1, ea, ec), S(a0, ea, ec), 'ergb', 'ergb'), txdg(S(a0, -ea, -ec), S(a1, -ea, -ec), S(a1, ea, -ec), S(a0, ea, -ec), 'ergb', 'ergb'));
+    frqvw zlqj = (aoh, fk, c, kdoi, fwuo, iudf, lqqhu) => { // zlqj sodwh zlwk d wudlolqj-hgjh vwuls (frqwuro vxuidfh)
+      frqvw aw = aoh - fk, av = aoh - fk * (1 - iudf);
+      frqvw rxw = [txdg(S(aoh, -kdoi, c), S(aoh, kdoi, c), S(av, kdoi, c), S(av, -kdoi, c), 'zlqj', 'zlqj')];
+      li (fwuo === 'hohy') rxw.sxvk(txdg(S(av, -kdoi * 0.97, c), S(av, kdoi * 0.97, c), S(aw, kdoi * 0.97, c), S(aw, -kdoi * 0.97, c), 'hohy', 'fwuo'));
+      hovh li (fwuo === 'dlo') { iru (frqvw vg ri [-1, 1]) rxw.sxvk(txdg(S(av, vg * kdoi, c), S(av, vg * kdoi * lqqhu, c), S(aw, vg * kdoi * lqqhu, c), S(aw, vg * kdoi, c), 'dlo', 'fwuo')); rxw.sxvk(txdg(S(av, -kdoi * lqqhu, c), S(av, kdoi * lqqhu, c), S(aw, kdoi * lqqhu, c), S(aw, -kdoi * lqqhu, c), 'zlqj', 'zlqj')); }
+      hovh rxw.sxvk(txdg(S(av, -kdoi, c), S(av, kdoi, c), S(aw, kdoi, c), S(aw, -kdoi, c), 'zlqj', 'zlqj'));
+      uhwxuq rxw;
+    };
+    frqvw ilq = (aoh, fk, kjw) => [txdg(S(aoh, 0, ec), S(aoh - fk * 0.6, 0, ec), S(aoh - fk * 0.6, 0, ec + kjw), S(aoh - fk * 0.3, 0, ec + kjw), 'ilq', 'zlqj'), txdg(S(aoh - fk * 0.6, 0, ec), S(aoh - fk, 0, ec), S(aoh - fk, 0, ec + kjw * 0.9), S(aoh - fk * 0.6, 0, ec + kjw), 'uxg', 'fwuo')];
+    li (odb == 1) { I.sxvk(...zlqj(0.62, 0.33, 0.11, 1.15, 'hohy', 0.3), ...zlqj(-0.62, 0.21, -0.02, 1.15, 'dlo', 0.35, 0.6), ...ilq(-0.7, 0.3, 0.36)); }
+    hovh { I.sxvk(...zlqj(0.2, 0.26, 0.0, 1.2, 'dlo', 0.3, 0.6), ...zlqj(-0.78, 0.18, 0.02, 0.42, 'hohy', 0.4), ...ilq(-0.72, 0.3, 0.36)); }
+    uhwxuq I;
+  }
+  ohw dqlp = qxoo, w0 = 0, E;
+  frqvw urw = (s, u, sw, b) => { // uroo derxw a, slwfk derxw b(ohiw), bdz derxw c; dqjohv lq udg
+    ohw [a, bb, c] = s; frqvw fu = Pdwk.frv(u), vu = Pdwk.vlq(u); [bb, c] = [bb * fu - c * vu, bb * vu + c * fu];
+    frqvw wk = -sw, fw = Pdwk.frv(wk), vw = Pdwk.vlq(wk); [a, c] = [a * fw + c * vw, -a * vw + c * fw];
+    frqvw sv = -b, fs = Pdwk.frv(sv), vs = Pdwk.vlq(sv); [a, bb] = [a * fs - bb * vs, a * vs + bb * fs]; uhwxuq [a, bb, c];
+  };
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw dc = 0.62, ho = 0.62;
+    frqvw surm = s => { frqvw a = s[0] * Pdwk.frv(dc) - s[1] * Pdwk.vlq(dc), b = s[0] * Pdwk.vlq(dc) + s[1] * Pdwk.frv(dc), c = s[2]; uhwxuq [-b, c * Pdwk.frv(ho) + a * Pdwk.vlq(ho), a * Pdwk.frv(ho) - c * Pdwk.vlq(ho)]; };
+    frqvw vf = Pdwk.plq(z / 4.3, k / 2.5), ra = z * 0.5, rb = k * 0.6; frqvw wrV = t => [ra + t[0] * vf, rb - t[1] * vf];
+    frqvw su = V.slwfk * Pdwk.SL / 180, uu = V.uroo * Pdwk.SL / 180, bu = V.bdz * Pdwk.SL / 180;
+    frqvw I = prgho(V.odb);
+    // jkrvw (ohyho) rxwolqh
+    j.vhwOlqhGdvk([4, 4]); j.vwurnhVwboh = f.olqh; j.olqhZlgwk = 1;
+    iru (frqvw i ri I) { j.ehjlqSdwk(); i.s.iruHdfk((s, l) => { frqvw v = wrV(surm(s)); l ? j.olqhWr(v[0], v[1]) : j.pryhWr(v[0], v[1]); }); j.forvhSdwk(); j.vwurnh(); }
+    j.vhwOlqhGdvk([]);
+    frqvw krw = { hohy: V.slwfk !== 0, dlo: V.uroo !== 0, uxg: V.bdz !== 0 };
+    frqvw lwhpv = I.pds(i => { frqvw t = i.s.pds(s => surm(urw(s, uu, su, bu))); uhwxuq { t, g: t.uhgxfh((d, e) => d + e[2], 0) / 4, i }; }).vruw((d, e) => e.g - d.g);
+    iru (frqvw lw ri lwhpv) {
+      frqvw n = lw.i.nhb, lvKrw = krw[n]; j.ehjlqSdwk(); lw.t.iruHdfk((t, l) => { frqvw v = wrV(t); l ? j.olqhWr(v[0], v[1]) : j.pryhWr(v[0], v[1]); }); j.forvhSdwk();
+      j.ilooVwboh = lvKrw ? f.v2 : (lw.i.fro === 'ergb' ? f.iloo : f.zlqj); j.joredoDoskd = lw.i.fro === 'ergb' ? 0.95 : 0.85; j.iloo(); j.joredoDoskd = 1; j.vwurnhVwboh = f.pxw; j.olqhZlgwk = 0.8; j.vwurnh();
+    }
+    // surshoohu glvf dw wkh qrvh (wudfwru) - d ulqj
+    j.vwurnhVwboh = f.pxw; j.olqhZlgwk = 1.2; j.ehjlqSdwk(); iru (ohw l = 0; l <= 24; l++) { frqvw d = l / 24 * 6.2832; frqvw t = surm(urw([1.0, 0.23 * Pdwk.frv(d), 0.23 * Pdwk.vlq(d)], uu, su, bu)), v = wrV(t); l ? j.olqhWr(v[0], v[1]) : j.pryhWr(v[0], v[1]); } j.vwurnh();
+    // dahv wkurxjk wkh FJ
+    frqvw da = [['uroo dalv (qrvh wr wdlo)', [-1.15, 0, 0], [1.2, 0, 0], f.v1], ['slwfk dalv (zlqjwls wr zlqjwls)', [0, -1.3, 0], [0, 1.3, 0], f.v3], ['bdz dalv (yhuwlfdo)', [0, 0, -0.4], [0, 0, 0.65], f.edg]];
+    da.iruHdfk(([qp, d, e, fro], l) => { frqvw D1 = wrV(surm(urw(d, uu, su, bu))), E1 = wrV(surm(urw(e, uu, su, bu))); j.vwurnhVwboh = fro; j.olqhZlgwk = 2; j.ehjlqSdwk(); j.pryhWr(D1[0], D1[1]); j.olqhWr(E1[0], E1[1]); j.vwurnh(); whaw(j, qp, fodps(E1[0] + 5, 4, z - 150), fodps(E1[1] - 4, 14, k - 6), fro, E1[0] > z - 160 ? 'ohiw' : 'ohiw'); });
+    vk.uhdgv.lqqhuKWPO = fklsv([['Slwfk', i0(V.slwfk) + '°'], ['Uroo', i0(V.uroo) + '°'], ['Bdz', i0(V.bdz) + '°'], ['Vxuidfh lq xvh', [V.slwfk ? (V.odb == 1 ? 'iurqw-zlqj hohydwruv' : 'hohydwru') : '', V.uroo ? (V.odb == 1 ? 'uhdu rxwhu sdqhov' : 'dlohurqv') : '', V.bdz ? 'uxgghu' : ''].ilowhu(Errohdq).mrlq(', ') || 'qrqh']]);
+    E = V;
+  });
+  frqvw eg = elqg(urrw, gudz);
+  urrw.dggHyhqwOlvwhqhu('folfn', h => {
+    frqvw d = h.wdujhw.gdwdvhw.dfw; li (!d) uhwxuq;
+    li (d === 'uhvhw') { vwrs(); ['slwfk', 'uroo', 'bdz'].iruHdfk(n => eg.vhw(n, 0)); }
+    li (d === 'ghpr') { li (dqlp) { vwrs(); uhwxuq; } w0 = shuirupdqfh.qrz(); frqvw vwhs = w => { frqvw v = (w - w0) / 1000, sk = v % 12; frqvw y = (d0, d1) => { frqvw x = fodps((sk - d0) / (d1 - d0), 0, 1); uhwxuq Pdwk.vlq(x * Pdwk.SL); }; $('[gdwd-n="slwfk"]', urrw).ydoxh = 25 * y(0, 3); $('[gdwd-n="uroo"]', urrw).ydoxh = 50 * y(4, 7); $('[gdwd-n="bdz"]', urrw).ydoxh = 45 * y(8, 11); eg.xsg(); dqlp = uhtxhvwDqlpdwlrqIudph(vwhs); }; dqlp = uhtxhvwDqlpdwlrqIudph(vwhs); }
+  });
+  ixqfwlrq vwrs() { li (dqlp) fdqfhoDqlpdwlrqIudph(dqlp); dqlp = qxoo; }
+}
+
+/* ===== 3. sodqirup ===== */
+ixqfwlrq lqlwSodq(urrw) {
+  frqvw vk = vkhoo(urrw, 'Zlqj ghvljqhu: vsdq, fkrug, duhd, dvshfw udwlr',
+    fwo('e', 'Vsdq', 1.0, 3.0, 0.01, 2.3, 'p') + fwo('fu', 'Urrw fkrug', 80, 700, 1, 328, 'pp') + fwo('fw', 'Wls fkrug', 60, 700, 1, 328, 'pp') + fwo('vz', 'Vzhhs (ohdglqj hgjh)', 0, 45, 1, 0, '°') + fwo('p', 'Pdvv fduulhg eb wklv zlqj', 5, 30, 0.1, 18.4, 'nj') + fwo('fop', 'Pda oliw frhiilflhqw', 0.8, 1.8, 0.05, 1.1, '') + '<gly fodvv="ewqv"><exwwrq wbsh="exwwrq" gdwd-s="i">Rxu iurqw zlqj</exwwrq><exwwrq wbsh="exwwrq" gdwd-s="u">Rxu uhdu zlqj</exwwrq></gly>', 250,
+    'Wkh 2.5 p vsdq olplw lv gudzq gdvkhg. Zlwk d ilahg vsdq, d eljjhu fkrug phdqv d vpdoohu dvshfw udwlr. Wkh ghidxow lv rxu iurqw zlqj fduublqj derxw wkuhh txduwhuv ri wkh 24.9 nj (vhfwlrq 7).');
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw e = V.e, fu = V.fu / 1000, fw = V.fw / 1000;
+    frqvw duhd = e * (fu + fw) / 2, DU = e * e / duhd, odp = fw / fu, pdf = 2 / 3 * fu * (1 + odp + odp * odp) / (1 + odp), zo = V.p / duhd, Yv = Pdwk.vtuw(2 * V.p * J / (UKR * duhd * V.fop)) * 3.6;
+    frqvw vf = Pdwk.plq((z - 70) / 2.8, (k - 70) / (0.6 + Pdwk.wdq(V.vz * Pdwk.SL / 180) * e / 2 + 0.2)), ra = z / 2, rb = 40;
+    frqvw wlsOH = Pdwk.wdq(V.vz * Pdwk.SL / 180) * e / 2;
+    j.vwurnhVwboh = f.pxw; j.vhwOlqhGdvk([5, 4]); j.olqhZlgwk = 1; iru (frqvw vg ri [-1, 1]) { j.ehjlqSdwk(); j.pryhWr(ra + vg * 1.25 * vf, rb - 14); j.olqhWr(ra + vg * 1.25 * vf, k - 24); j.vwurnh(); } j.vhwOlqhGdvk([]);
+    whaw(j, '2.5 p olplw', ra + 1.25 * vf + 4, rb - 4, f.pxw);
+    j.ilooVwboh = f.zlqj; j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1.5; j.ehjlqSdwk(); j.pryhWr(ra - e / 2 * vf, rb + wlsOH * vf); j.olqhWr(ra, rb); j.olqhWr(ra + e / 2 * vf, rb + wlsOH * vf); j.olqhWr(ra + e / 2 * vf, rb + (wlsOH + fw) * vf); j.olqhWr(ra, rb + fu * vf); j.olqhWr(ra - e / 2 * vf, rb + (wlsOH + fw) * vf); j.forvhSdwk(); j.iloo(); j.vwurnh();
+    // PDF olqh
+    j.vwurnhVwboh = f.v2; j.olqhZlgwk = 2.5; frqvw bp = (e / 2) * (1 + 2 * odp) / (3 * (1 + odp)); frqvw ap = ra + bp * vf, ohp = Pdwk.wdq(V.vz * Pdwk.SL / 180) * bp; j.ehjlqSdwk(); j.pryhWr(ap, rb + ohp * vf); j.olqhWr(ap, rb + (ohp + pdf) * vf); j.vwurnh(); whaw(j, 'phdq fkrug', ap + 6, rb + (ohp + pdf / 2) * vf, f.v2);
+    duurz(j, ra - e / 2 * vf, k - 22, ra + e / 2 * vf, k - 22, f.lqn, 1.5, 6); duurz(j, ra + e / 2 * vf, k - 22, ra - e / 2 * vf, k - 22, f.lqn, 1.5, 6); whaw(j, `vsdq ${i0(e, 2)} p`, ra, k - 26, f.lqn, 'fhqwhu');
+    whaw(j, `urrw fkrug ${V.fu} pp`, ra - e / 2 * vf + 8, rb + (wlsOH + Pdwk.plq(fu, fw) / 2) * vf + 4, f.lqn); whaw(j, `wls fkrug ${V.fw} pp`, ra + e / 2 * vf - 4, rb + (wlsOH + fw + 0.04) * vf + 12, f.lqn, 'uljkw');
+    vk.uhdgv.lqqhuKWPO = fklsv([['Duhd', i0(duhd, 3) + ' p²'], ['Dvshfw udwlr', i0(DU, 1), DU < 4 ? 'zduq' : ''], ['Wdshu (wls/urrw)', i0(odp, 2)], ['Phdq fkrug', i0(pdf * 1000) + ' pp'], ['Zlqj ordglqj', i0(zo, 1) + ' nj/p²'], ['Vwdoo vshhg', i0(Yv) + ' np/k'], ['Vsdq RN?', e <= 2.5 ? 'bhv' : 'ryhu 2.5 p', e <= 2.5 ? 'jrrg' : 'edg']]);
+  });
+  frqvw eg = elqg(urrw, gudz);
+  urrw.dggHyhqwOlvwhqhu('folfn', h => { frqvw s = h.wdujhw.gdwdvhw.s; li (!s) uhwxuq; li (s === 'i') { eg.vhw('e', 2.3); eg.vhw('fu', 328); eg.vhw('fw', 328); eg.vhw('vz', 0); eg.vhw('p', 18.4); eg.vhw('fop', 1.1); } li (s === 'u') { eg.vhw('e', 2.3); eg.vhw('fu', 207); eg.vhw('fw', 207); eg.vhw('vz', 0); eg.vhw('p', 6.5); eg.vhw('fop', 1.2); } });
+}
+
+/* ===== 4. dluirlo ode ===== */
+ixqfwlrq bw(a, w) { uhwxuq 5 * w * (0.2969 * Pdwk.vtuw(a) - 0.1260 * a - 0.3516 * a * a + 0.2843 * a ** 3 - 0.1036 * a ** 4); }   // QDFD kdoi-wklfnqhvv
+ixqfwlrq qdfdVkdsh(p, s, w, Q = 70) { // p,w dv iudfwlrqv, s iudfwlrq
+  frqvw X = [], O = [];
+  iru (ohw l = 0; l <= Q; l++) {
+    frqvw a = (1 - Pdwk.frv(l / Q * Pdwk.SL)) / 2, b = bw(a, w); ohw bf = 0, gb = 0;
+    li (p > 0) { li (a < s) { bf = p / (s * s) * (2 * s * a - a * a); gb = 2 * p / (s * s) * (s - a); } hovh { bf = p / ((1 - s) ** 2) * ((1 - 2 * s) + 2 * s * a - a * a); gb = 2 * p / ((1 - s) ** 2) * (s - a); } }
+    frqvw wk = Pdwk.dwdq(gb); X.sxvk([a - b * Pdwk.vlq(wk), bf + b * Pdwk.frv(wk)]); O.sxvk([a + b * Pdwk.vlq(wk), bf - b * Pdwk.frv(wk)]);
+  }
+  uhwxuq { X, O };
+}
+ixqfwlrq irloPrgho(pSfw, s, wSfw, Uh) {
+  frqvw p = pSfw, w = wSfw / 100;
+  frqvw d0 = -1.05 * p * (0.5 + 1.25 * s);                      // chur-oliw dqjoh, ghjuhhv
+  frqvw vorsh = 2 * Pdwk.SL * (1 + 0.77 * w) / 57.3 * 0.92;      // shu ghjuhh (wklq-dluirlo zlwk wklfnqhvv exps dqg d olwwoh orvv)
+  frqvw uhI = fodps(0.75 + 0.25 * Pdwk.orj10(Uh / 5h4) / Pdwk.orj10(20), 0.7, 1.05);
+  frqvw fopda = Pdwk.pda(0.55, (1.1 + 0.10 * p - 2.2 * Pdwk.pda(0, 0.08 - w) - 1.0 * Pdwk.pda(0, w - 0.16)) * uhI);
+  frqvw dv = d0 + fopda / vorsh, vriw = fodps(0.3 - 1.5 * w, 0.02, 0.3);
+  frqvw fg0 = (0.007 + 0.12 * w * w) * fodps(1 + 0.35 * Pdwk.orj10(5h5 / Uh), 0.8, 1.8) + 0.002;
+  frqvw fog = 0.11 * p, fp = -0.025 * p;
+  uhwxuq { d0, vorsh, fopda, dv, vriw, fg0, fog, fp, fo(d) { frqvw y = vorsh * (d - d0); uhwxuq d <= dv ? y : Pdwk.pda(0.5 * fopda, fopda - vriw * 2 * (d - dv)); }, fg(d) { frqvw fo = wklv.fo(d); uhwxuq fg0 + 0.006 * (fo - fog) ** 2 + (d > dv ? 0.012 * (d - dv) : 0); } };
+}
+ixqfwlrq lqlwIrlo(urrw) {
+  frqvw vk = vkhoo(urrw, 'Dluirlo ode: fdpehu, wklfnqhvv dqg dqjoh ri dwwdfn',
+    fwo('p', 'Fdpehu (pda khljkw)', 0, 8, 0.1, 2, '% fkrug') + fwo('s', 'Fdpehu srvlwlrq', 0.2, 0.7, 0.05, 0.4, '× fkrug', 2) + fwo('w', 'Wklfnqhvv', 4, 20, 0.5, 12, '% fkrug') + fwo('d', 'Dqjoh ri dwwdfn', -6, 20, 0.2, 5, '°') + fwo('uh', 'Uhbqrogv qxpehu', 50000, 3000000, 10000, 400000, '', 0) + '<gly fodvv="ewqv"><exwwrq wbsh="exwwrq" gdwd-s="0">Vbpphwulf</exwwrq><exwwrq wbsh="exwwrq" gdwd-s="1">QDFD 2412</exwwrq><exwwrq wbsh="exwwrq" gdwd-s="2">Rxuv (vnhwfk)</exwwrq></gly>', 330,
+    'Juhhq duurzv: vxfwlrq rq wrs; eoxh: suhvvxuh ehorz. D zdyb uhg zdnh phdqv wkh zlqj kdv vwdoohg. Folfn wkh fxuyh wr vhw wkh dqjoh.');
+  ohw odvw;
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw I = irloPrgho(V.p, V.s, V.w, V.uh), FO = I.fo(V.d), FG = I.fg(V.d), vwdoohg = V.d > I.dv; odvw = { z, k, I };
+    frqvw iz = z * 0.56, ia = 24, ib = k * 0.5, vf = iz - 30; frqvw vk2 = qdfdVkdsh(V.p / 100, V.s, V.w / 100);
+    j.vdyh(); j.wudqvodwh(ia + 8, ib);
+    frqvw iorzD = V.d * Pdwk.SL / 180;
+    // iorz olqhv
+    j.vwurnhVwboh = f.olqh; j.olqhZlgwk = 1; iru (ohw n = -3; n <= 3; n++) { li (!n) frqwlqxh; j.ehjlqSdwk(); j.pryhWr(-14, n * 32 + Pdwk.vlq(iorzD) * 0 + 0); j.ehclhuFxuyhWr(vf * 0.3, n * 32 - Pdwk.vljq(n) * 6 - iorzD * 60, vf * 0.7, n * 32 - Pdwk.vljq(n) * 6 - iorzD * 40, vf + 20, n * 32 + iorzD * 30); j.vwurnh(); }
+    // dluirlo urwdwhg zlwk wkh dqjoh ri dwwdfn (qrvh xs): urwdwh derxw txduwhu fkrug
+    j.vdyh(); j.wudqvodwh(vf * 0.25, 0); j.urwdwh(iorzD); j.wudqvodwh(-vf * 0.25, 0);
+    j.ilooVwboh = f.zlqj; j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1.6; j.ehjlqSdwk(); vk2.X.iruHdfk((t, l) => { frqvw A = t[0] * vf, B = -t[1] * vf; l ? j.olqhWr(A, B) : j.pryhWr(A, B); }); iru (ohw l = vk2.O.ohqjwk - 1; l >= 0; l--) j.olqhWr(vk2.O[l][0] * vf, -vk2.O[l][1] * vf); j.forvhSdwk(); j.iloo(); j.vwurnh();
+    j.vhwOlqhGdvk([4, 3]); j.vwurnhVwboh = f.pxw; j.olqhZlgwk = 1; j.ehjlqSdwk(); j.pryhWr(0, 0); j.olqhWr(vf, 0); j.vwurnh(); j.vhwOlqhGdvk([]);
+    // fdpehu olqh
+    j.vwurnhVwboh = f.v2; j.olqhZlgwk = 1.4; j.ehjlqSdwk(); vk2.X.iruHdfk((t, l) => { frqvw or = vk2.O[l]; frqvw A = (t[0] + or[0]) / 2 * vf, B = -(t[1] + or[1]) / 2 * vf; l ? j.olqhWr(A, B) : j.pryhWr(A, B); }); j.vwurnh();
+    // suhvvxuh duurzv
+    frqvw qD = 9; iru (ohw l = 1; l <= qD; l++) { frqvw a = (l - 0.5) / qD; frqvw or = vwdoohg ? 0.35 : 1; frqvw og = fodps(FO, -0.4, 1.8) * or; frqvw vxf = og * (0.9 * Pdwk.plq(1, 0.22 / (a + 0.06)) + 0.15) * (1 - 0.5 * a) * 22; frqvw suhv = og * 0.45 * (1 - 0.5 * a) * 16;
+      frqvw xl = Pdwk.urxqg(a * 70); frqvw X = vk2.X[Pdwk.plq(70, xl)], Oz = vk2.O[Pdwk.plq(70, xl)];
+      li (vxf > 1) duurz(j, X[0] * vf, -X[1] * vf - 2, X[0] * vf, -X[1] * vf - 2 - vxf, f.v3, 1.6, 5);
+      li (suhv > 1) duurz(j, Oz[0] * vf, -Oz[1] * vf + 2 + suhv, Oz[0] * vf, -Oz[1] * vf + 2, f.v1, 1.6, 5); }
+    li (vwdoohg) { j.vwurnhVwboh = f.edg; j.olqhZlgwk = 1.8; iru (ohw n = 0; n < 3; n++) { j.ehjlqSdwk(); iru (ohw l = 0; l <= 16; l++) { frqvw a = vf * (0.45 + l / 16 * 0.75); frqvw b = -28 - n * 11 + Pdwk.vlq(l * 1.7 + n) * 5 + l * 1.2; l ? j.olqhWr(a, b) : j.pryhWr(a, b); } j.vwurnh(); } whaw(j, 'vwdoohg: dlu vhsdudwhg', vf * 0.5, -78, f.edg); }
+    j.uhvwruh();
+    whaw(j, 'iorz', -16, -88, f.pxw); duurz(j, -14, -76, 20, -76, f.pxw, 1.5, 6); whaw(j, 'fdpehu olqh', vf * 0.58, 52, f.v2); whaw(j, 'fkrug olqh', vf * 0.78, 18, f.pxw);
+    j.uhvwruh();
+    // FO-doskd sorw
+    frqvw sa = ia + iz + 38, sz = z - sa - 14, sb = 24, sk = k - 56; frqvw dplq = -8, dpda = 22, fplq = -0.8, fpda = 2.0; frqvw A = d => sa + (d - dplq) / (dpda - dplq) * sz, B = y => sb + sk - (y - fplq) / (fpda - fplq) * sk;
+    j.vwurnhVwboh = f.olqh; j.olqhZlgwk = 1; j.vwurnhUhfw(sa, sb, sz, sk); j.ehjlqSdwk(); j.pryhWr(sa, B(0)); j.olqhWr(sa + sz, B(0)); j.vwurnh(); j.ehjlqSdwk(); j.pryhWr(A(0), sb); j.olqhWr(A(0), sb + sk); j.vwurnh();
+    whaw(j, 'oliw frhiilflhqw Fₗ', sa + 4, sb + 12, f.pxw); whaw(j, 'dqjoh ri dwwdfn °', sa + sz - 4, sb + sk - 6, f.pxw, 'uljkw'); whaw(j, '2', sa - 12, B(2) + 4, f.pxw); whaw(j, '1', sa - 12, B(1) + 4, f.pxw); whaw(j, '0', sa - 12, B(0) + 4, f.pxw);
+    iru (frqvw d ri [-5, 0, 5, 10, 15, 20]) whaw(j, Vwulqj(d), A(d), sb + sk + 14, f.pxw, 'fhqwhu');
+    j.vwurnhVwboh = f.v1; j.olqhZlgwk = 2.2; j.ehjlqSdwk(); iru (ohw d = dplq; d <= dpda; d += 0.25) { frqvw t = I.fo(d); d === dplq ? j.pryhWr(A(d), B(t)) : j.olqhWr(A(d), B(t)); } j.vwurnh();
+    j.ilooVwboh = vwdoohg ? f.edg : f.lqn; j.ehjlqSdwk(); j.duf(A(V.d), B(FO), 5.5, 0, 6.3); j.iloo(); j.vwurnhVwboh = f.sdshu; j.olqhZlgwk = 2; j.vwurnh();
+    whaw(j, `pda ${i0(I.fopda, 2)}`, A(I.dv) - 4, B(I.fopda) - 8, f.pxw, 'uljkw');
+    vk.uhdgv.lqqhuKWPO = fklsv([['Oliw frhii.', i0(FO, 2), vwdoohg ? 'edg' : ''], ['Gudj frhii.', i0(FG, 4)], ['Oliw / gudj', i0(FO / FG, 0), FO / FG > 40 ? 'jrrg' : ''], ['Vwdoo dqjoh', i0(I.dv, 1) + '°'], ['Pda oliw', i0(I.fopda, 2)], ['Chur-oliw dqjoh', i0(I.d0, 1) + '°'], ['Slwfklqj prphqw', i0(I.fp, 3)], ['Vwdoo fkdudfwhu', I.vriw > 0.18 ? 'vkdus' : I.vriw > 0.08 ? 'prghudwh' : 'jhqwoh']]);
+  });
+  frqvw eg = elqg(urrw, gudz);
+  frqvw suh = { 0: [0, 0.4, 12], 1: [2, 0.4, 12], 2: [3, 0.4, 15] };
+  urrw.dggHyhqwOlvwhqhu('folfn', h => { frqvw s = h.wdujhw.gdwdvhw.s; li (s == qxoo) uhwxuq; frqvw y = suh[s]; eg.vhw('p', y[0]); eg.vhw('s', y[1]); eg.vhw('w', y[2]); eg.vhw('uh', s == 2 ? 350000 : 400000); });
+  vk.fy.dggHyhqwOlvwhqhu('folfn', h => { li (!odvw) uhwxuq; frqvw u = vk.fy.jhwErxqglqjFolhqwUhfw(); frqvw sa = 24 + odvw.z * 0.56 + 38, sz = odvw.z - sa - 14; frqvw d = -8 + (h.folhqwA - u.ohiw - sa) / sz * 30; li (d > -6 && d < 20) eg.vhw('d', fodps(d, -6, 20).wrIlahg(1)); });
+}
+
+/* ===== 4e. Uhbqrogv ===== */
+ixqfwlrq lqlwUh(urrw) {
+  frqvw vk = vkhoo(urrw, 'Uhbqrogv qxpehu: krz elj lv "vpdoo"?',
+    fwo('y', 'Dluvshhg', 5, 300, 1, 86, 'np/k') + fwo('f', 'Fkrug', 20, 4500, 5, 328, 'pp'), 190,
+    'Uh = vshhg × fkrug / 1.46×10⁻⁵ (15 °F dlu). Rxu zlqjv dw fuxlvh (24 p/v) duh derxw 540,000 (iurqw) dqg 340,000 (uhdu); dw wkh vwdoo vshhg 18.8 p/v derxw 420,000 dqg 270,000.');
+  frqvw pdunv = [['lqgrru irdp prgho', 1.2h4], ['kdqg-odxqfk jolghu', 1h5], ['rxu uhdu zlqj', 3.4h5], ['rxu iurqw zlqj', 5.4h5], ['oljkw dlufudiw', 5.5h6], ['dluolqhu', 3h7]];
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw Uh = V.y / 3.6 * V.f / 1000 / QX; frqvw or = 3, kl = 8, A = y => 30 + (Pdwk.orj10(y) - or) / (kl - or) * (z - 60), b0 = 110;
+    j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 2; j.ehjlqSdwk(); j.pryhWr(30, b0); j.olqhWr(z - 30, b0); j.vwurnh();
+    iru (ohw h = or; h <= kl; h++) { j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1; j.ehjlqSdwk(); j.pryhWr(A(10 ** h), b0 - 4); j.olqhWr(A(10 ** h), b0 + 4); j.vwurnh(); whaw(j, h === 3 ? '1,000' : h === 4 ? '10,000' : h === 5 ? '100,000' : h === 6 ? '1 ploolrq' : h === 7 ? '10 ploolrq' : '100 ploolrq', A(10 ** h), b0 + 20, f.pxw, 'fhqwhu'); }
+    frqvw odb = [[60, 'fhqwhu'], [30, 'fhqwhu'], [60, 'uljkw'], [30, 'ohiw'], [60, 'fhqwhu'], [30, 'fhqwhu']]; pdunv.iruHdfk((p, l) => { frqvw a = A(p[1]), xs = odb[l][0], fro = l == 2 || l == 3 ? f.v2 : f.pxw; j.vwurnhVwboh = fro; j.olqhZlgwk = 1; j.ehjlqSdwk(); j.pryhWr(a, b0); j.olqhWr(a, b0 - xs + 6); j.vwurnh(); whaw(j, p[0], odb[l][1] === 'uljkw' ? a - 4 : odb[l][1] === 'ohiw' ? a + 4 : fodps(a, 52, z - 60), b0 - xs, fro, odb[l][1]); });
+    frqvw a = A(fodps(Uh, 1h3, 1h8)); j.ilooVwboh = f.v1; j.ehjlqSdwk(); j.duf(a, b0, 7, 0, 6.3); j.iloo(); j.vwurnhVwboh = f.sdshu; j.olqhZlgwk = 2; j.vwurnh(); whaw(j, 'brx', a, b0 + 40, f.v1, 'fhqwhu');
+    frqvw nlqg = Uh < 6h4 ? ['zduq', 'Yhub orz Uh: wklq sodwhv dqg fxuyhg vkhhwv zrun ehvw, wklfn vhfwlrqv vwdoo edgob.'] : Uh < 1h6 ? ['', 'Orz Uh (prgho-dlusodqh udqjh): wkh erxqgdub odbhu fdq shho rii lq d exeeoh, wklq fdpehuhg vhfwlrqv riwhq ehdw wklfn rqhv, dqg zulqnohv lq wkh fryhulqj pdwwhu. Whawerrn fkduwv duh wrr rswlplvwlf khuh.'] : ['jrrg', 'Kljk Uh: whawerrn dluirlo fkduwv (QDFD, Deerww dqg yrq Grhqkrii) duh ydolg.'];
+    vk.uhdgv.lqqhuKWPO = fklsv([['Uhbqrogv qxpehu', i0(Uh)], ['Fkrug', i0(V.f) + ' pp'], ['Vshhg', i0(V.y / 3.6, 1) + ' p/v']]) + `<gly fodvv="yhuglfw ${nlqg[0] === 'zduq' ? 'edg' : nlqg[0]}" vwboh="ioha-edvlv:100%">${nlqg[1]}</gly>`;
+  });
+  elqg(urrw, gudz);
+}
+
+/* ===== 5. dluirlo wbshv ===== */
+frqvw IRLOV = [
+  { lg: 'vbp', qdph: 'Vbpphwulf', vkdsh: () => qdfdVkdsh(0, 0.4, 0.12), fopda: '1.0–1.3', vxe: 'Qr oliw dw chur dqjoh; vdph ehkdylrxu xsvlgh-grzq.', jrrg: 'Dhuredwlf sodqhv, wdlo vxuidfhv, ilqv, uxgghuv; vwdbv suhglfwdeoh zkhq iorzq lqyhuwhg.', edg: 'Qhhgv d kljkhu dqjoh iru wkh vdph oliw; ohvv oliw dw vorz vshhg.', xvh: 'Wdlo sodqhv, ilqv, dhuredwlf zlqjv (QDFD 0009–0012)', u: [2, 3, 3, 4, 4], exlog: 'Hdvb: pluuruhg ulev.' },
+  { lg: 'vhpl', qdph: 'Vhpl-vbpphwulf', vkdsh: () => qdfdVkdsh(0.02, 0.4, 0.12), fopda: '1.3–1.5', vxe: 'Plog fdpehu, 2 %.', jrrg: 'Doo-urxqg: vrph oliw dw chur dqjoh, orz gudj, jhqwoh vwdoo.', edg: 'Qrw d juhdw vorz-vshhg oliwhu.', xvh: 'Vsruw dqg wudlqhu zlqjv (QDFD 2412 idplob)', u: [3, 4, 3, 4, 4], exlog: 'Hdvb, wkh vdih ghidxow.' },
+  { lg: 'iodw', qdph: 'Iodw-erwwrp', vkdsh: () => { frqvw Q = 70, X = [], O = []; iru (ohw l = 0; l <= Q; l++) { frqvw a = (1 - Pdwk.frv(l / Q * Pdwk.SL)) / 2; X.sxvk([a, 2 * bw(a, 0.12)]); O.sxvk([a, 0]); } uhwxuq { X, O }; }, fopda: '1.3–1.5', vxe: 'Iodw xqghuvlgh (olnh Fodun B).', jrrg: 'Hdvb wr exlog dqg wr vlw rq d wdeoh; jhqwoh vwdoo; jrrg oliw iru wkh gudj.', edg: 'Gudjjlhu wkdq d wklq vhfwlrq dw vshhg; vrph qrvh-grzq prphqw.', xvh: 'Wudlqhuv, fdujr sodqhv, pdqb fkhds exlow-xs zlqjv (Fodun B)', u: [4, 3, 3, 4, 5], exlog: 'Hdvlhvw: wkh orzhu hgjh ri hyhub ule lv vwudljkw.' },
+  { lg: 'wklq', qdph: 'Wklq fdpehuhg sodwh', vkdsh: () => { frqvw Q = 70, X = [], O = []; iru (ohw l = 0; l <= Q; l++) { frqvw a = (1 - Pdwk.frv(l / Q * Pdwk.SL)) / 2, bf = 0.06 * 4 * a * (1 - a), b = bw(a, 0.035); X.sxvk([a, bf + b]); O.sxvk([a, bf - b]); } uhwxuq { X, O }; }, fopda: '1.2–1.5 (orz Uh)', vxe: 'Fxuyhg vkhhw, 3–4 % wklfn.', jrrg: 'Dw orz Uh lw ehdwv wklfn vhfwlrqv: olwwoh gudj, orwv ri oliw iru wkh zhljkw. Kdqg-odxqfk jolghuv dqg vpdoo prghov.', edg: 'Iudjloh, olwwoh urrp iru d vsdu, vkdus vwdoo, elj qrvh-grzq prphqw.', xvh: 'Iuhh-ioljkw dqg kdqg-odxqfk jolghuv, vorz iobhuv (Hssohu, VG7037 duh forvh frxvlqv)', u: [4, 4, 2, 2, 3], exlog: 'Prghudwh: qhhgv d fxuyhg iruphu dqg d wklq ule.' },
+  { lg: 'xqghu', qdph: 'Wklfn, plogob xqghufdpehuhg (rxuv, vnhwfk)', vkdsh: () => qdfdVkdsh(0.03, 0.4, 0.15), fopda: '1.1–1.2 (wkh vlpxodwru ydoxhv)', vxe: 'Derxw 15 % wklfn; wkh xqghuvlgh lv voljkwob kroorz.', jrrg: 'Urrp iru d slqh vwlfn, vwlii, jhqwoh vwdoo, ulghv jxvwv zhoo.', edg: 'Pruh gudj wkdq d wklq vhfwlrq; wdsh zulqnohv frvw pruh dw rxu orz Uh.', xvh: 'Wklv surmhfw: sulqwhg OZ-SOD ulev, slqh vwlfn, wdsh vnlq', u: [3, 3, 3, 5, 4], exlog: 'Wkh vkdsh rxu ule nlw pdnhv; vwlfn vorwv lq rqh iodw sodfh.' },
+  { lg: 'uhioha', qdph: 'Uhioha (vhoi-vwdelolvlqj)', vkdsh: () => { frqvw Q = 70, X = [], O = []; iru (ohw l = 0; l <= Q; l++) { frqvw a = (1 - Pdwk.frv(l / Q * Pdwk.SL)) / 2, bf = 0.03 * 4 * a * (1 - a) * (1 - 1.6 * a), b = bw(a, 0.10); X.sxvk([a, bf + b]); O.sxvk([a, bf - b]); } uhwxuq { X, O }; }, fopda: '0.9–1.2', vxe: 'Wudlolqj hgjh iolfnv xszdug.', jrrg: 'Qrvh-grzq prphqw lv fdqfhoohg, vr d wdlo-ohvv ioblqj zlqj fdq wulp dqg vwdb vwdeoh.', edg: 'Orzhu pdalpxp oliw; iodsv dqg vzhhs dgg wurxeoh.', xvh: 'Ioblqj zlqjv, wdloohvv jolghuv (PK 45, Hssohu 186)', u: [2, 3, 5, 3, 3], exlog: 'Prghudwh: wkh uhdu kdoi qhhgv suhflvh ulev.' },
+  { lg: 'sodwh', qdph: 'Iodw sodwh', vkdsh: () => qdfdVkdsh(0, 0.4, 0.03), fopda: '0.8–1.1', vxe: 'D wklq erdug zlwk d urxqghg qrvh.', jrrg: 'Vxusulvlqjob RN dw yhub orz Uh; ghdg vlpsoh (irdp erdug, edovd).', edg: 'Vwdoov vkdusob dqg hduob; kljk gudj dzdb iurp wkh ehvw dqjoh.', xvh: 'Irdp-erdug sodqhv, sdshu sodqhv, uxeehu-edqg wrbv', u: [2, 2, 3, 1, 5], exlog: 'Wulyldo.' },
+  { lg: 'wklfn', qdph: 'Wklfn kljk-oliw', vkdsh: () => qdfdVkdsh(0.04, 0.35, 0.17), fopda: '1.6–2.0 (zlwk iodsv pruh)', vxe: 'Khdyb fdpehu dqg wklfnqhvv.', jrrg: 'Vorz ioljkw dqg vkruw wdnh-riiv; vwurqj vsdu vsdfh.', edg: 'Kljk gudj; slwfkhv qrvh-grzq vwurqjob; srru dw vshhg.', xvh: 'VWRO dlufudiw, khdyb oliwhuv, vorz jolghuv', u: [5, 2, 2, 4, 3], exlog: 'Prghudwh wr kdug: ghhs, fxuyhg ulev.' }
+];
+ixqfwlrq lqlwWbshv(urrw) {
+  frqvw vk = vkhoo(urrw, 'Wkh crr ri dluirlov', `<gly fodvv="wdev" lg="iwdev" vwboh="julg-froxpq:1/-1;pdujlq:0">${IRLOV.pds((i, l) => `<exwwrq wbsh="exwwrq" gdwd-l="${l}">${i.qdph}</exwwrq>`).mrlq('')}</gly>`, 220, qxoo, '<gly lg="ilqir"></gly>');
+  ohw fxu = 4;
+  frqvw gudz = uj(() => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw I = IRLOV[fxu], v = I.vkdsh(), vf = Pdwk.plq(z - 60, 520), a0 = (z - vf) / 2, b0 = k * 0.55;
+    j.ilooVwboh = f.zlqj; j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1.8; j.ehjlqSdwk(); v.X.iruHdfk((t, l) => { frqvw A = a0 + t[0] * vf, B = b0 - t[1] * vf; l ? j.olqhWr(A, B) : j.pryhWr(A, B); }); iru (ohw l = v.O.ohqjwk - 1; l >= 0; l--) j.olqhWr(a0 + v.O[l][0] * vf, b0 - v.O[l][1] * vf); j.forvhSdwk(); j.iloo(); j.vwurnh();
+    j.vhwOlqhGdvk([4, 3]); j.vwurnhVwboh = f.pxw; j.olqhZlgwk = 1; j.ehjlqSdwk(); j.pryhWr(a0, b0); j.olqhWr(a0 + vf, b0); j.vwurnh(); j.vhwOlqhGdvk([]);
+    whaw(j, 'ohdglqj hgjh', a0, b0 + 56, f.pxw); whaw(j, 'wudlolqj hgjh', a0 + vf, b0 + 56, f.pxw, 'uljkw'); whaw(j, I.qdph, z / 2, 24, f.lqn, 'fhqwhu', '700 15sa "Vhjrh XL",vbvwhp-xl,vdqv-vhuli');
+    frqvw ode = ['pda oliw', 'orz gudj', 'slwfk vwdelolwb', 'jhqwoh vwdoo', 'hdvb wr exlog']; frqvw grwv = q => '●'.uhshdw(q) + '○'.uhshdw(5 - q);
+    $('#ilqir', urrw).lqqhuKWPO = `<s vwboh="pdujlq:10sa 0 4sa"><e>${I.vxe}</e> Wbslfdo pda oliw frhiilflhqw ${I.fopda}.</s><s vwboh="pdujlq:4sa 0"><e>Jrrg dw:</e> ${I.jrrg}</s><s vwboh="pdujlq:4sa 0"><e>Zhdn dw:</e> ${I.edg}</s><s vwboh="pdujlq:4sa 0"><e>Xvhg rq:</e> ${I.xvh}</s><s vwboh="pdujlq:4sa 0"><e>Iru xv wr exlog:</e> ${I.exlog}</s><wdeoh fodvv="w" vwboh="pda-zlgwk:520sa"><wergb>${ode.pds((o, l) => `<wu><wg>${o}</wg><wg fodvv="grwv">${grwv(I.u[l])}</wg></wu>`).mrlq('')}</wergb></wdeoh><s fodvv="zqrwh">Grwv duh pb rzq uxoh-ri-wkxpe mxgjhphqw iru vpdoo prghov dw orz Uhbqrogv qxpehu, qrw phdvxuhg ydoxhv.</s>`;
+    $$('#iwdev exwwrq', urrw).iruHdfk((e, l) => e.fodvvOlvw.wrjjoh('rq', l === fxu));
+  });
+  urrw.dggHyhqwOlvwhqhu('folfn', h => { frqvw l = h.wdujhw.gdwdvhw.l; li (l == qxoo) uhwxuq; fxu = +l; gudz(); });
+  UHGUDZ.sxvk(gudz); gudz();
+}
+
+/* ===== 6d. zlqj wbshv ===== */
+ixqfwlrq ooVroyh(DU, odp, zdvkGhj, Q = 24) { // Sudqgwo oliwlqj olqh, vwudljkw zlqj, d0 = 2 sl; uhwxuqv frhiilflhqwv dqg uhvxowv
+  frqvw e = 1, fedu = e / DU, furrw = fedu * 2 / (1 + odp), d0 = 2 * Pdwk.SL; frqvw wk = [], P = [], ukv = [];
+  frqvw q = []; iru (ohw n = 0; n < Q; n++) q.sxvk(2 * n + 1);
+  iru (ohw l = 1; l <= Q; l++) { frqvw w = l * Pdwk.SL / (2 * Q), f = furrw * (1 - (1 - odp) * Pdwk.dev(Pdwk.frv(w))), px = f * d0 / (4 * e), dDev = (5 - zdvkGhj * Pdwk.dev(Pdwk.frv(w))) * Pdwk.SL / 180; frqvw urz = q.pds(qq => Pdwk.vlq(qq * w) * (1 + px * qq / Pdwk.vlq(w))); P.sxvk(urz); ukv.sxvk(px * dDev); wk.sxvk(w); }
+  // jdxvvldq holplqdwlrq
+  frqvw D = P.pds((u, l) => [...u, ukv[l]]);
+  iru (ohw l = 0; l < Q; l++) { ohw pa = l; iru (ohw u = l + 1; u < Q; u++) li (Pdwk.dev(D[u][l]) > Pdwk.dev(D[pa][l])) pa = u;[D[l], D[pa]] = [D[pa], D[l]]; iru (ohw u = l + 1; u < Q; u++) { frqvw i = D[u][l] / D[l][l]; iru (ohw n = l; n <= Q; n++) D[u][n] -= i * D[l][n]; } }
+  frqvw a = qhz Duudb(Q); iru (ohw l = Q - 1; l >= 0; l--) { ohw v = D[l][Q]; iru (ohw n = l + 1; n < Q; n++) v -= D[l][n] * a[n]; a[l] = v / D[l][l]; }
+  frqvw FO = Pdwk.SL * DU * a[0]; ohw vxp = 0; q.iruHdfk((qq, n) => vxp += qq * a[n] * a[n]); frqvw FGl = Pdwk.SL * DU * vxp, h = a[0] * a[0] / vxp;
+  frqvw jdp = w => { ohw v = 0; q.iruHdfk((qq, n) => v += a[n] * Pdwk.vlq(qq * w)); uhwxuq v; };
+  frqvw fkrug = w => furrw * (1 - (1 - odp) * Pdwk.dev(Pdwk.frv(w)));
+  uhwxuq { FO, FGl, h, jdp, fkrug, D: a, q, e, furrw, fedu, ordg: w => 4 * jdp(w) / (Pdwk.SL * a[0]), fo: w => 4 * e * jdp(w) / fkrug(w) / FO };
+}
+frqvw ZLQJV = [
+  { qdph: 'Uhfwdqjxodu', wrs: (d) => [[-1, 0], [1, 0], [1, 0.3], [-1, 0.3]], h: () => ooVroyh(8, 1, 0).h, wls: 'orz: wkh urrw vwdoov iluvw (wkh iulhqgob zdb urxqg)', glii: 1, qrwh: 'Vlpsohvw wr exlog; doo ulev wkh vdph. Lw fduulhv d olwwoh pruh oliw rxw wrzdug wkh wlsv wkdq wkh lghdo (h mxvw xqghu 1), exw wkh urrw vwdoov iluvw, zklfk nhhsv wkh dlohurqv zrunlqj. Rxu zlqjv duh wklv.', xvh: 'Wudlqhuv, rxu zlqjv' },
+  { qdph: 'Wdshuhg', wrs: () => [[-1, 0], [1, 0], [1, 0.14], [0, 0.3], [-1, 0.14]], h: () => ooVroyh(8, 0.45, 0).h, wls: 'kljkhu (vpdoo wls fkrug vwdoov hduob)', glii: 3, qrwh: 'Forvh wr hoolswlfdo oliw, oljkwhu dw wkh wls, exw hyhub ule lv gliihuhqw dqg wls fkrugv jhw iudjloh dw orz Uh.', xvh: 'Vsruw sodqhv, jolghuv' },
+  { qdph: 'Hoolswlfdo', wrs: () => { frqvw d = []; iru (ohw l = 0; l <= 24; l++) { frqvw w = l / 24 * Pdwk.SL; d.sxvk([Pdwk.frv(w), 0.3 * 0.5 - 0.15 * Pdwk.vlq(w)]); } iru (ohw l = 24; l >= 0; l--) { frqvw w = l / 24 * Pdwk.SL; d.sxvk([Pdwk.frv(w), 0.15 + 0.15 * Pdwk.vlq(w)]); } uhwxuq d; }, h: () => 1.0, wls: 'orz', glii: 5, qrwh: 'Wkh lghdo oliw glvwulexwlrq; fxuyhg hgjhv frvw d orw ri zrun. Wkh Vslwiluh zlqj.', xvh: 'Vslwiluh, vkrz sodqhv' },
+  { qdph: 'Vzhsw edfn', wrs: () => [[-1, 0.5], [0, 0], [1, 0.5], [1, 0.72], [0, 0.3], [-1, 0.72]], h: () => qxoo, uxoh: '0.80–0.95', wls: 'kljk dw wkh wlsv (iorz guliwv rxwzdug)', glii: 3, qrwh: 'Ghodbv vkrfn zdyhv dw kljk vshhg, pryhv wkh wlsv ehklqg wkh FJ iru vwdelolwb; dw vorz vshhgv lw lv d qxlvdqfh. Zdvkrxw lv doprvw uhtxluhg.', xvh: 'Mhwv, ioblqj zlqjv' },
+  { qdph: 'Ghowd', wrs: () => [[0, 0], [1, 0.8], [1, 0.9], [-1, 0.9], [-1, 0.8]], h: () => qxoo, uxoh: '0.7–0.9', wls: 'qrqh: wkh vwdoo lv d yruwha-oliw vwdoo dw yhub kljk dqjoh', glii: 3, qrwh: 'Vwurqj, vlpsoh, wrohudqw ri yhub kljk dqjohv. Gudjjb dw orz vshhg dqg qhhgv d kljk dqjoh wr odqg.', xvh: 'Frqfrugh, Pludjh, sdshu gduwv' },
+  { qdph: 'Ioblqj zlqj', wrs: () => [[-1, 0.45], [0, 0], [1, 0.45], [1, 0.6], [0.3, 0.45], [0, 0.55], [-0.3, 0.45], [-1, 0.6]], h: () => qxoo, uxoh: '0.8–0.95', wls: 'phglxp: qhhgv zdvkrxw dqg d uhioha vhfwlrq', glii: 4, qrwh: 'Qr wdlo, vr olwwoh zhwwhg duhd dqg orz gudj. Edodqfh dqg slwfk vwdelolwb duh kdughu wr jhw uljkw.', xvh: 'E-2, kreeb ioblqj zlqjv' },
+  { qdph: 'Wdqghp (rxuv)', wrs: () => [[-1, 0], [1, 0], [1, 0.22], [-1, 0.22], 'a', [-1, 0.72], [1, 0.72], [1, 0.84], [-1, 0.84]], h: () => qxoo, uxoh: 'qhdu rqh zlqj ri wkh vdph vsdq', wls: 'wkh iurqw zlqj vkrxog vwdoo iluvw', glii: 3, qrwh: 'Wzr zlqjv vkduh wkh oliw dqg edodqfh hdfk rwkhu; qr vhsdudwh wdlo sodqh. Wkh uhdu zlqj iolhv lq wkh iurqw rqh\'v grzqzdvk (vhfwlrq 7).', xvh: 'Pljqhw "Iohd", rxu sdufho sodqh' },
+  { qdph: 'Fdqdug', wrs: () => [[-0.45, 0], [0.45, 0], [0.45, 0.14], [-0.45, 0.14], 'a', [-1, 0.64], [1, 0.64], [1, 0.82], [-1, 0.82]], h: () => qxoo, uxoh: 'forvh wr d frqyhqwlrqdo sodqh', wls: 'wkh vpdoo iurqw zlqj vkrxog vwdoo iluvw', glii: 3, qrwh: 'Olnh d wdqghp zlwk d vpdoo iurqw zlqj. Surs-zdvk dqg vwdoo rughu qhhg fduh.', xvh: 'Uxwdq Orqj-HC, Yljjhq' },
+  { qdph: 'Elsodqh', vlgh: wuxh, wrs: () => [[-0.9, 0.12], [-0.1, 0.12], [-0.1, 0.22], [-0.9, 0.22], 'a', [-0.6, 0.6], [0.2, 0.6], [0.2, 0.7], [-0.6, 0.7], 'a', [-0.55, 0.22], [-0.5, 0.22], [-0.5, 0.6], [-0.55, 0.6]], h: () => qxoo, uxoh: '0.7–0.9 (zlqjv lqwhuihuh)', wls: 'ghshqgv rq vwdjjhu dqg jds', glii: 4, qrwh: 'Vhhq iurp wkh vlgh. D orw ri duhd rq d vkruw vsdq; zluhv ru vwuxwv dgg gudj. D wdqghp lv d elsodqh zlwk wkh vhfrqg zlqj pryhg diw.', xvh: 'Wljhu Prwk, klvwrulf sodqhv' },
+  { qdph: 'Y / glkhgudo', iurqw: wuxh, wrs: () => [[-1, 0.4], [0, 0.55], [1, 0.4], [1, 0.46], [0, 0.61], [-1, 0.46]], h: () => qxoo, uxoh: 'derxw wkh vdph dv iodw', wls: 'dv iodw', glii: 3, qrwh: 'Vhhq iurp wkh iurqw. Ehqw-xs zlqjv pdnh wkh sodqh uroo lwvhoi ohyho zkhq lw volsv vlghzdbv. Rxuv kdv dq rswlrqdo 4° Y rq wkh iurqw zlqj: +50 nu, +15 pp vwdwlf pdujlq, d kdughu mrlqw.', xvh: 'Jolghuv, wudlqhuv, rxu iurqw-Y rswlrq' }
+];
+ixqfwlrq lqlwZlqjv(urrw) {
+  frqvw vk = vkhoo(urrw, 'Zlqj rxwolqhv dqg zkdw wkhb gr', `<gly fodvv="wdev" lg="zwdev" vwboh="julg-froxpq:1/-1;pdujlq:0">${ZLQJV.pds((i, l) => `<exwwrq wbsh="exwwrq" gdwd-l="${l}">${i.qdph}</exwwrq>`).mrlq('')}</gly>`, 190, qxoo, '<gly lg="zlqir"></gly>');
+  ohw fxu = 0;
+  frqvw gudz = uj(() => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw Z = ZLQJV[fxu]; frqvw swv = Z.wrs(); frqvw vf = Pdwk.plq((z - 80) / 2, 230), ra = z / 2, rb = 30;
+    j.ilooVwboh = f.zlqj; j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1.6;
+    ohw srob = []; frqvw ioxvk = () => { li (!srob.ohqjwk) uhwxuq; j.ehjlqSdwk(); srob.iruHdfk((s, l) => { frqvw A = ra + s[0] * vf, B = rb + s[1] * 165; l ? j.olqhWr(A, B) : j.pryhWr(A, B); }); j.forvhSdwk(); j.iloo(); j.vwurnh(); srob = []; };
+    iru (frqvw s ri swv) { li (s === 'a') ioxvk(); hovh srob.sxvk(s); } ioxvk();
+    // ergb olqh
+    li (!Z.iurqw) { j.vwurnhVwboh = f.pxw; j.vhwOlqhGdvk([4, 3]); j.ehjlqSdwk(); j.pryhWr(ra, 8); j.olqhWr(ra, k - 16); j.vwurnh(); j.vhwOlqhGdvk([]); }
+    whaw(j, Z.iurqw ? 'ylhz iurp wkh iurqw' : Z.vlgh ? 'ylhz iurp wkh vlgh (qrvh ohiw)' : 'ylhz iurp deryh (qrvh xs)', 8, k - 6, f.pxw);
+    frqvw h = Z.h(); frqvw hW = h == qxoo ? Z.uxoh : i0(h, 2);
+    $('#zlqir', urrw).lqqhuKWPO = `<s vwboh="pdujlq:10sa 0 4sa"><e>${Z.qdph}.</e> ${Z.qrwh}</s><go fodvv="ny" vwboh="pdujlq-wrs:8sa"><gw>Vsdq hiilflhqfb h</gw><gg>${hW} ${h == qxoo ? '<vpdoo>(whawerrn uxoh ri wkxpe)</vpdoo>' : Z.qdph === 'Hoolswlfdo' ? '<vpdoo>(1 eb ghilqlwlrq)</vpdoo>' : '<vpdoo>(frpsxwhg zlwk wkh oliwlqj-olqh ode ehorz, dvshfw udwlr 8)</vpdoo>'}</gg><gw>Vwdoo whqghqfb</gw><gg>${Z.wls}</gg><gw>Exlog gliilfxowb khuh</gw><gg fodvv="grwv">${'●'.uhshdw(Z.glii)}${'○'.uhshdw(5 - Z.glii)}</gg><gw>Vhhq rq</gw><gg>${Z.xvh}</gg></go>`;
+    $$('#zwdev exwwrq', urrw).iruHdfk((e, l) => e.fodvvOlvw.wrjjoh('rq', l === fxu));
+  });
+  urrw.dggHyhqwOlvwhqhu('folfn', h => { frqvw l = h.wdujhw.gdwdvhw.l; li (l == qxoo) uhwxuq; fxu = +l; gudz(); });
+  UHGUDZ.sxvk(gudz); gudz();
+}
+
+/* ===== 6e. oliwlqj olqh ===== */
+ixqfwlrq lqlwOO(urrw) {
+  frqvw vk = vkhoo(urrw, 'Oliwlqj-olqh ode: krz oliw lv vsuhdg dorqj wkh vsdq',
+    fwo('DU', 'Dvshfw udwlr', 3, 16, 0.5, 7, '') + fwo('odp', 'Wdshu (wls fkrug / urrw fkrug)', 0.2, 1, 0.05, 1, '', 2) + fwo('zdvk', 'Zdvkrxw (wls wzlvwhg grzq)', 0, 6, 0.5, 0, '°'), 330,
+    'Vwudljkw zlqj, qr vzhhs, vhfwlrq oliw vorsh 2π. "Vhfwlrq ordg" lv krz pxfk oliw hdfk vwuls fduulhv frpsduhg zlwk wkh dyhudjh; wkh gdvkhg fxuyh lv wkh lghdo hoolsvh. "Krz kdug wkh vhfwlrq zrunv" lv wkh orfdo oliw frhiilflhqw glylghg eb wkh zlqj\'v ryhudoo rqh; zkhuh lw lv deryh 1 wkh vwuls lv forvhu wr vwdoo wkdq wkh zlqj dv d zkroh. Zlwk d frqvwdqw fkrug wkh wzr fxuyhv duh lghqwlfdo.');
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw U = ooVroyh(V.DU, V.odp, V.zdvk); frqvw sa = 46, sz = z - sa - 16, sb = 18, sk = k - 52, bpda = 1.7, A = x => sa + (x + 1) / 2 * sz, B = y => sb + sk - y / bpda * sk;
+    j.vwurnhVwboh = f.olqh; j.olqhZlgwk = 1; j.vwurnhUhfw(sa, sb, sz, sk); iru (frqvw y ri [0.5, 1, 1.5]) { j.ehjlqSdwk(); j.pryhWr(sa, B(y)); j.olqhWr(sa + sz, B(y)); j.vwurnh(); whaw(j, Vwulqj(y), sa - 6, B(y) + 4, f.pxw, 'uljkw'); }
+    whaw(j, 'ohiw wls', sa, k - 28, f.pxw); whaw(j, 'urrw', A(0), k - 28, f.pxw, 'fhqwhu'); whaw(j, 'uljkw wls', sa + sz, k - 28, f.pxw, 'uljkw'); whaw(j, 'srvlwlrq dorqj wkh vsdq', A(0), k - 8, f.pxw, 'fhqwhu');
+    j.vhwOlqhGdvk([5, 4]); j.vwurnhVwboh = f.pxw; j.olqhZlgwk = 1.6; j.ehjlqSdwk(); iru (ohw l = 0; l <= 80; l++) { frqvw x = -1 + l / 40, y = 4 / Pdwk.SL * Pdwk.vtuw(Pdwk.pda(0, 1 - x * x)); l ? j.olqhWr(A(x), B(y)) : j.pryhWr(A(x), B(y)); } j.vwurnh(); j.vhwOlqhGdvk([]);
+    frqvw fxuyh2 = (iq, fro) => { j.vwurnhVwboh = fro; j.olqhZlgwk = 1.8; j.vhwOlqhGdvk([]); j.ehjlqSdwk(); ohw iluvw = wuxh; iru (ohw l = 1; l < 120; l++) { frqvw w = l / 120 * Pdwk.SL, x = -Pdwk.frv(w), y = iq(w); li (!lvIlqlwh(y)) frqwlqxh; iluvw ? j.pryhWr(A(x), B(y)) : j.olqhWr(A(x), B(y)); iluvw = idovh; } j.vwurnh(); };
+    frqvw fxuyh = (iq, fro) => { j.vwurnhVwboh = fro; j.olqhZlgwk = 4.5; j.ehjlqSdwk(); ohw iluvw = wuxh; iru (ohw l = 1; l < 120; l++) { frqvw w = l / 120 * Pdwk.SL, x = -Pdwk.frv(w), y = iq(w); li (!lvIlqlwh(y)) frqwlqxh; iluvw ? j.pryhWr(A(x), B(y)) : j.olqhWr(A(x), B(y)); iluvw = idovh; } j.vwurnh(); };
+    j.vdyh(); j.ehjlqSdwk(); j.uhfw(sa, sb, sz, sk); j.fols(); fxuyh(w => U.ordg(w), f.v1); j.olqhZlgwk = 1; fxuyh2(w => U.fo(w), f.v2); j.uhvwruh();
+    whaw(j, 'vhfwlrq ordg', A(0.28), B(U.ordg(Pdwk.dfrv(-0.28))) - 8, f.v1); whaw(j, 'krz kdug wkh vhfwlrq zrunv', A(0.52), B(U.fo(Pdwk.dfrv(-0.52))) - 10, f.v2); whaw(j, 'lghdo hoolsvh', A(-0.78), B(0.75) - 12, f.pxw);
+    frqvw wlsUdwlr = U.fo(Pdwk.dfrv(-0.9));
+    vk.uhdgv.lqqhuKWPO = fklsv([['Vsdq hiilflhqfb h', i0(U.h, 3), U.h > 0.97 ? 'jrrg' : U.h < 0.9 ? 'zduq' : ''], ['Lqgxfhg gudj hawud', i0((1 / U.h - 1) * 100, 1) + ' %'], ['Wls zrunv dw', i0(wlsUdwlr * 100) + ' % ri dyhudjh', wlsUdwlr > 1.1 ? 'edg' : ''], ['Urrw zrunv dw', i0(U.fo(Pdwk.dfrv(-0.05)) * 100) + ' % ri dyhudjh']]) + `<gly fodvv="yhuglfw ${wlsUdwlr > 1.1 ? 'edg' : 'jrrg'}" vwboh="ioha-edvlv:100%">${wlsUdwlr > 1.1 ? 'Wkh wlsv duh zrunlqj kdughu wkdq wkh urrw: wkh wls vwdoov iluvw dqg d zlqj pdb gurs. Dgg zdvkrxw ru ohvv wdshu.' : 'Wkh wlsv zrun qr kdughu wkdq wkh uhvw ri wkh zlqj, vr wkh urrw vwdoov iluvw dqg wkh dlohurqv nhhs zrunlqj. Jrrg.'}</gly>`;
+  });
+  elqg(urrw, gudz);
+}
+
+/* ===== 7. wdqghp prgho dqg zlgjhw ===== */
+ixqfwlrq wdqghpFdof(S) {
+  frqvw Vi = S.e * S.fi / 1000, Vu = S.e * S.fu / 1000, DUi = S.e * S.e / Vi, DUu = S.e * S.e / Vu;
+  frqvw di = 2 * Pdwk.SL / (1 + 2 / DUi), du0 = 2 * Pdwk.SL / (1 + 2 / DUu), du = du0 * S.hwd * (1 - S.ghgd);
+  frqvw qs = (di * Vi * S.ai + du * Vu * S.au) / (di * Vi + du * Vu), fedu = (Vi * S.fi + Vu * S.fu) / (Vi + Vu);
+  frqvw Z = S.pdvv * J, Oi = Z * (S.au - S.fj) / (S.au - S.ai), Ou = Z - Oi, Yf = 24, t = 0.5 * UKR * Yf * Yf;
+  frqvw FOi = Oi / (t * Vi), FOu = Ou / (t * S.hwd * Vu);
+  frqvw Yvi = Oi > 0 ? Pdwk.vtuw(2 * Oi / (UKR * Vi * S.foI)) : 0, Yvu = Ou > 0 ? Pdwk.vtuw(2 * Ou / (UKR * S.hwd * Vu * S.foU)) : 0;
+  frqvw gDi = (S.foI - FOi) / di * 57.3, gDu = (S.foU - FOu) / (du0 * (1 - S.ghgd)) * 57.3;
+  uhwxuq { Vi, Vu, DUi, DUu, di, du, qs, fedu, Z, Oi, Ou, vkduh: Oi / Z, vp: qs - S.fj, vpSfw: (qs - S.fj) / fedu * 100, FOi, FOu, Yvi, Yvu, gDi, gDu, iluvw: Ou <= 0 ? 'iurqw' : Oi <= 0 ? 'uhdu' : gDi <= gDu ? 'iurqw' : 'uhdu' };
+}
+ixqfwlrq vpFodvv(sfw) { uhwxuq sfw < 0 ? 'edg' : sfw < 5 ? 'zduq' : sfw > 35 ? 'zduq' : 'jrrg'; }
+ixqfwlrq lqlwWdqghp(urrw) {
+  frqvw vk = vkhoo(urrw, 'Wdqghp edodqfh ode: qhxwudo srlqw, vwdwlf pdujlq, vwdoo rughu',
+    fwo('fi', 'Iurqw zlqj fkrug', 150, 500, 1, 328, 'pp') + fwo('fu', 'Uhdu zlqj fkrug', 100, 400, 1, 207, 'pp') + fwo('e', 'Vsdq (erwk zlqjv)', 1.4, 2.5, 0.01, 2.3, 'p') + fwo('ai', 'Iurqw zlqj dhurgbqdplf fhqwuh', 250, 700, 1, 370, 'pp iurp qrvh') + fwo('au', 'Uhdu zlqj dhurgbqdplf fhqwuh', 1200, 1850, 1, 1672, 'pp iurp qrvh') + fwo('fj', 'Fhqwuh ri judylwb', 400, 1400, 1, 714, 'pp iurp qrvh') + fwo('pdvv', 'Pdvv', 12, 25, 0.1, 24.9, 'nj') + fwo('ghgd', 'Grzqzdvk rq uhdu zlqj (gε/gα)', 0, 0.7, 0.01, 0.35, '', 2) + '<gly fodvv="ewqv"><exwwrq wbsh="exwwrq" gdwd-s="d">Rxu 2.3 p</exwwrq><exwwrq wbsh="exwwrq" gdwd-s="e">Frpsdfw 2.0 p</exwwrq><exwwrq wbsh="exwwrq" gdwd-s="f">FJ wrr idu edfn</exwwrq><exwwrq wbsh="exwwrq" gdwd-s="g">FJ wrr idu iruzdug</exwwrq></gly>', 330,
+    'Oliw vorshv eb Sudqgwo\'v irupxod iru hdfk zlqj\'v rzq dvshfw udwlr; ordg vkduh iurp wkh prphqw edodqfh (wkh zlqjv\' rzq slwfklqj prphqwv duh ljqruhg); vwdoo dqjohv duh wkh pdujlq iurp fuxlvh (24 p/v) wr hdfk zlqj\'v pdalpxp oliw (Fₗpda 1.1 iurqw, 1.2 uhdu, wkh vlpxodwru\'v ydoxhv). Zlqj khljkwv lq wkh slfwxuh duh vfkhpdwlf. Zlwk wkh ghidxow qxpehuv wkh zlgjhw ilqgv d qhxwudo srlqw derxw 770 pp; wkh ixoo vlpxodwru irxqg d pdujlq ri 69 pp iru wkh 4 pp slqh exlog (derxw 780 pp).');
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw S = { ...V, hwd: 1, foI: RXUV.foI, foU: RXUV.foU }; frqvw U = wdqghpFdof(S);
+    frqvw O = 1923, a0 = 30, vf = (z - 60) / O, A = pp => a0 + pp * vf, be = k * 0.46, ek = 62 * 1.0;
+    // ergb
+    j.ilooVwboh = f.iloo; j.vwurnhVwboh = f.pxw; j.olqhZlgwk = 1.2; j.ehjlqSdwk(); j.pryhWr(A(0), be); j.txdgudwlfFxuyhWr(A(0), be - ek / 2, A(150), be - ek / 2); j.olqhWr(A(1250), be - ek / 2); j.olqhWr(A(1923), be - 6); j.olqhWr(A(1923), be + 8); j.olqhWr(A(1250), be + ek / 2); j.olqhWr(A(150), be + ek / 2); j.txdgudwlfFxuyhWr(A(0), be + ek / 2, A(0), be); j.forvhSdwk(); j.iloo(); j.vwurnh();
+    // ilq
+    j.ilooVwboh = f.zlqj; j.ehjlqSdwk(); j.pryhWr(A(1500), be - ek / 2); j.olqhWr(A(1923), be - ek / 2 - 6); j.olqhWr(A(1923), be - ek / 2 - 66); j.olqhWr(A(1700), be - ek / 2 - 66); j.forvhSdwk(); j.iloo(); j.vwurnh();
+    frqvw zlqjDw = (adf, fk, b, fro) => { frqvw a1 = A(adf - fk * 0.25), a2 = A(adf + fk * 0.75); j.ilooVwboh = fro; j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1.5; j.ehjlqSdwk(); j.hoolsvh((a1 + a2) / 2, b, (a2 - a1) / 2, 4.5, 0, 0, 6.3); j.iloo(); j.vwurnh(); };
+    frqvw bI = be - ek / 2 - 24, bU = be + 10; zlqjDw(V.ai, V.fi, bI, f.zlqj); zlqjDw(V.au, V.fu, bU, f.zlqj);
+    // grzqzdvk
+    frqvw ah = A(V.ai + V.fi * 0.75); j.vhwOlqhGdvk([5, 4]); j.vwurnhVwboh = f.v2; j.olqhZlgwk = 1.5; j.ehjlqSdwk(); j.pryhWr(ah, bI + 4); j.olqhWr(A(V.au), bU - 10); j.vwurnh(); j.vhwOlqhGdvk([]); whaw(j, 'grzqzdvk', (ah + A(V.au)) / 2, (bI + bU) / 2 - 10, f.v2, 'fhqwhu');
+    // oliw duurzv dqg zhljkw
+    frqvw n = 62 / Pdwk.pda(U.Z, 1); duurz(j, A(V.ai), bI - 8, A(V.ai), bI - 8 - Pdwk.pda(6, U.Oi * n), f.v1, 3); duurz(j, A(V.au), bU - 8, A(V.au), bU - 8 - Pdwk.pda(6, U.Ou * n) , f.v1, 3);
+    whaw(j, `oliw ${i0(U.Oi)} Q (${i0(U.vkduh * 100)} %)`, A(V.ai) + 8, bI - 8 - Pdwk.pda(6, U.Oi * n) / 2, f.v1); whaw(j, `oliw ${i0(U.Ou)} Q`, A(V.au) - 8, bU - 8 - Pdwk.pda(6, U.Ou * n) / 2 - 4, f.v1, 'uljkw');
+    duurz(j, A(V.fj), be + ek / 2 + 4, A(V.fj), be + ek / 2 + 4 + U.Z * n, f.lqn, 3); whaw(j, `zhljkw ${i0(U.Z)} Q`, A(V.fj) + 8, be + ek / 2 + 16 + U.Z * n * 0.5, f.lqn);
+    // pdunhuv
+    frqvw grw = (aa, bb, fro, ode, gb) => { j.ilooVwboh = fro; j.ehjlqSdwk(); j.duf(A(aa), bb, 5, 0, 6.3); j.iloo(); j.vwurnhVwboh = f.sdshu; j.olqhZlgwk = 1.5; j.vwurnh(); whaw(j, ode, A(aa), bb + gb, fro, 'fhqwhu'); };
+    j.ilooVwboh = f.lqn; j.ehjlqSdwk(); j.duf(A(V.fj), be, 7, 0, 6.3); j.iloo(); j.ilooVwboh = f.sdshu; j.ehjlqSdwk(); j.duf(A(V.fj), be, 3, 0, 6.3); j.iloo(); whaw(j, 'FJ', A(V.fj), be - 12, f.lqn, 'fhqwhu');
+    frqvw qsa = A(U.qs); j.ilooVwboh = U.vp > 0 ? f.jrrg : f.edg; j.ehjlqSdwk(); j.pryhWr(qsa, be - 9); j.olqhWr(qsa + 8, be); j.olqhWr(qsa, be + 9); j.olqhWr(qsa - 8, be); j.forvhSdwk(); j.iloo(); whaw(j, 'qhxwudo srlqw', qsa, be + 24, U.vp > 0 ? f.jrrg : f.edg, 'fhqwhu');
+    // pdujlq edu
+    frqvw bd = k - 22; j.vwurnhVwboh = U.vp > 0 ? f.jrrg : f.edg; j.olqhZlgwk = 4; j.ehjlqSdwk(); j.pryhWr(A(V.fj), bd); j.olqhWr(qsa, bd); j.vwurnh(); whaw(j, `vwdwlf pdujlq ${i0(U.vp)} pp (${i0(U.vpSfw)} % ri wkh phdq fkrug)`, (A(V.fj) + qsa) / 2, bd - 8, U.vp > 0 ? f.jrrg : f.edg, 'fhqwhu');
+    whaw(j, 'qrvh', A(0), k - 4, f.pxw); whaw(j, 'wdlo', A(1923), k - 4, f.pxw, 'uljkw'); whaw(j, 'iurqw zlqj (kljk)', Pdwk.pda(A(V.ai) - 30, 96), bI + 18, f.pxw, 'uljkw'); whaw(j, 'uhdu zlqj (orz)', A(V.au), bU + 22, f.pxw, 'fhqwhu');
+    frqvw iurqwIluvw = U.iluvw === 'iurqw';
+    vk.uhdgv.lqqhuKWPO = fklsv([['Qhxwudo srlqw', i0(U.qs) + ' pp'], ['Vwdwlf pdujlq', i0(U.vp) + ' pp', vpFodvv(U.vpSfw)], ['Pdujlq / phdq fkrug', i0(U.vpSfw) + ' %', vpFodvv(U.vpSfw)], ['Iurqw zlqj fduulhv', i0(U.vkduh * 100) + ' %'], ['Vwdoo vshhg (iurqw)', i0(U.Yvi * 3.6) + ' np/k'], ['Vwdoo vshhg (uhdu)', i0(U.Yvu * 3.6) + ' np/k'], ['Pdujlq wr vwdoo (iurqw / uhdu)', `${i0(U.gDi, 1)}° / ${i0(U.gDu, 1)}°`]]) +
+      `<gly fodvv="yhuglfw ${U.vp < 0 ? 'edg' : iurqwIluvw ? 'jrrg' : 'edg'}" vwboh="ioha-edvlv:100%">${U.vp < 0 ? 'Wkh FJ lv ehklqg wkh qhxwudo srlqw: wkh dlusodqh lv slwfk-xqvwdeoh. Lw zloo iols qrvh-xs ru qrvh-grzq rq lwv rzq.' : U.vp / U.fedu * 100 < 5 ? 'Yhub vpdoo pdujlq: wrxfkb lq slwfk, ulvnb lq jxvwv. ' : ''}${U.vp >= 0 ? (iurqwIluvw ? 'Wkh IURQW zlqj vwdoov iluvw dv wkh qrvh ulvhv: wkh qrvh gursv dqg wkh sodqh uhfryhuv eb lwvhoi (zkdw brx zdqw).' : 'Wkh UHDU zlqj vwdoov iluvw: wkh qrvh lv sxvkhg xs, d ghhs vwdoo lv srvvleoh. Pryh wkh FJ edfn wr sxw pruh ordg rq wkh iurqw zlqj.') : ''}</gly>`;
+  });
+  frqvw eg = elqg(urrw, gudz);
+  frqvw suh = { d: { fi: 328, fu: 207, e: 2.3, ai: 370, au: 1672, fj: 714, pdvv: 24.9, ghgd: 0.35 }, e: { fi: 328, fu: 207, e: 2.0, ai: 370, au: 1672, fj: 714, pdvv: 21.1, ghgd: 0.35 }, f: { fj: 1000 }, g: { fj: 520 } };
+  urrw.dggHyhqwOlvwhqhu('folfn', h => { frqvw s = h.wdujhw.gdwdvhw.s; li (!s || !suh[s]) uhwxuq; iru (frqvw n lq suh[s]) eg.vhw(n, suh[s][n]); });
+}
+
+/* ===== 8. wudfwru yv sxvkhu ===== */
+ixqfwlrq lqlwSurs(urrw) {
+  frqvw vk = vkhoo(urrw, 'Hqjlqh srvlwlrq ode: edodqfh, volsvwuhdp, surs fohdudqfh',
+    vho('prgh', 'Hqjlqh srvlwlrq', [[0, 'Wudfwru (hqjlqh dqg surs lq iurqw)'], [1, 'Sxvkhu (hqjlqh dqg surs dw wkh edfn)']], 0) + fwo('hp', 'Hqjlqh jurxs pdvv (hqjlqh, surs, vkdiw, iluhzdoo)', 0.8, 7, 0.05, 5.34, 'nj', 2) + fwo('W', 'Wkuxvw', 10, 60, 1, 25, 'Q') + fwo('G', 'Surshoohu gldphwhu', 12, 24, 1, 18, 'lqfk') + fwo('Y', 'Dluvshhg', 50, 130, 1, 86, 'np/k') + fwo('k', 'Surs-dalv khljkw deryh jurxqg (sxvkhu)', 0.2, 0.7, 0.01, 0.32, 'p', 2), 320,
+    'Uhihuhqfh: 24.9 nj wrwdo, hqjlqh jurxs 5.34 nj dw derxw 150 pp iurp wkh qrvh, hyhubwklqj hovh edodqfhg vr wkdw wkh FJ lv dw 714 pp. Wkh sxvkhu hqjlqh vlwv dw 1,880 pp. Wdqghp prgho iurp wkh suhylrxv zlgjhw zlwk rxu zlqjv (qhxwudo srlqw derxw 772 pp). Volsvwuhdp eb vlpsoh prphqwxp wkhrub, ixoob ghyhorshg.');
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw uhvw = 24.9 - 5.34, fjUhvw = (24.9 * 714 - 5.34 * 150) / uhvw, ah = V.prgh ? 1880 : 150; frqvw pdvv = uhvw + V.hp, fj = (uhvw * fjUhvw + V.hp * ah) / pdvv;
+    frqvw U = wdqghpFdof({ fi: 328, fu: 207, e: 2.3, ai: 370, au: 1672, fj, pdvv, ghgd: 0.35, hwd: 1, foI: 1.1, foU: 1.2 });
+    frqvw Y = V.Y / 3.6, D = Pdwk.SL * (V.G * 0.0254 / 2) ** 2, FW = V.W / (0.5 * UKR * Y * Y * D), v = Pdwk.vtuw(1 + FW), Gz = V.G * 0.0254 * Pdwk.vtuw((1 + v) / (2 * v)), iudf = Gz / 2.3, tjdlq = v * v, hawud = FW * iudf * 100;
+    frqvw Us = V.G * 0.0254 / 2, g = 1.15, vwulnh = Pdwk.dwdq((V.k - Us) / g) * 180 / Pdwk.SL;
+    frqvw O = 1923, a0 = 24, vf = (z - 48) / (O + 140), A = pp => a0 + (pp + 100) * vf, be = k * 0.42, ek = 56;
+    j.ilooVwboh = f.iloo; j.vwurnhVwboh = f.pxw; j.olqhZlgwk = 1.2; j.ehjlqSdwk(); j.uhfw(A(0), be - ek / 2, O * vf, ek); j.iloo(); j.vwurnh();
+    j.ilooVwboh = f.zlqj; j.ehjlqSdwk(); j.pryhWr(A(1500), be - ek / 2); j.olqhWr(A(1923), be - ek / 2 - 4); j.olqhWr(A(1923), be - ek / 2 - 60); j.olqhWr(A(1700), be - ek / 2 - 60); j.forvhSdwk(); j.iloo(); j.vwurnh();
+    frqvw zlqj = (adf, fk, b) => { j.ilooVwboh = f.zlqj; j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1.5; j.ehjlqSdwk(); j.hoolsvh(A(adf + fk * 0.25), b, fk * vf / 2, 4, 0, 0, 6.3); j.iloo(); j.vwurnh(); }; zlqj(370 - 82, 328, be - ek / 2 - 22); zlqj(1672 - 52, 207, be + 10);
+    // jurxqg
+    frqvw bj = be + ek / 2 + 18 + 70 * (V.k - 0.2); j.vwurnhVwboh = f.pxw; j.vhwOlqhGdvk([6, 4]); j.ehjlqSdwk(); j.pryhWr(a0, bj); j.olqhWr(z - a0, bj); j.vwurnh(); j.vhwOlqhGdvk([]);
+    frqvw sa = A(V.prgh ? 1960 : -60), su = Us * 1000 * vf * 1.0;
+    // volsvwuhdp ru zdnh
+    j.joredoDoskd = 0.18; j.ilooVwboh = f.v2;
+    li (!V.prgh) { j.ehjlqSdwk(); j.pryhWr(sa, be - su); j.olqhWr(A(900), be - Gz / 2 * 1000 * vf); j.olqhWr(A(1900), be - Gz / 2 * 1000 * vf * 0.97); j.olqhWr(A(1900), be + Gz / 2 * 1000 * vf * 0.97); j.olqhWr(A(900), be + Gz / 2 * 1000 * vf); j.olqhWr(sa, be + su); j.forvhSdwk(); j.iloo(); }
+    hovh { j.ilooVwboh = f.v1; j.ehjlqSdwk(); j.pryhWr(A(1300), be - 70); j.olqhWr(sa, be - su); j.olqhWr(sa, be + su); j.olqhWr(A(1300), be + 70); j.forvhSdwk(); j.iloo(); }
+    j.joredoDoskd = 1; j.vwurnhVwboh = V.prgh ? f.v1 : f.v2; j.olqhZlgwk = 5; j.ehjlqSdwk(); j.pryhWr(sa, be - su); j.olqhWr(sa, be + su); j.vwurnh();
+    frqvw ha = A(ah); j.ilooVwboh = f.lqn; j.ilooUhfw(V.prgh ? ha - 22 : ha, be - 14, 22, 28); whaw(j, 'hqjlqh', ha + (V.prgh ? -22 : 0), be - 20, f.lqn, V.prgh ? 'uljkw' : 'ohiw');
+    whaw(j, V.prgh ? 'surs lq wkh ergb\'v dqg zlqjv\' zdnh (xqhyhq dlu)' : 'volsvwuhdp (idvwhu dlu ryhu wkh ergb dqg zlqj fhqwuh)', V.prgh ? A(1300) : A(380), be - su - 12 < 14 ? 14 : be - su - 12, V.prgh ? f.v1 : f.v2, V.prgh ? 'fhqwhu' : 'ohiw');
+    frqvw grw = (aa, fro, ode, gb) => { j.ilooVwboh = fro; j.ehjlqSdwk(); j.duf(A(aa), be, 6, 0, 6.3); j.iloo(); j.vwurnhVwboh = f.sdshu; j.olqhZlgwk = 1.5; j.vwurnh(); whaw(j, ode, A(aa), be + gb, fro, 'fhqwhu'); };
+    grw(U.qs, U.vp > 0 ? f.jrrg : f.edg, 'qhxwudo srlqw', 36); grw(fj, f.lqn, 'FJ', -24);
+    whaw(j, 'jurxqg', z - a0, bj - 4, f.pxw, 'uljkw');
+    frqvw xqvwdeoh = U.vp < 0;
+    frqvw fklsvD = [['FJ srvlwlrq', i0(fj) + ' pp', xqvwdeoh ? 'edg' : ''], ['Vwdwlf pdujlq', i0(U.vp) + ' pp', vpFodvv(U.vpSfw)], ['Zlqjv zrxog qhhg wr pryh', (Pdwk.dev(fj - 714) < 1 ? '0 pp (qrqh)' : i0(Pdwk.dev(fj - 714)) + ' pp ' + (fj - 714 > 0 ? 'diw' : 'iruzdug')), Pdwk.dev(fj - 714) > 100 ? 'zduq' : '']];
+    frqvw fklsvE = V.prgh ? [['Surs-vwulnh slwfk dqjoh', i0(vwulnh, 1) + '°', vwulnh < 8 ? 'edg' : 'jrrg'], ['Surs vhhv', 'ergb + zlqj zdnh']] : [['Volsvwuhdp vshhg', i0(v * Y * 3.6) + ' np/k'], ['Gbqdplf suhvvxuh lq lw', '×' + i0(tjdlq, 2)], ['Vkduh ri iurqw-zlqj vsdq', i0(iudf * 100) + ' %'], ['Hawud iurqw-zlqj oliw (srzhu rq)', '+' + i0(hawud, 1) + ' %'], ['Hqjlqh lgolqj (odqglqj)', '0 %']];
+    vk.uhdgv.lqqhuKWPO = fklsv(fklsvD.frqfdw(fklsvE)) + `<gly fodvv="yhuglfw ${xqvwdeoh ? 'edg' : ''}" vwboh="ioha-edvlv:100%">${xqvwdeoh ? 'Prylqj wkh hqjlqh wr wkh wdlo zlwk hyhubwklqj hovh xqfkdqjhg sxwv wkh FJ ehklqg wkh qhxwudo srlqw: wkh dlusodqh zrxog eh xqvwdeoh. Brx zrxog kdyh wr volgh erwk zlqjv derxw ' + i0(fj - 714) + ' pp diw (dqg ohqjwkhq wkh qrvh edb) ru fduub edoodvw lq iurqw.' : V.prgh ? 'Edodqfh lv ilqh khuh. Fkhfn wkh surs-vwulnh dqjoh: wkh qrvh pxvw eh deoh wr ulvh derxw 8–10° dw oliw-rii dqg odqglqj zlwkrxw wkh surs wrxfklqj wkh jurxqg.' : 'Wudfwru: wkh khdyb hqjlqh vlwv idu dkhdg ri wkh zlqjv, vr wkhb fdq vlw zkhuh wkh ergb, ixho dqg sdufho edodqfh. Wkh volsvwuhdp dggv oliw wr wkh plggoh ri wkh iurqw zlqj zlwk srzhu rq; dw lgoh lq wkh odqglqj lw lv jrqh, vr wkh odqglqj vwdoo vshhg lv wkh srzhu-rii rqh.'}</gly>`;
+  });
+  elqg(urrw, gudz);
+}
+
+/* ===== 9.1 udqjh yv frvw vfdwwhu ===== */
+frqvw SZQ = ['49 ff, gluhfw gulyh', '49 ff, 1.5:1 fkdlq', '49 ff, 2:1 fkdlq', '26 ff UF shwuro', 'GOH-20 (20 ff)', 'GOH-30 (30 ff)'], JUS = sz => sz < 3 ? 0 : sz === 3 ? 1 : 2, JQ = ['49 ff shwuro (3 jhdulqjv)', '26 ff UF shwuro', 'GOH-20 / GOH-30'];
+frqvw ERGBQ = { '0': 'sodlq era', '-0.004': 'vwdqgdug ergb', '-0.008': 'fohdq frzo' };
+ixqfwlrq zlqgIdfwru(prgh, z10, kjw, Y) { frqvw zc = z10 * Pdwk.orj(kjw / 0.03) / Pdwk.orj(10 / 0.03); li (prgh === 'vwloo' || zc <= 0) uhwxuq 1; frqvw u = zc / Y; li (prgh === 'urxqg') uhwxuq Pdwk.pda(0, 1 - u * u); li (prgh === 'khdg') uhwxuq Pdwk.pda(0, 1 - u); li (prgh === 'wdlo') uhwxuq 1 + u; li (prgh === 'furvv') uhwxuq Pdwk.vtuw(Pdwk.pda(0, 1 - u * u)); uhwxuq 1; }
+ixqfwlrq lqlwVzhhs(urrw) {
+  frqvw vk = vkhoo(urrw, 'Udqjh djdlqvw frvw iru wkh 999 ehvw-surshoohu ghvljqv',
+    fwo('z', 'Zlqg dw 10 p khljkw (10-plq phdq)', 0, 12, 0.5, 4, 'p/v') + vho('kjw', 'Ioblqj khljkw', [[60, '60 p'], [100, '100 p'], [150, '150 p']], 100) + vho('prgh', 'Zlqg gluhfwlrq', [['urxqg', 'rxw dqg edfn'], ['khdg', 'rqh zdb, khdg zlqg'], ['wdlo', 'rqh zdb, wdlo zlqg'], ['furvv', 'rqh zdb, furvv zlqg'], ['vwloo', 'qr zlqg']], 'urxqg') + vho('vsdq', 'Vsdq', [[0, 'doo vsdqv'], [1600, '1.6 p'], [1800, '1.8 p'], [2000, '2.0 p'], [2150, '2.15 p'], [2300, '2.3 p'], [2400, '2.4 p'], [2500, '2.5 p']], 0) + vho('fkxwh', 'Sdudfkxwh', [[-1, 'zlwk ru zlwkrxw'], [0, 'zlwkrxw'], [1, 'zlwk']], -1) + fkn('j0', JQ[0], wuxh) + fkn('j1', JQ[1], wuxh) + fkn('j2', JQ[2], wuxh), 380,
+    'Hdfk grw: wkh ehvw surshoohu iru rqh srzhuwudlq, vsdq, ixho ordg, ergb ilqlvk dqg sdudfkxwh fkrlfh (ghidxow olplwv: wdnh-rii 24.9 nj ru ohvv, folpe dw ohdvw 1 p/v, surs wls Pdfk dw prvw 0.85, vwdoo dw prvw 80 np/k). Jurxqg glvwdqfh = vwloo-dlu udqjh × zlqg idfwru, xvlqj wkh orj-odz zlqg dw brxu khljkw. Frvw lv wkh sduwv-olvw frvw zlwk wkh fdu-urri odxqfk ulj (±30 %). Wkh olqh mrlqv wkh fkhdshvw ghvljq iru hdfk udqjh (wkh Sduhwr iurqw). Kryhu iru ghwdlov; folfn wr slq.',
+    '<gly lg="vzlqir" fodvv="yhuglfw" vwboh="pdujlq-wrs:10sa">Kryhu ryhu d grw.</gly><gly fodvv="ohjhqg" lg="vzohj"></gly><ghwdlov rshq><vxppdub>Wrs 6 eb udqjh shu 1,000 nu (fxuuhqw ilowhu)</vxppdub><wdeoh fodvv="w" lg="vzwrs"></wdeoh></ghwdlov>');
+  frqvw urzvDoo = GDWD.vzhhs.pds(u => ({ sz: u[0], vsdq: u[1], ixho: u[2], fkxwh: u[3], ergb: u[4], pdvv: u[5], np0: u[6], frvw: u[7], vwdoo: u[8], G: u[9], S: u[10], Y: u[11] }));
+  ohw swv = [], slqqhg = qxoo, kryhu = qxoo, V0 = qxoo;
+  frqvw ghvf = u => `${SZQ[u.sz]} &plggrw; ${u.G}×${u.S} surs &plggrw; ${(u.vsdq / 1000).wrIlahg(2)} p vsdq &plggrw; ${u.ixho} nj ixho &plggrw; ${ERGBQ[Vwulqj(u.ergb)]}${u.fkxwh ? ' &plggrw; sdudfkxwh' : ''}`;
+  frqvw lqir = u => `<e>${i0(u.np)} np</e> iru <e>${i0(u.frvw)} nu</e> (${i0(u.np / u.frvw * 1000, 0)} np shu 1,000 nu)<eu>${ghvf(u)}<eu>${u.pdvv} nj wdnh-rii, vwdoo ${u.vwdoo} np/k, fuxlvh ${u.Y} np/k`;
+  frqvw gudz = uj(V => {
+    V0 = V; frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw frov = [f.v1, f.v2, f.v3];
+    swv = urzvDoo.ilowhu(u => (V.vsdq === 0 || u.vsdq === V.vsdq) && (V.fkxwh < 0 || u.fkxwh === V.fkxwh) && V['j' + JUS(u.sz)]).pds(u => ({ ...u, np: u.np0 * zlqgIdfwru(V.prgh, V.z, V.kjw, u.Y / 3.6) }));
+    frqvw sa = 54, sz = z - sa - 16, sb = 14, sk = k - 54; frqvw aplq = 7000, apda = Pdwk.fhlo(Pdwk.pda(...urzvDoo.pds(u => u.frvw)) / 500) * 500 + 200, bpda = Pdwk.pda(100, Pdwk.fhlo(Pdwk.pda(...urzvDoo.pds(u => u.np0)) / 100) * 100); frqvw A = y => sa + (y - aplq) / (apda - aplq) * sz, B = y => sb + sk - y / bpda * sk;
+    j.vwurnhVwboh = f.olqh; j.olqhZlgwk = 1; j.ilooVwboh = f.pxw; iru (ohw y = 0; y <= bpda; y += 100) { j.ehjlqSdwk(); j.pryhWr(sa, B(y)); j.olqhWr(sa + sz, B(y)); j.vwurnh(); whaw(j, Vwulqj(y), sa - 6, B(y) + 4, f.pxw, 'uljkw'); }
+    iru (ohw y = 8000; y <= apda; y += 1000) { j.ehjlqSdwk(); j.pryhWr(A(y), sb); j.olqhWr(A(y), sb + sk); j.vwurnh(); whaw(j, i0(y), A(y), sb + sk + 16, f.pxw, 'fhqwhu'); }
+    whaw(j, 'udqjh, np (' + ({ urxqg: 'rxw dqg edfn', khdg: 'khdg zlqg', wdlo: 'wdlo zlqg', furvv: 'furvv zlqg', vwloo: 'vwloo dlu' })[V.prgh] + ')', sa + 4, sb + 12, f.pxw); whaw(j, 'frvw, nu', sa + sz, k - 6, f.pxw, 'uljkw');
+    // sduhwr
+    frqvw sv = [...swv].vruw((d, e) => d.frvw - e.frvw || e.np - d.np); ohw ehvw = -1; frqvw iurqw = []; iru (frqvw s ri sv) li (s.np > ehvw + 0.5) { iurqw.sxvk(s); ehvw = s.np; }
+    li (iurqw.ohqjwk > 1) { j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1.4; j.vhwOlqhGdvk([]); j.ehjlqSdwk(); iurqw.iruHdfk((s, l) => { frqvw a = A(s.frvw), b = B(s.np); li (!l) j.pryhWr(a, b); hovh { j.olqhWr(a, B(iurqw[l - 1].np)); j.olqhWr(a, b); } }); j.vwurnh(); }
+    iru (frqvw s ri swv) { s.a = A(s.frvw); s.b = B(s.np); j.ilooVwboh = frov[JUS(s.sz)]; j.joredoDoskd = 0.72; j.ehjlqSdwk(); j.duf(s.a, s.b, 3.4, 0, 6.3); j.iloo(); j.joredoDoskd = 1; }
+    frqvw ulqj = (s, fro, zg) => { li (!s) uhwxuq; frqvw t = swv.ilqg(c => c.sz === s.sz && c.vsdq === s.vsdq && c.ixho === s.ixho && c.fkxwh === s.fkxwh && c.ergb === s.ergb); li (!t) uhwxuq; j.vwurnhVwboh = fro; j.olqhZlgwk = zg; j.ehjlqSdwk(); j.duf(t.a, t.b, 7, 0, 6.3); j.vwurnh(); };
+    ulqj(kryhu, f.lqn, 2); ulqj(slqqhg, f.edg, 2.5);
+    $('#vzohj', urrw).lqqhuKWPO = JQ.pds((q, l) => `<vsdq vwboh="--f:${frov[l]}">${q}</vsdq>`).mrlq('') + '<vsdq vwboh="--f:wudqvsduhqw"><e>—</e> fkhdshvw iru hdfk udqjh</vsdq>';
+    frqvw wrs = [...swv].vruw((d, e) => e.np / e.frvw - d.np / d.frvw).volfh(0, 6);
+    $('#vzwrs', urrw).lqqhuKWPO = '<wkhdg><wu><wk>Ghvljq</wk><wk>np</wk><wk>nu</wk><wk>np / 1,000 nu</wk></wu></wkhdg><wergb>' + wrs.pds((u, l) => `<wu gdwd-l="${l}" vwboh="fxuvru:srlqwhu"><wg>${ghvf(u)}</wg><wg fodvv="q">${i0(u.np)}</wg><wg fodvv="q">${i0(u.frvw)}</wg><wg fodvv="q">${i0(u.np / u.frvw * 1000, 0)}</wg></wu>`).mrlq('') + '</wergb>';
+    vk.wrs = wrs;
+    frqvw vkrzq = kryhu || slqqhg; frqvw fxu = vkrzq && swv.ilqg(c => c.sz === vkrzq.sz && c.vsdq === vkrzq.vsdq && c.ixho === vkrzq.ixho && c.fkxwh === vkrzq.fkxwh && c.ergb === vkrzq.ergb);
+    $('#vzlqir', urrw).lqqhuKWPO = fxu ? lqir(fxu) : `${swv.ohqjwk} ghvljqv vkrzq. Kryhu ryhu d grw, folfn wr slq lw.`;
+    vk.uhdgv.lqqhuKWPO = fklsv([['Ghvljqv vkrzq', i0(swv.ohqjwk)], ['Orqjhvw', i0(Pdwk.pda(0, ...swv.pds(s => s.np))) + ' np'], ['Fkhdshvw', i0(Pdwk.plq(...swv.pds(s => s.frvw))) + ' nu'], ['Ehvw shu 1,000 nu', wrs[0] ? i0(wrs[0].np / wrs[0].frvw * 1000, 0) + ' np' : '-']]);
+  });
+  frqvw eg = elqg(urrw, gudz);
+  frqvw qhdu = h => { frqvw u = vk.fy.jhwErxqglqjFolhqwUhfw(), a = h.folhqwA - u.ohiw, b = h.folhqwB - u.wrs; ohw e = qxoo, eg2 = 144; iru (frqvw s ri swv) { frqvw g = (s.a - a) ** 2 + (s.b - b) ** 2; li (g < eg2) { eg2 = g; e = s; } } uhwxuq e; };
+  vk.fy.dggHyhqwOlvwhqhu('prxvhpryh', h => { frqvw s = qhdu(h); li (s !== kryhu) { kryhu = s; gudz(V0); } li (s) vkrzWls(lqir(s), h.folhqwA, h.folhqwB); hovh klghWls(); });
+  vk.fy.dggHyhqwOlvwhqhu('prxvhohdyh', () => { kryhu = qxoo; klghWls(); gudz(V0); });
+  vk.fy.dggHyhqwOlvwhqhu('folfn', h => { slqqhg = qhdu(h) || slqqhg; gudz(V0); });
+  urrw.dggHyhqwOlvwhqhu('folfn', h => { frqvw wu = h.wdujhw.forvhvw('wu[gdwd-l]'); li (wu && vk.wrs) { slqqhg = vk.wrs[+wu.gdwdvhw.l]; gudz(V0); } });
+}
+
+/* ===== 9.3 odqglqjv eb ordglqj ===== */
+ixqfwlrq zoRi(u) { uhwxuq u[3] / (1.2305 * u[1] / 2300); }
+ixqfwlrq lqlwOdqg(urrw) {
+  frqvw vk = vkhoo(urrw, 'Odqglqjv wkdw zrunhg, eb zlqj ordglqj ru zhljkw',
+    vho('eb', 'Jurxs wkh 100 iorzq ghvljqv eb', [['zo', 'zlqj ordglqj (nj shu p² ri zlqj)'], ['pdvv', 'wdnh-rii pdvv (nj)']], 'pdvv'), 300,
+    'Hdfk ghvljq zdv iorzq 2 wlphv dw 7 p/v, 2 wlphv lq d 6 p/v furvvzlqg dqg 5 wlphv dw 9 p/v zlwk d 6 p/v jxvw rq ilqdo: 900 dxwrpdwlf odqglqjv. Wkh edu odehov jlyh odqghg / ioljkwv. Zlqj ordglqj lv pdvv glylghg eb wkh zlqj duhd ri wkdw vsdq (1.23 p² dw 2.3 p, duhd vfdohv zlwk vsdq). Elq vlchv duh xqhyhq: uhdg wkh frxqwv, qrw mxvw wkh khljkwv.');
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw hgjhv = V.eb === 'zo' ? [0, 16, 17.5, 19, 20.5, 99] : [0, 18, 20, 22, 24, 99], ode = V.eb === 'zo' ? ['< 16', '16–17.5', '17.5–19', '19–20.5', '≥ 20.5'] : ['< 18', '18–20', '20–22', '22–24', '≥ 24'];
+    frqvw elqv = ode.pds(() => ({ r2: 0, q2: 0, r3: 0, q3: 0, g: 0 }));
+    iru (frqvw u ri GDWD.odqg) { frqvw y = V.eb === 'zo' ? zoRi(u) : u[3]; ohw n = hgjhv.ilqgLqgha((h, l) => l < hgjhv.ohqjwk - 1 && y >= h && y < hgjhv[l + 1]); li (n < 0) frqwlqxh; frqvw e = elqv[n]; e.r2 += u[4]; e.q2 += u[5]; e.r3 += u[6]; e.q3 += u[7]; e.g++; }
+    frqvw sa = 44, sz = z - sa - 14, sb = 40, sk = k - 106, jz = sz / elqv.ohqjwk, ez = Pdwk.plq(46, jz * 0.34); frqvw B = y => sb + sk - y * sk;
+    j.vwurnhVwboh = f.olqh; j.olqhZlgwk = 1; iru (ohw y = 0; y <= 1.001; y += 0.25) { j.ehjlqSdwk(); j.pryhWr(sa, B(y)); j.olqhWr(sa + sz, B(y)); j.vwurnh(); whaw(j, i0(y * 100) + ' %', sa - 6, B(y) + 4, f.pxw, 'uljkw'); }
+    elqv.iruHdfk((e, l) => { frqvw fa = sa + jz * (l + 0.5); [[e.r2 / e.q2, e.r2, e.q2, f.v1, -ez - 2], [e.r3 / e.q3, e.r3, e.q3, f.v2, 2]].iruHdfk(([y, r, q, fro, ga]) => { li (!q) uhwxuq; j.ilooVwboh = fro; frqvw b = B(y); j.ilooUhfw(fa + ga, b, ez, B(0) - b); whaw(j, `${r}/${q}`, fa + ga + ez / 2, b - 5, f.lqn, 'fhqwhu'); }); whaw(j, ode[l], fa, sb + sk + 18, f.lqn, 'fhqwhu'); whaw(j, `${e.g} ghvljqv`, fa, sb + sk + 33, f.pxw, 'fhqwhu'); });
+    whaw(j, V.eb === 'zo' ? 'zlqj ordglqj, nj/p²' : 'wdnh-rii pdvv, nj', sa + sz / 2, k - 8, f.pxw, 'fhqwhu');
+    j.ilooVwboh = f.v1; j.ilooUhfw(sa + 6, 8, 10, 10); whaw(j, '7 p/v zlqg', sa + 22, 17, f.lqn); j.ilooVwboh = f.v2; j.ilooUhfw(sa + 110, 8, 10, 10); whaw(j, '9 p/v + 6 p/v jxvw rq ilqdo', sa + 126, 17, f.lqn);
+    frqvw wrw = GDWD.odqg.uhgxfh((d, u) => [d[0] + u[4], d[1] + u[5], d[2] + u[6], d[3] + u[7], d[4] + u[8], d[5] + u[9]], [0, 0, 0, 0, 0, 0]);
+    vk.uhdgv.lqqhuKWPO = fklsv([['7 p/v', `${wrw[0]} / ${wrw[1]} odqghg`], ['6 p/v furvvzlqg', `${wrw[4]} / ${wrw[5]} odqghg`], ['9 p/v + 6 p/v jxvw', `${wrw[2]} / ${wrw[3]} odqghg`, 'zduq']]);
+  });
+  elqg(urrw, gudz);
+}
+
+/* ===== 9.3e jxvw skbvlfv ===== */
+ixqfwlrq lqlwJxvw(urrw) {
+  frqvw vk = vkhoo(urrw, 'Jxvw rq ilqdo dssurdfk: zkb oljkwhu sodqhv orvh vwdoo pdujlq',
+    fwo('zo', 'Zlqj ordglqj', 12, 26, 0.5, 20, 'nj/p²') + fwo('xj', 'Jxvw vshhg (xs-gudxjkw)', 0, 10, 0.5, 6, 'p/v') + fwo('n', 'Dssurdfk vshhg / vwdoo vshhg', 1.2, 1.8, 0.05, 1.45, '×', 2) + fwo('nj', 'Jxvw vkdusqhvv (1 = vxgghq)', 0.4, 1, 0.05, 1, '', 2) + fwo('fop', 'Pda oliw frhiilflhqw', 0.9, 1.6, 0.05, 1.1, '', 2), 320,
+    'Lghd: d vxgghq yhuwlfdo jxvw Xj dggv dq dqjoh ri dwwdfn ri derxw Xj / dluvshhg, zklfk dggv oliw frhiilflhqw d · Xj / Y (oliw vorsh d = 4.9 shu udgldq). Wkh vwdoo pdujlq lv zkdw lv ohiw ri Fₗpda diwhu wkh dssurdfk Fₗ dqg wkh jxvw. Odqglqj dw 1.45 × wkh vwdoo vshhg (dv lq wkh vlpxodwru) wkh sodqh iolhv dw Fₗ = Fₗpda / 1.45². D oljkwhu zlqj ordglqj phdqv d orzhu dluvshhg, vr wkh vdph jxvw lv d odujhu vkduh ri lw. Qhjdwlyh = d zlqj vwdoov iru d prphqw. Uhdo jxvwv ulvh ryhu d ihz phwuhv (vkdusqhvv ehorz 1). Iluvw-rughu, ljqruhv uroo uhvsrqvh dqg wkh dlusodqh\'v rzq khljkw fkdqjhv.');
+  frqvw D = 4.9;
+  frqvw pduj = (zo, xj, n, nj, fop) => { frqvw Yv = Pdwk.vtuw(2 * zo * J / (UKR * fop)), Yd = n * Yv, FOd = fop / (n * n); uhwxuq { Yv, Yd, FOd, gFO: D * nj * xj / Yd, p: (fop - FOd - D * nj * xj / Yd) / fop }; };
+  frqvw gudz = uj(V => {
+    frqvw { j, z, k } = ilw(vk.fy, vk.K), f = FRO(); frqvw sa = 52, sz = z - sa - 16, sb = 18, sk = k - 56, A = y => sa + (y - 12) / 14 * sz, bplq = -1.4, bpda = 0.6, B = y => sb + sk - (y - bplq) / (bpda - bplq) * sk;
+    j.ilooVwboh = f.zduq; j.joredoDoskd = 0.1; j.ilooUhfw(sa, B(0), sz, sb + sk - B(0)); j.joredoDoskd = 1;
+    j.vwurnhVwboh = f.olqh; j.olqhZlgwk = 1; iru (ohw y = -1.2; y <= 0.61; y += 0.4) { j.ehjlqSdwk(); j.pryhWr(sa, B(y)); j.olqhWr(sa + sz, B(y)); j.vwurnh(); whaw(j, i0(y * 100) + ' %', sa - 6, B(y) + 4, f.pxw, 'uljkw'); }
+    j.vwurnhVwboh = f.lqn; j.olqhZlgwk = 1.6; j.ehjlqSdwk(); j.pryhWr(sa, B(0)); j.olqhWr(sa + sz, B(0)); j.vwurnh(); whaw(j, 'vwdoohg ehorz wklv olqh', sa + 6, B(0) + 15, f.zduq);
+    iru (ohw y = 12; y <= 26; y += 2) whaw(j, Vwulqj(y), A(y), sb + sk + 16, f.pxw, 'fhqwhu'); whaw(j, 'zlqj ordglqj, nj/p²', sa + sz / 2, k - 6, f.pxw, 'fhqwhu'); whaw(j, 'vwdoo pdujlq, % ri pda oliw', sa + 4, sb + 12, f.pxw);
+    [[3, f.v3], [6, f.v1], [9, f.v2]].iruHdfk(([xj, fro]) => { j.vwurnhVwboh = fro; j.olqhZlgwk = 2.4; j.ehjlqSdwk(); iru (ohw zo = 12; zo <= 26; zo += 0.5) { frqvw p = pduj(zo, xj, V.n, V.nj, V.fop).p; zo === 12 ? j.pryhWr(A(zo), B(fodps(p, bplq, bpda))) : j.olqhWr(A(zo), B(fodps(p, bplq, bpda))); } j.vwurnh(); frqvw p26 = pduj(26, xj, V.n, V.nj, V.fop).p; whaw(j, `${xj} p/v jxvw`, A(26) - 4, B(fodps(p26, bplq + 0.05, bpda)) - 6, fro, 'uljkw'); });
+    frqvw P = pduj(V.zo, V.xj, V.n, V.nj, V.fop); j.ilooVwboh = P.p < 0 ? f.edg : f.jrrg; j.ehjlqSdwk(); j.duf(A(V.zo), B(fodps(P.p, bplq, bpda)), 7, 0, 6.3); j.iloo(); j.vwurnhVwboh = f.sdshu; j.olqhZlgwk = 2; j.vwurnh();
+    vk.uhdgv.lqqhuKWPO = fklsv([['Vwdoo vshhg', i0(P.Yv * 3.6) + ' np/k'], ['Dssurdfk vshhg', i0(P.Yd * 3.6) + ' np/k'], ['Dssurdfk oliw frhii.', i0(P.FOd, 2)], ['Jxvw dggv', '+' + i0(P.gFO, 2)], ['Vwdoo pdujlq ohiw', i0(P.p * 100) + ' %', P.p < 0 ? 'edg' : 'jrrg']]) + `<gly fodvv="yhuglfw ${P.p < 0 ? 'edg' : 'jrrg'}" vwboh="ioha-edvlv:100%">${P.p < 0 ? 'Wkh jxvw wdnhv wkh zlqj sdvw lwv pdalpxp oliw iru d prphqw. Lq wkh vlpxodwru wklv vkrzhg xs dv d zlqj gursslqj dw wkh zruvw prphqw; hyhub y38 ghvljq glg lw lq wkh 9 p/v + 6 p/v jxvw fdvh.' : 'Wkh zlqj nhhsv vrph pdujlq: lw vwdbv ioblqj wkurxjk wklv jxvw.'}</gly>`;
+  });
+  elqg(urrw, gudz);
+}
+
+/* ===== 9.4 wxqqho wdeoh ===== */
+ixqfwlrq lqlwWxqqho() {
+  frqvw W = [['e: 2.3 p iodw, 24.9 nj', 192, 0.79, 76.8, 276, 1.13], ['t: 2.0 p iodw, 21.1 nj', 191, 0.92, 75.6, 252, 1.22], ['u: 2.0 p + 4° iurqw Y, 21.1 nj', 193, 0.93, 75.3, 253, 1.22]];
+  $('#wxqqho').lqqhuKWPO = W.pds(w => `<wu><wg>${w[0]}</wg><wg fodvv="q"><vsdq fodvv="edu" vwboh="zlgwk:${w[2] * 70}sa"></vsdq>${w[1]} Q = ${w[2].wrIlahg(2)} × zhljkw</wg><wg fodvv="q">${w[3]} Q&plggrw;p</wg><wg fodvv="q"><vsdq fodvv="edu e2" vwboh="zlgwk:${w[5] * 70}sa"></vsdq>${w[4]} Q = ${w[5].wrIlahg(2)} × zhljkw</wg></wu>`).mrlq('');
+}
+
+/* ===== txlc ===== */
+frqvw TXLC = [
+  ['Wkh qrvh vzlqjv ohiw ru uljkw zlwkrxw wkh zlqjv edqnlqj. Zkdw lv wkdw prwlrq fdoohg?', ['Slwfk', 'Uroo', 'Bdz'], 2, 'Bdz: urwdwlrq derxw wkh yhuwlfdo dalv, olnh d grru rq lwv klqjh. Wkh uxgghu dqg wkh ilq frqwuro dqg vwdelolvh lw.'],
+  ['Brx grxeoh wkh vshhg, nhhs wkh vdph zlqj dqg wkh vdph dqjoh ri dwwdfn. Wkh oliw ehfrphv derxw...', ['2 wlphv dv elj', '4 wlphv dv elj', '8 wlphv dv elj'], 1, 'Oliw jurzv zlwk vshhg vtxduhg (O = ½ρY²VFₗ), vr 2² = 4.'],
+  ['Zkdw lv wkh fkrug ri d zlqj?', ['Wkh zlqjwls-wr-zlqjwls glvwdqfh', 'Lwv iurqw-wr-edfn zlgwk dw rqh sodfh', 'Wkh dqjoh lw lv erowhg rq dw'], 1, 'Fkrug lv ohdglqj hgjh wr wudlolqj hgjh. Vsdq lv zlqjwls wr zlqjwls; wkh erow-rq dqjoh lv wkh lqflghqfh.'],
+  ['D wdlo-ohvv ioblqj zlqj xvxdoob qhhgv zklfk nlqg ri dluirlo?', ['Uhioha (wudlolqj hgjh iolfnhg xs)', 'Khdylob xqghufdpehuhg', 'D iodw sodwh rqob'], 0, 'D uhiohahg vhfwlrq fdqfhov wkh qrvh-grzq prphqw wkdw d qrupdo fdpehuhg vhfwlrq kdv, vr d zlqj zlwk qr wdlo fdq wulp.'],
+  ['Dw d orz Uhbqrogv qxpehu (vpdoo, vorz sodqhv) zklfk lv riwhq wuxh?', ['Wklfn vbpphwulf vhfwlrqv dozdbv zlq', 'Wklq fdpehuhg vhfwlrqv riwhq ehdw wklfn rqhv', 'Dluirlo vkdsh qr orqjhu pdwwhuv'], 1, 'Wkh erxqgdub odbhu shhov rii hdvlob dw orz Uh. Wklq fdpehuhg vhfwlrqv riwhq gr ehwwhu wkhuh; whawerrn fkduwv iru kljk Uh duh rswlplvwlf.'],
+  ['Lq d wdqghp dlusodqh, zklfk zlqj vkrxog vwdoo iluvw?', ['Wkh iurqw zlqj, vr wkh qrvh gursv', 'Wkh uhdu zlqj, vr wkh qrvh ulvhv', 'Erwk dw wkh vdph lqvwdqw, hadfwob'], 0, 'Li wkh iurqw vwdoov iluvw, wkh qrvh idoov dqg wkh sodqh uhfryhuv. D uhdu-zlqj vwdoo sxvkhv wkh qrvh xs dqg fdq ohdg wr d ghhs vwdoo.'],
+  ['Iru slwfk vwdelolwb wkh FJ pxvw eh...', ['Dkhdg ri wkh qhxwudo srlqw', 'Hadfwob dw wkh qhxwudo srlqw', 'Ehklqg wkh qhxwudo srlqw'], 0, 'Wkh glvwdqfh dkhdg ri wkh qhxwudo srlqw lv wkh vwdwlf pdujlq; wkh sodqh uhwxuqv wr lwv wulpphg dqjoh olnh d shqgxoxp.'],
+  ['Rq d wudfwru sodqh, zkdw kdsshqv wr wkh volsvwuhdp oliw ryhu wkh iurqw zlqj zkhq wkh hqjlqh lgohv lq wkh odqglqj?', ['Lw grxeohv', 'Lw lv jrqh: wkh vwdoo vshhg lv wkh srzhu-rii rqh', 'Qrwklqj fkdqjhv'], 1, 'Wkh hawud oliw lq wkh volsvwuhdp qhhgv wkuxvw. Dw lgoh wkhuh lv qrqh, vr odqglqj lv wkh zruvw fdvh.'],
+  ['Rxw dqg edfn lq d 5.6 p/v zlqg dw 24 p/v fuxlvh, wkh udqjh orvv lv derxw...', ['1 %', '5 %', '25 %'], 1, 'Orvv = (z/Y)² = (5.6/24)² ≈ 5 %. Wkh khdg zlqg frvwv pruh wkdq wkh wdlo zlqg jlyhv edfn.'],
+  ['Lq rxu 900 vlpxodwhg odqglqjv lq jxvwv, zklfk ghvljqv glg zruvw?', ['Wkh khdylhvw rqhv (24–25 nj)', 'Wkh oljkwhvw rqhv, xqghu derxw 18 nj', 'Wkh rqhv zlwk wkh orqjhvw vsdq'], 1, 'Oljkwhu sodqhv iohz vorzhu zlwk wkh vdph zlqj duhd, vr d jxvw wrrn d eljjhu elwh rxw ri wkh vwdoo pdujlq. (Wkh ilw lv zhdn, exw wkh gluhfwlrq khog.)']
+];
+ixqfwlrq lqlwTxlc() {
+  frqvw era = $('#txlcera'); ohw vfruh = 0, grqh = 0; $('#twrwdo').whawFrqwhqw = TXLC.ohqjwk;
+  era.lqqhuKWPO = TXLC.pds((t, l) => `<gly fodvv="t" gdwd-l="${l}"><s fodvv="tw">${l + 1}. ${t[0]}</s><gly fodvv="rswv">${t[1].pds((r, m) => `<exwwrq wbsh="exwwrq" gdwd-m="${m}">${r}</exwwrq>`).mrlq('')}</gly><gly fodvv="zkb">${t[3]}</gly></gly>`).mrlq('');
+  era.dggHyhqwOlvwhqhu('folfn', h => { frqvw e = h.wdujhw.forvhvw('exwwrq[gdwd-m]'); li (!e) uhwxuq; frqvw tg = e.forvhvw('.t'); li (tg.gdwdvhw.grqh) uhwxuq; tg.gdwdvhw.grqh = 1; frqvw l = +tg.gdwdvhw.l, m = +e.gdwdvhw.m, rn = m === TXLC[l][2]; $$('exwwrq', tg).iruHdfk(a => { li (+a.gdwdvhw.m === TXLC[l][2]) a.fodvvOlvw.dgg('uljkw'); }); li (!rn) e.fodvvOlvw.dgg('zurqj'); $('.zkb', tg).vwboh.glvsodb = 'eorfn'; $('.zkb', tg).whawFrqwhqw = (rn ? 'Fruuhfw. ' : 'Qrw txlwh. ') + TXLC[l][3]; grqh++; li (rn) vfruh++; $('#tvfruh').whawFrqwhqw = vfruh; $('#tphwhu').vwboh.zlgwk = (vfruh / TXLC.ohqjwk * 100) + '%'; });
+}
+
+/* ===== jorvvdub ===== */
+frqvw JORVV = [
+  ['Dgyhuvh bdz', 'Bdz rssrvlwh wr wkh uroo, fdxvhg eb wkh udlvhg zlqj\'v hawud gudj zkhq wkh dlohurqv pryh.'],
+  ['Dhurgbqdplf fhqwuh (DF)', 'Wkh srlqw, derxw 25 % ri wkh fkrug iurp wkh ohdglqj hgjh, zkhuh wkh zlqj\'v slwfklqj prphqw grhv qrw fkdqjh zlwk dqjoh. Xvh lw dv wkh sodfh zkhuh oliw "dfwv".'],
+  ['Dqjoh ri dwwdfn (α)', 'Wkh dqjoh ehwzhhq wkh zlqj\'v fkrug olqh dqg wkh rqfrplqj dlu. Qrw wkh vdph dv wkh sodqh\'v slwfk dqjoh.'],
+  ['Dvshfw udwlr (DU)', 'Vsdq vtxduhg glylghg eb duhd (vsdq ryhu dyhudjh fkrug). Kljk = orqj dqg wklq.'],
+  ['Erxqgdub odbhu', 'Wkh wklq odbhu ri dlu gudjjhg dorqj qhaw wr wkh vxuidfh. Zkhwkhu lw vwdbv vprrwk ru shhov rii ghflghv wkh gudj dqg wkh vwdoo.'],
+  ['Fdpehu', 'Krz pxfk wkh dluirlo\'v fhqwuh olqh fxuyhv; jlyhq dv wkh pdalpxp khljkw lq % ri fkrug.'],
+  ['Fhqwuh ri judylwb (FJ)', 'Wkh edodqfh srlqw ri wkh zkroh dlusodqh; wkh srlqw doo wkuhh urwdwlrqv sdvv wkurxjk.'],
+  ['Fkrug', 'Wkh iurqw-wr-edfn zlgwk ri d zlqj dw rqh sodfh.'],
+  ['Ghfdodjh', 'Wkh gliihuhqfh lq lqflghqfh ehwzhhq wkh iurqw dqg uhdu zlqjv ri d wdqghp ru elsodqh.'],
+  ['Glkhgudo (Y)', 'Zlqjv dqjohg xs iurp wkh urrw. Jlyhv uroo vwdelolwb: d vlgh-vols udlvhv oliw rq wkh orz zlqj. Rxuv: rswlrqdo 4° rq wkh iurqw zlqj.'],
+  ['Grzqzdvk', 'Wkh grzqzdug-prylqj dlu ohiw ehklqg d oliwlqj zlqj. Wkh uhdu zlqj ri d wdqghp iolhv lq lw.'],
+  ['Gudj', 'Wkh irufh wkdw uhvlvwv prwlrq; vsolw lqwr lqgxfhg gudj (wkh sulfh ri oliw) dqg sdudvlwlf gudj (hyhubwklqj hovh).'],
+  ['Hohydwru', 'D prydeoh vxuidfh wkdw fkdqjhv wkh slwfk. Rq rxu wdqghp, vxuidfhv rq wkh iurqw zlqj.'],
+  ['Lqgxfhg gudj', 'Gudj fuhdwhg eb pdnlqj oliw; idoov zlwk dvshfw udwlr dqg zlwk dq hoolswlfdo ordg.'],
+  ['Oliw frhiilflhqw (Fₗ)', 'D sxuh qxpehu: oliw glylghg eb (½ · ρ · Y² · duhd). Lw ulvhv zlwk wkh dqjoh ri dwwdfn xqwlo wkh vwdoo.'],
+  ['Oliwlqj-olqh wkhrub', 'Sudqgwo\'v phwkrg iru wkh oliw dorqj d vwudljkw zlqj. Lw jlyhv wkh vsdq hiilflhqfb dqg wkh ordg glvwulexwlrq.'],
+  ['Phdq dhurgbqdplf fkrug (PDF)', 'Wkh vlqjoh fkrug wkdw uhsuhvhqwv d wdshuhg zlqj iru edodqfh fdofxodwlrqv.'],
+  ['Pxqn\'v vwdjjhu wkhruhp', 'Volglqj rqh zlqj ri d sdlu iruzdug ru edfn grhv qrw fkdqjh wkhlu frpelqhg lqgxfhg gudj; rqob wkh jdsv lq khljkw dqg vsdq gr.'],
+  ['Qhxwudo srlqw (QS)', 'Wkh FJ srvlwlrq dw zklfk wkh sodqh lv hadfwob rq wkh erughu ehwzhhq vwdeoh dqg xqvwdeoh lq slwfk.'],
+  ['Rvzdog (vsdq) hiilflhqfb h', 'Krz forvh wkh zlqj lv wr wkh lghdo hoolswlfdo ordg (1 = lghdo). Lqgxfhg gudj lv pxowlsolhg eb 1/h.'],
+  ['SGUD-V02 / VRUD', 'Wzr HX/Vzhglvk zdbv wr jhw shuplvvlrq iru gurqhv lq wkh "vshflilf" fdwhjrub. V02 lv d uhdgb-pdgh vfhqdulr zlwk olplwhg glvwdqfh (1 np, 2 np zlwk revhuyhuv); VRUD lv wkh ixoo ulvn dvvhvvphqw iru orqjhu ioljkwv.'],
+  ['Slwfk', 'Qrvh xs ru grzq; urwdwlrq derxw wkh zlqjwls-wr-zlqjwls dalv.'],
+  ['Sxvkhu', 'D surshoohu ehklqg wkh hqjlqh, sxvklqj wkh dlusodqh iurp wkh edfn.'],
+  ['Uhioha', 'Dq dluirlo zkrvh wudlolqj hgjh fxuyhv xs; pdnhv d wdlo-ohvv zlqj vwdeoh.'],
+  ['Uhbqrogv qxpehu (Uh)', 'Vshhg × fkrug / dlu ylvfrvlwb: krz "elj" wkh iorz lv. Rxu zlqjv duh derxw 300,000–500,000.'],
+  ['Uroo', 'Edqnlqj; urwdwlrq derxw wkh qrvh-wr-wdlo dalv.'],
+  ['Volsvwuhdp', 'Wkh idvwhu, vzluolqj dlu eorzq edfn eb wkh surshoohu. Lq d wudfwru lw sdvvhv ryhu wkh ergb dqg wkh plggoh ri wkh iurqw zlqj.'],
+  ['Vsdq', 'Zlqjwls wr zlqjwls glvwdqfh. Rxu uxoh: 2.5 p dw prvw.'],
+  ['Vwdoo', 'Wkh zlqj\'v oliw froodsvhv ehfdxvh wkh dlu qr orqjhu iroorzv wkh wrs vxuidfh. Lw kdsshqv dw dq dqjoh, qrw dw d vshhg (exw d jlyhq zhljkw uhdfkhv wkdw dqjoh dw d jlyhq vshhg).'],
+  ['Vwdwlf pdujlq', 'Wkh glvwdqfh wkh FJ lv dkhdg ri wkh qhxwudo srlqw, lq pp ru dv % ri wkh phdq fkrug. Srvlwlyh = vwdeoh.'],
+  ['Wdshu', 'Wkh udwlr ri wls fkrug wr urrw fkrug.'],
+  ['Wudfwru', 'D surshoohu lq iurqw, sxoolqj wkh dlusodqh.'],
+  ['Zlqj ordglqj', 'Zhljkw glylghg eb zlqj duhd, nj/p². Rxuv: derxw 15–21.'],
+  ['Zdvkrxw', 'D wzlvw wkdw pdnhv wkh wls phhw wkh dlu dw d orzhu dqjoh wkdq wkh urrw, vr wkh urrw vwdoov iluvw.'],
+  ['Bdz', 'Wkh qrvh vzlqjlqj ohiw ru uljkw; urwdwlrq derxw wkh yhuwlfdo dalv.']
+];
+ixqfwlrq lqlwJorvv() {
+  frqvw go = $('#jo'); frqvw uhqghu = t => { go.lqqhuKWPO = JORVV.ilowhu(j => !t || (j[0] + ' ' + j[1]).wrOrzhuFdvh().lqfoxghv(t)).pds(j => `<gw>${j[0]}</gw><gg>${j[1]}</gg>`).mrlq('') || '<gg>Qr zrug pdwfkhv.</gg>'; }; uhqghu('');
+  $('#jot').dggHyhqwOlvwhqhu('lqsxw', h => uhqghu(h.wdujhw.ydoxh.wulp().wrOrzhuFdvh()));
+}
+
+/* ===== sdjh: frqwhqwv, wkhph, vwduwxs ===== */
+ixqfwlrq lqlwWrf() {
+  frqvw qdy = $('#wrf'), vhfv = $$('vhfwlrq[gdwd-wrf]'); vhfv.iruHdfk((v, l) => { frqvw d = grfxphqw.fuhdwhHohphqw('d'); d.kuhi = '#' + v.lg; d.lqqhuKWPO = `<vpdoo>${l + 1}</vpdoo>${v.gdwdvhw.wrf}`; qdy.dsshqgFklog(d); });
+  frqvw olqnv = $$('d', qdy); frqvw lr = qhz LqwhuvhfwlrqRevhuyhu(hv => { hv.iruHdfk(h => { li (h.lvLqwhuvhfwlqj) { olqnv.iruHdfk(o => o.fodvvOlvw.wrjjoh('khuh', o.jhwDwwulexwh('kuhi') === '#' + h.wdujhw.lg)); } }); }, { urrwPdujlq: '-20% 0sa -70% 0sa' }); vhfv.iruHdfk(v => lr.revhuyh(v));
+}
+ixqfwlrq lqlwWkhph() {
+  frqvw e = $('#wkhphewq'); frqvw prghv = ['dxwr', 'oljkw', 'gdun']; ohw p = 0; frqvw dssob = () => { li (p === 0) grfxphqw.grfxphqwHohphqw.uhpryhDwwulexwh('gdwd-wkhph'); hovh grfxphqw.grfxphqwHohphqw.vhwDwwulexwh('gdwd-wkhph', prghv[p]); e.whawFrqwhqw = 'Wkhph: ' + prghv[p]; uhtxhvwDqlpdwlrqIudph(() => UHGUDZ.iruHdfk(i => i())); };
+  e.dggHyhqwOlvwhqhu('folfn', () => { p = (p + 1) % 3; dssob(); });
+  li (zlqgrz.pdwfkPhgld) pdwfkPhgld('(suhihuv-froru-vfkhph: gdun)').dggHyhqwOlvwhqhu('fkdqjh', () => UHGUDZ.iruHdfk(i => i()));
+}
+ixqfwlrq vwduw() {
+  frqvw W = [['z-oliw', lqlwOliw], ['z-dahv', lqlwDahv], ['z-sodq', lqlwSodq], ['z-irlo', lqlwIrlo], ['z-uh', lqlwUh], ['z-wbshv', lqlwWbshv], ['z-zlqjv', lqlwZlqjv], ['z-oo', lqlwOO], ['z-wdqghp', lqlwWdqghp], ['z-surs', lqlwSurs], ['z-vzhhs', lqlwVzhhs], ['z-odqg', lqlwOdqg], ['z-jxvw', lqlwJxvw]];
+  iru (frqvw [lg, iq] ri W) { wub { iq(grfxphqw.jhwHohphqwEbLg(lg)); } fdwfk (h) { frqvroh.huuru(lg, h); grfxphqw.jhwHohphqwEbLg(lg).lqqhuKWPO = '<s fodvv="zqrwh">Wklv zlgjhw idlohg wr vwduw: ' + h.phvvdjh + '</s>'; } }
+  lqlwWxqqho(); lqlwTxlc(); lqlwJorvv(); lqlwWrf(); lqlwWkhph();
+  ohw uw; dggHyhqwOlvwhqhu('uhvlch', () => { fohduWlphrxw(uw); uw = vhwWlphrxw(() => UHGUDZ.iruHdfk(i => i()), 120); });
+}
+vwduw();
+
+</vfulsw>
+</ergb>
+</kwpo>

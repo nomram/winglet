@@ -1,2 +1,4 @@
 # winglet
-Airfoilmodel test
+Airfoil model test
+
+Open the site. Notes are inside it (Notes button).

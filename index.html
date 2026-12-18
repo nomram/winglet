@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>winglet</title>
+<style>
+:root{color-scheme:dark}body{margin:0;background:#101418;color:#dde4ea;font:15px/1.5 system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 18px 60px}h1{margin:0 0 4px;font-size:26px}p.sub{margin:0 0 22px;color:#8a98a6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+a.app{display:block;padding:14px 16px;border:1px solid #2a3540;border-radius:10px;background:#161d24;color:inherit;text-decoration:none}
+a.app:hover,a.app:focus-visible{border-color:#5aa7ff;outline:none}a.app b{display:block;margin-bottom:4px}a.app span{color:#8a98a6;font-size:13px}
+button{margin:26px 0 10px;padding:9px 16px;border:1px solid #2a3540;border-radius:8px;background:#161d24;color:inherit;font:inherit;cursor:pointer}
+button:hover{border-color:#5aa7ff}pre{white-space:pre-wrap;background:#161d24;border:1px solid #2a3540;border-radius:10px;padding:16px;font:13px/1.55 ui-monospace,Consolas,monospace;display:none}
+</style></head><body><main>
+<h1>winglet</h1><p class="sub">Airfoil model test. Tandem-wing parcel plane: models, not a built aircraft.</p>
+<div class="grid">
+<a class="app" href="simulator.html"><b>Flight simulator (v55)</b><span>Fly the plane: weather, night, gates, engine-out glide, airbrake, airspeed-sensor faults.</span></a>
+<a class="app" href="wingstudio.html"><b>3D designer (Wing Studio v7)</b><span>Design the wing from tubes and ribs; weights, cost, safety factors.</span></a>
+<a class="app" href="drone-viewer.html"><b>3D viewer (v7)</b><span>The plane as a 3D model.</span></a>
+<a class="app" href="engine-fuel-3d.html"><b>Engine and fuel layout 3D</b><span>Engine, cans and electronics inside the body.</span></a>
+<a class="app" href="design-explorer.html"><b>Design explorer (v39)</b><span>7,560 designs: range, cost, hours, difficulty, gust landings.</span></a>
+<a class="app" href="field-guide.html"><b>Plane field guide (v40)</b><span>Yaw, chord, airfoils, tandem wings, tractor or pusher, and what we found.</span></a>
+<a class="app" href="easy-build.html"><b>Easy-build explorer (v41)</b><span>Flat-sheet swaps and what they do to range, cost and hours.</span></a>
+<a class="app" href="stick-kit.html"><b>Stick kit (v20)</b><span>Pine-stick wing parts and templates.</span></a>
+</div>
+<button id="nb" aria-expanded="false">Notes</button>
+<pre id="notes" aria-live="polite"></pre>
+</main>
+<script src="loader.js"></script>
+<script>
+var nb=document.getElementById('nb'),pre=document.getElementById('notes'),loaded=false;
+nb.onclick=function(){var open=pre.style.display!=='block';pre.style.display=open?'block':'none';nb.setAttribute('aria-expanded',open);
+ if(open&&!loaded){pre.textContent='Loading...';WL.get('data/notes.dat').then(function(t){pre.textContent=t;loaded=true;}).catch(function(e){pre.textContent='Could not load notes: '+e.message;});}};
+if(location.hash==='#notes')nb.click();
+</script></body></html>
